@@ -2,7 +2,7 @@
 /public/build
 /public/hot
 /public/storage
-/public/uploads
+/public
 /storage/*.key
 .env.backup
 .phpunit.result.cache

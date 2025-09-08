@@ -201,6 +201,11 @@ strong, b {
 .custom-width {
     max-width: 100%;
     width: 100%;
+    object-fit: contain;
+    height: 540px;
+}
+.hero-slider-content {
+    padding-top: 0px !important;
 }
 
 .badge {
@@ -479,8 +484,8 @@ a.check-btn.solid-white-btn:hover{
 }
 
 .icon-lg {
-    font-size: 50px;
-    line-height: 50px;
+       font-size: 40px;
+    line-height: 40px;
 }
 
 .icon-xl{
@@ -1056,7 +1061,7 @@ select.form-control.has-value{
 ============================================*/
 .hero-equal-height {
     position: relative;
-    min-height: 700px;
+    /* min-height: 700px; */
     -js-display: flex;
     display: -webkit-box;
     display: -ms-flexbox;
@@ -1071,9 +1076,9 @@ select.form-control.has-value{
     height: 100%;
     width: 100%;
 }
-.hero-equal-height.hero-tab-slider{
+/* .hero-equal-height.hero-tab-slider{
     min-height: 700px !important;
-}
+} */
 
 .shape-bottom img.bottom-shape {
     position: absolute;
@@ -1117,6 +1122,13 @@ select.form-control.has-value{
     font-size: 20px;
     font-weight: 700;
     line-height: 35px;
+}
+.main-proto .secondary-solid-btn {
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    justify-content: space-between;
 }
 .hero-slider-content h1 span {display: block;font-size: 36px;margin-bottom: 15px;}
 
@@ -1370,9 +1382,9 @@ select.form-control.has-value{
     outline: none;
 }
 @media (min-width: 320px) and (max-width: 575px){
-    .hero-equal-height.hero-tab-slider{
+    /* .hero-equal-height.hero-tab-slider{
         min-height: 500px !important;
-    }
+    } */
     .custom-indicators li{
         min-width: auto;
     }
@@ -1968,7 +1980,7 @@ select.form-control.has-value{
 .services-single {
     transition: all 0.3s ease-in;
     position: relative;
-    padding: 20px;
+    padding: 20px !important;
     border-radius: 10px;
     overflow: hidden;
     border: 1px solid #0000002e;
@@ -3185,7 +3197,7 @@ a.video-play-icon-without-bip:hover{
 .about-us-img .about-us-bg{
     position: absolute;
     left: 0;
-    bottom: 0;
+    top: 0;
     width: 85%;
     z-index: 1;
 }
@@ -3371,6 +3383,16 @@ a.video-play-icon-without-bip:hover{
 .promo-col:nth-child(2n+2) {
     margin-top: 30px;
 }
+
+.promo-item p {
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    /* number of lines to show */
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
 @media (min-width: 320px) and (max-width: 575px){
     .promo-col:nth-child(2n+2) {
         margin-top: 0;
@@ -3381,8 +3403,8 @@ a.video-play-icon-without-bip:hover{
     -webkit-filter: drop-shadow(0 0 20px rgba(0, 0, 0, 0.07));
     filter: drop-shadow(0 0 20px rgba(0, 0, 0, 0.07));
     background-color: #ffffff;
-    padding: 30px;
-    margin-top: 30px;
+    padding: 20px;
+    /* margin-top: 30px; */
     position: relative;
     overflow: hidden;
     z-index: 1;
@@ -3555,7 +3577,7 @@ a.video-play-icon-without-bip:hover{
     overflow: hidden;
     text-overflow: ellipsis;
     display: -webkit-box;
-    height: 108px;
+    max-height: 108px;
     -webkit-line-clamp: 4;
     -webkit-box-orient: vertical;
     margin-bottom: 0;
@@ -3659,6 +3681,10 @@ a.video-play-icon-without-bip:hover{
     bottom: -88px;
     right: 50%;
 }
+.team-images img {
+    height: 100%;
+    width: 100%;
+}
 @media (min-width: 320px) and (max-width: 1199px){
     .testimonial-content-wrap .testimonial-tb-shape.shape-top, .testimonial-content-wrap .testimonial-tb-shape.shape-bottom{
         display: none;
@@ -3666,7 +3692,7 @@ a.video-play-icon-without-bip:hover{
 }
 .testimonial-quote-wrap{
     background: #0C4466;
-    padding: 30px 40px;
+    padding: 25px;
     z-index: 4;
     margin-top: 30px;
 }
@@ -4172,7 +4198,7 @@ figure {
     top: 50%;
     -webkit-transform: translateY(-50%);
     transform: translateY(-50%);
-    font-size: 20px;
+    font-size: 16px;
     -webkit-transition: 0.5s;
     transition: 0.5s;
 }
@@ -4368,9 +4394,9 @@ a.pricing-value {
            24. SINGLE PAGE HEADER CSS
 ============================================*/
 @media (min-width: 320px) and (max-width: 576px){
-    .page-header-content{
+    /* .page-header-content{
         padding-top: 3rem!important;
-    }
+    } */
     .image-frame img{
         position: unset !important;
     }
@@ -4619,10 +4645,10 @@ a .single-promo-2 p {
 }
 
 .get-in-touch-list li{
-    font-size: 14px;
+    font-size: 13px;
 }
 .get-in-touch-list li span{
-    font-size: 18px;
+    font-size: 13px;
 }
 /*=========================================
             27. PRELOADER CSS
@@ -5045,6 +5071,13 @@ button.scroll-top:focus{
 }
 .scroll-top.open {
     bottom: 30px;
+}
+header.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #fff;
+    z-index: 9999;
 }
 
 .scroll-top {
@@ -5746,11 +5779,11 @@ position: absolute;
 
 
 .image-frame{border:9px solid #dedede;transition:.3s; margin-bottom:40px;}
-.image-frame img{top:30px; right:30px; position: relative; display:block; transition:.3s;}
+.image-frame img{ position: relative; display:block; transition:.3s; width: 100%;}
 .image-frame:hover img{top:0px; right:0px;}
 
 .image-frame-left{border:9px solid #dedede;transition:.3s; margin-bottom:40px;}
-.image-frame-left img{top:30px; left:30px; position: relative; display:block; transition:.3s;}
+.image-frame-left img{width: 100%; position: relative; display:block; transition:.3s;}
 .image-frame-left:hover img{top:0px; left:0px;}
 
 .float-ani{transform: translatey(0px);animation: float 6s ease-in-out infinite;}
@@ -5892,7 +5925,7 @@ box-shadow: 0 0 0 30px rgb(22 38 122 / 0);
 }
 .footer-nav-wrap p {
     font-size: 17px;
-    margin-right: 43px;
+    /* margin-right: 43px; */
 }
 .mains-pills {
     background-color: #fcfcfc;
@@ -5973,17 +6006,17 @@ a.developers {
     color: #02326a;
 }
 
-.main-resources .mainlinks span i {
+.main-resources .mainlinks span .main-rr {
     opacity: 0;
 }
-.main-resources .mainlinks:hover span i {
+.main-resources .mainlinks:hover span .main-rr{
     opacity: 1;
 }
 
 .main-resources .mainlinks p {
-    color: #000;
-    font-weight: 100;
-    font-size: 16px;
+        color: #000;
+    font-weight: 400;
+    font-size: 14px;
     text-transform: capitalize;
 }
 .main-resources {
@@ -6080,6 +6113,9 @@ color: #007bff;
 .subscribe-content p {
     font-size: 16px;
 }
+.subscribe-content {
+    margin-bottom: 22px;
+}
 
 .contact-us {
     background-color: #007dff0d;
@@ -6100,7 +6136,7 @@ color: #007bff;
     background-image: url("../img/hire-android-developers.jpg");
     background-size: cover;
     background-repeat: no-repeat;
-    height: 100%;
+    /* height: 100%; */
     z-index: -2;
     position: relative;
     color: rgb(255, 255, 255);
@@ -6220,16 +6256,16 @@ color: #007bff;
     overflow: hidden;
     border-radius: 14px;
     width: 100%;
-    max-width: 84%;
-    margin-left:auto;
+    /* max-width: 84%; */
+    /* margin-left:auto; */
 }
 
 .hire-apps h2 {
     font-size: 30px;
     font-weight: 600;
-    line-height: 47px;
+    /* line-height: 47px;
     margin-bottom: 24px;
-    padding-bottom: 26px;
+    padding-bottom: 26px; */
     position: relative;
 }
 
@@ -6244,7 +6280,7 @@ color: #007bff;
     height: 100%;
 }
 
-.hire-apps h2::before {
+/* .hire-apps h2::before {
     content: '';
     position: absolute;
     bottom: 0;
@@ -6252,7 +6288,7 @@ color: #007bff;
     width: 100px;
     height: 2px;
     background-color: black;
-}
+} */
 
 .talent-steps, .android-userss, .demand-teams, .skilled-developer, .business-idea {
        padding: 40px;
@@ -6410,6 +6446,8 @@ ul.tech-list li:last-child {
 
 .development-tbl {
     background-color: #fff;
+}  .check-btn {
+    width: 100%;
 }
 .startups img {
     width: 100%;
@@ -6511,13 +6549,13 @@ li.main-servicess {
         display: block;
     }
 button.btn.btn-link {
-        margin-bottom: 13px;
     display: flex;
     width: 100%;
     justify-content: space-between;
-    color: #fff;
-    background-color: #0c6bda;
+    color: black;
+    background-color: #ffffff;
     align-items: center;
+    font-size: 16px;
     text-decoration: none;
 }
 
@@ -6655,6 +6693,33 @@ ul.tech-list {
 }
 
 @media (max-width:992px){
+.hero-slider-content h1 span {
+    font-size: 24px;
+}
+
+.hero-slider-content h1 {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 29px;
+}
+
+.hero-slider-content p {
+    font-size: 16px;
+}
+
+.item .image-wrap {
+    width: 100%;
+    max-width: 77%;
+    margin: 0px auto;
+}
+
+.item .image-wrap img {
+    height: 100%;
+}
+
+
+
+
     .main-mobiles .card {
     border: 1px solid #dededf !important;
     margin-bottom: 12px;
@@ -6664,9 +6729,7 @@ ul.tech-list {
     .mainehired{
         padding: 0px;
     }
-    .main-mobiles .card-body {
-    background-color: #eef8ff;
-}
+  
     .deskotp-services{
         display: none;
     }
@@ -6674,7 +6737,7 @@ ul.tech-list {
     display: block;
 }
     .navbar-collapse {
-    background-color: aliceblue;
+     background-color: #ffffff;
     padding: 12px;
     border: 1px solid #dcdcdceb;
     border-radius: 6px;
@@ -6746,14 +6809,13 @@ ul.tech-list {
     top: unset;
     transform: unset !important;
     left: unset;
+    margin-bottom: 10px;
     }
      .main-bots .dropdown-menu, .main-shows .dropdown-menu  , .main-botsone .dropdown-menu, .main-botstwo .dropdown-menu{
         display: none;
     margin-top: 0 !important;
 }
-.main-botsone .dropdown-menu{
 
-}
 li.main-servicess {
     padding: 16px 0px;
     overflow-y: scroll;
@@ -6763,15 +6825,27 @@ li.main-servicess {
     margin-bottom: 5px;
 }
     .main-navbar .libox{
-        padding: 7px 12px;
+         padding: 7px 12px;
+    margin-bottom: 9px;
+    position: relative;
+    border: 1px solid #00000017;
     }
+       .libox.dropdown-toggle::after {
+    margin-left: auto;
+    position: absolute;
+    right: 16px;
+    top: 19px;
+}
+.menuwho.show li a {
+    font-size: 14px;
+}
 
     .class-talent h2 {
     font-size: 26px;
 }
     .card.hourly-tax {
     border-radius: 25px;
-    width: 94%;
+    width: 100%;
 }
     .hire-expert .expert-title {
     padding: 0px;
@@ -6814,7 +6888,7 @@ li.main-servicess {
     font-size: 24px;
 }
     .hire-apps h2 {
-        font-size: 20px;
+        font-size: 18px;
     }
 
 .startups .all-business .mid-title {
@@ -6837,7 +6911,165 @@ li.main-servicess {
     font-size: 22px;
 }
 }
+    .mainprovider .section-heading {
+    text-align: center;
+}
+
+.mainprovider .animate-border {
+    transform: translate(100px, -50%);
+    display: none;
+}
+
+.main-circls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.odd-box {
+    background-color: #c6c6c63d;
+    padding: 40px 30px;
+}
+.even-box{
+    padding: 40px 30px;
+}
+.odd-box .add, .even-box .add {
+    max-width: 1000px;
+    margin: 0px auto;
+}
+
+.odd-box .add p, .even-box .add p {
+    font-size: 16px;
+    margin-top: 13px;
+}
 @media (max-width:576px){
+    .main-proto .secondary-solid-btn br {
+    display: none !important;
+    white-space: nowrap;
+}
+.main-proto .secondary-solid-btn{
+    white-space: nowrap;
+}
+    .call-to-action {
+        text-align: center;
+}
+    .mobileView .accordion-faq .card {
+    margin-bottom: 14px;
+    border: 1px solid #00000026;
+}
+    .brand-image {
+    max-width: 126px;
+}l
+    .t-maind{
+        text-align: center;
+    }
+    .about-us-section .card-header h5 {
+    font-size: 16px;
+}
+
+.accordion-faq.accordion .card-header:after {
+    font-size: 20px;
+}
+    .footer-nav-wrap p{
+        font-size: 16px;
+    }
+    .custom-pagination-nav ul li a.page-link{
+        width: unset;
+    }
+.image-frame-left img {
+    top: 0px;
+    left: 0px;
+}
+.promo-item {
+    text-align: center;
+}
+
+.promo-item .ani-arrow {
+    display: none;
+}
+.hourly-fx {
+    justify-content: center !important;
+}
+
+.main-vision {
+    max-width: 100%;
+    margin-left: unset;
+}
+
+
+.class-talent {
+    padding: 0px !important;
+    margin-top: 22px;
+}
+
+.hire-apps h2::before {
+    display: none;
+}
+
+.hire-apps h2 {
+    padding: 0px;
+    margin: 0px;
+}
+
+.hire-apps h2 {
+    font-size: 18px;
+}
+.all-hire .title-h4::before{
+    display: none;
+}
+.custom-port-col-image>img{
+    padding: 0px;
+}
+.all-hire h2 {
+    padding: 0px;
+    margin: 0px;
+}
+
+.class-talent {
+    padding: 0px !important;
+    margin-top: 22px;
+}
+
+    .feature-tabs-center {
+    display: grid !important;
+    gap: 12px !important;
+}
+    .widget.widget-categories h5 {
+    font-size: 14px;
+}
+    .promo-img span {
+    float: unset !important;
+    justify-content: center;
+}
+.feature-tab-content .single-promo-2 {
+    text-align: center;
+    border: 1px solid #00000033;
+    padding: 12px;
+}
+
+.main-promo {
+    text-align: center;
+}
+    .team-images {
+    height: 299px;
+
+}
+
+
+.staff-member .teacher {
+    font-size: 18px !important;
+}
+
+.staff-member span {
+    font-size: 16px;
+    font-weight: 500 !important;
+}
+    .check-btn {
+    width: 100%;
+    margin-top: 22px;
+}
+.custom-width{
+    height: unset !important;
+}
     .portfolio-wrapper {
         height: 100%;
     }
@@ -6858,7 +7090,7 @@ li.main-servicess {
 }
     .hourly-fx {
     padding: 12px !important;
-    flex-wrap: wrap;
+    flex-wrap: wrap !important;
 }
 .hourly-fx .set-hourly, .hourly-fx button {
     width: 100%;
@@ -6870,7 +7102,12 @@ li.main-servicess {
 }
 
 }
+
 @media (max-width: 576px){
+
+    .footer-top-wrap img {
+    width: 126px;
+}
     /* .height-lg-100vh {
         height: auto;
     } */
