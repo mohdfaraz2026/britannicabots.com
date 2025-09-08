@@ -12,8 +12,8 @@
     <!--banner section start-->
     <section class="ptb-70 gradient-bg">
       <div class="container">
-        <div class="row align-items-center">
-          <div class="col-md-12 col-lg-5">
+        <div class="row align-items-center flex-column-reverse flex-md-row">
+          <div class="col-md-6 col-lg-6 mb-4">
             <div class="hero-slider-content text-white">
               <h1 class="text-white">Join the Team of #1 Website Company</h1>
               <p class="lead">Being No.1 Digital Marketing Service Providers, we assist you in boosting your business
@@ -22,7 +22,7 @@
                   VIEW OPENINGS</a></div>
             </div>
           </div>
-          <div class="col-md-12 col-lg-7">
+          <div class="col-md-6 col-lg-6 mb-4">
             <div class="wow fadeInRight animated" data-wow-duration="2s"><img src="{{ url('/front/') }}/img/career.svg"
                 class="img-fluid float-ani" alt="hero"></div>
           </div>
@@ -63,7 +63,7 @@
                     $vacancy = Vacancy::where(['designation_id' => $des->designation_id])->get();
                   @endphp
                   @foreach ($vacancy as $row)
-                    <div class="about-us-content-wrap white-bg border rounded p-4">
+                    <div class="about-us-content-wrap white-bg border rounded p-4 mb-4">
                       <h3><span class="color-secondary">{{ $row->title }}</span></h3>
                       <span class="heading-border mb-4"></span>
 
@@ -94,7 +94,7 @@
             <div class="col-lg-12">
               <div id="accordion-1" class="accordion accordion-faq">
                 @foreach ($designations as $des)
-                  <div class="card">
+                  <div class="card mb-4">
                     <div class="card-header py-3 collapsed" id="heading-1-{{ $des->designation_id }}"
                       data-toggle="collapse" role="button" data-target="#collapse-1-{{ $des->designation_id }}"
                       aria-expanded="false" aria-controls="collapse-1-{{ $des->designation_id }}">
@@ -151,8 +151,8 @@
             {{ session()->get('emsg') }}
           </div>
         @endif
-        <div class="row align-items-center">
-          <div class="col-md-8">
+        <div class="row align-items-center flex-column-reverse flex-lg-row">
+          <div class="col-lg-8 col-md-12 mb-4">
             <div class="contact-us-form gray-light-bg rounded p-4">
               <form action="{{ url('apply-job') }}" method="POST" class="login-signup-form"
                 enctype="multipart/form-data">
@@ -303,7 +303,7 @@
             </div>
           </div>
 
-          <div class="col-md-4">
+          <div class="col-lg-4 col-md-12 mb-4">
             <div class="contact-us-contentpl-3 pl-3">
               <h2 class="font-weight-bolder color-black">We are Hiring!</h2>
               <hr class="my-2">

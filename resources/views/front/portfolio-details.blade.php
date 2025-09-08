@@ -61,12 +61,14 @@
                 <h4 class="mb-2"><span class="font-weight-light">Technologies</span> We Use</h4>
               </div>
               <div class="col-12 mt-2">
-                <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/html5.png" /></div>
+               <div class="row flex-wrap justify-content-center">
+                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/html5.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/css3.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/js.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/bootstrap.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/jquery.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/php.png" /></div>
+               </div>
               </div>
             </div>
 
@@ -112,15 +114,18 @@
             <div class="tab-content feature-tab-content d-flex justify-content-center">
 
               <div class="tab-pane active" id="feature-tab-1">
-                <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/mysql.png" /></div>
+                <div class="main-circls">
+                  <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/mysql.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/mongodb.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/postgresql.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/oracle.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/sql.png" /></div>
+                </div>
               </div>
 
               <div class="tab-pane" id="feature-tab-2">
-                <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/ps.png" /></div>
+                <div class="main-circls">
+                  <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/ps.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/ai.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/id.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/figma.png" /></div>
@@ -131,24 +136,29 @@
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/bootstrap.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/jquery.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/php.png" /></div>
+                </div>
               </div>
 
               <div class="tab-pane" id="feature-tab-3">
-                <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/android.png" /></div>
+               <div class="main-circls">
+                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/android.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/angular.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/angular2.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/objectivec.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/java.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/react.png" /></div>
+               </div>
               </div>
 
               <div class="tab-pane" id="feature-tab-4">
-                <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/python.png" /></div>
+                <div class="main-circls">
+                  <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/python.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/java.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/dotnet.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/php.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/react.png" /></div>
                 <div class="image-circle shadow"><img src="{{ url('/front/') }}/img/icons/nodejs.png" /></div>
+                </div>
               </div>
 
             </div>

@@ -18,9 +18,11 @@
       </div>
 
       <div class="row align-items-center">
-        <div class="col-md-8">
-          <p class="lead mb-0">REQUEST FOR A NO OBLIGATION QUOTATION</p>
+        <div class="col-12 col-lg-8 col-md-12 mb-4">
+          <div class="t-maind">
+            <p class="lead mb-0">Request for a no obligation quotation </p>
           <h3 class="font-weight-bold">Please Complete This Form</h3>
+          </div>
           @if (session()->has('smsg'))
           <div class="alert alert-success alert-dismissable">
             {{ session()->get('smsg') }}
@@ -137,7 +139,7 @@
           </div>
         </div>
 
-        <div class="col-md-4">
+        <div class="col-12 col-lg-4 col-md-12 mb-4">
           <div class="contact-us-content mt-4 pl-3">
             <p class="lead">We’ve driven over <strong>10 Thousands leads</strong> for our clients. Ready to know how we
               can help you?</p>

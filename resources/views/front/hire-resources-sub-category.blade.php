@@ -98,7 +98,7 @@
     <section class="vision-steps">
       <div class="container">
         <div class="main-visionss">
-          <div class="row flex-sm-column-reverse flex-md-row align-items-center">
+          <div class="row flex-column-reverse flex-md-row align-items-center">
             <div class="col-12 col-sm-12 col-md-6 col-lg-5  mb-3">
               <div class="hire-apps">
                 <h2>{{ $cat->section2_title }}</h2>
@@ -106,7 +106,7 @@
               </div>
             </div>
             <div class="col-12 col-sm-12 col-md-6 col-lg-7 mb-3">
-              <div class="main-vision">
+              <div class="main-vision ....">
                 <img src="{{ asset($cat->section2_image) }}" alt="{{ $cat->section2_title }}">
               </div>
             </div>
@@ -311,7 +311,7 @@
       </div>
     </section>
 
-    <section class="skilled-developer">
+    <section class="skilled-developer main-skills">
       <div class="container">
         <div class="row justify-content-center">
           <div class="col-12 col-md-11 mb-3">
@@ -445,7 +445,7 @@
           </div>
           <div class="all-hired">
             <div class="row">
-              <div class="col-12 col-sm-6 col-md-4  col-xl-4 mb-4 ">
+              <div class="col-12 col-sm-6 col-md-6  col-xl-4 mb-4 ">
                 <div class="card startups">
 
                   <img src="{{ url('/front/') }}/img/business1.png" class="main-buss" alt="">
@@ -456,7 +456,7 @@
                   </div>
                 </div>
               </div>
-              <div class="col-12 col-sm-6 col-md-4  col-xl-4 mb-4 ">
+              <div class="col-12 col-sm-6 col-md-6  col-xl-4 mb-4 ">
                 <div class="card startups">
                   <img src="{{ url('/front/') }}/img/web-development.jpg" class="main-buss" alt="">
                   <div class="all-business">
@@ -466,7 +466,7 @@
                   </div>
                 </div>
               </div>
-              <div class="col-12 col-sm-6 col-md-4  col-xl-4 mb-4 ">
+              <div class="col-12 col-sm-6 col-md-6  col-xl-4 mb-4 ">
                 <div class="card startups">
                   <img src="{{ url('/front/') }}/img/bussiness-level.jpg" class="main-buss" alt="">
                   <div class="all-business">

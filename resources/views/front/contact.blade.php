@@ -16,7 +16,7 @@
             <div class="custom-breadcrumb text-white">
               <p class="lead mb-2">You are close to transforming your concept into a flawlessly attractive and
                 operational company strategy that will enable you to reach a larger customer. One forward step is the
-                first step in anything! <br>
+                first step in anything!
                 If you have any additional questions, get in touch with us, and we'll be pleased to
                 assist you.
               </p>
@@ -32,9 +32,9 @@
   <!--contact us promo start-->
   <section class="contact-us-promo mt-5 ">
     <div class="container">
-      <div class="row">
-        <div class="col-lg-3 col-md-3 col-sm-6">
-          <div class="card single-promo-card single-promo-hover text-center shadow-sm">
+      <div class="row justify-content-center">
+        <div class="col-lg-4 col-md-6 col-sm-6 col-12 mb-4">
+          <div class="card single-promo-card single-promo-hover text-center shadow-sm h-100">
             <div class="card-body py-5">
               <div class="pb-2">
                 <span class="ti-mobile icon-sm color-secondary"></span>
@@ -46,8 +46,8 @@
             </div>
           </div>
         </div>
-        <div class="col-lg-6 col-md-6 col-sm-6">
-          <div class="card single-promo-card single-promo-hover text-center shadow-sm">
+        <div class="col-lg-4 col-md-6 col-sm-6 col-12 mb-4">
+          <div class="card single-promo-card single-promo-hover text-center shadow-sm h-100">
             <div class="card-body py-5">
               <div class="pb-2">
                 <span class="ti-location-pin icon-sm color-secondary"></span>
@@ -59,8 +59,8 @@
             </div>
           </div>
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6">
-          <div class="card single-promo-card single-promo-hover text-center shadow-sm">
+        <div class="col-lg-4 col-md-6 col-sm-6 col-12 mb-4">
+          <div class="card single-promo-card single-promo-hover text-center shadow-sm h-100">
             <div class="card-body py-5">
               <div class="pb-2">
                 <span class="ti-email icon-sm color-secondary"></span>
@@ -98,11 +98,11 @@
   </section> -->
 
   <!--contact us section start-->
-  <section class="contact-us-section ptb-70">
+  <section class="contact-us-section ptb-70 pb-0">
     <div class="container contact">
 
-      <div class="row align-items-center">
-        <div class="col-md-7">
+      <div class="row align-items-center flex-column-reverse flex-md-row">
+        <div class="col-lg-7 col-md-6 mb-4">
           <h3 class="font-weight-bold">Schedule Meeting</h3>
           @if (session()->has('smsg'))
           <div class="alert alert-success alert-dismissable">
@@ -118,7 +118,7 @@
             <form action="{{ url('contact') }}" method="POST" class="login-signup-form">
               @csrf
               <div class="form-row">
-                <div class="col-12 col-md-12">
+                <div class="col-12col-lg-7 col-md-12">
                   <div class="form-group">
                     <label class="pb-1">Your Name</label>
                     <div class="input-group input-group-merge">
@@ -179,7 +179,7 @@
           </div>
         </div>
 
-        <div class="col-md-5">
+        <div class="col-lg-5 col-md-6 mb-4">
           <div class="contact-us-content mt-4">
             <p class="lead">We’ve driven over <strong>10 Thousands leads</strong> for our clients. Ready to know how we
               can help you?</p>
@@ -193,7 +193,7 @@
   <!--contact us section end-->
 
   <!--google map block start-->
-  <div class="google-map">
+  <div class="google-map py-5">
     <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15550.789820225382!2d80.2567652!3d12.9911925!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x6db67726a085fa14!2sBritannica%20Overseas%20Education!5e0!3m2!1sen!2sin!4v1644667080349!5m2!1sen!2sin" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
   </div>
   <!--google map block end-->

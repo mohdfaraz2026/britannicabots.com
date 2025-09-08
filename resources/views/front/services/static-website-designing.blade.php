@@ -9,8 +9,8 @@
   <!--banner section start-->
   <section class="ptb-70 gradient-bg">
     <div class="container">
-      <div class="row align-items-center">
-        <div class="col-md-12 col-lg-6">
+      <div class="row align-items-center flex-column-reverse flex-md-row">
+        <div class="col-md-6 col-lg-6 mb-4">
           <div class="hero-slider-content text-white">
             <h1 class="text-white">BEST STATIC WEBSITE DESIGNING COMPANY IN GURUGRAM</h1>
             <p class="lead">Britannica Bots is ranked as the Best Website Designing Company in Gurugram and we
@@ -18,7 +18,7 @@
               proposals.</p>
           </div>
         </div>
-        <div class="col-md-12 col-lg-6">
+        <div class="col-md-6 col-lg-6 mb-4">
           <div class="wow fadeInRight animated" data-wow-duration="2s"><img src="{{url('front')}}/img/static-web.png"
               class="img-fluid float-ani" alt="hero"></div>
         </div>
@@ -92,9 +92,9 @@
   <!--services section start-->
   <section class="about-us-section ptb-100 gray-light-bg">
     <div class="container">
-      <div class="row d-flex align-items-center">
-        <div class="col-md-7 col-lg-7">
-          <div class="about-us-content-wrap pr-4">
+      <div class="row d-flex align-items-center flex-column-reverse flex-md-row">
+        <div class="col-md-7 col-lg-7 mb-4">
+          <div class="about-us-content-wrap">
             <h2><span class="color-secondary">Static Website Designing</span> Company in Gurugram</h2>
             <span class="animate-border mb-4"></span>
             <p>Britannica Bots is known as the best Website Designing Company in Gurugram, offering cutting-edge web
@@ -113,7 +113,7 @@
             <!-- data-toggle="modal"  data-target="#popupInquiry" -->
           </div>
         </div>
-        <div class="col-md-5 col-lg-5">
+        <div class="col-md-5 col-lg-5 mb-4">
           <div class="image-frame wow fadeInRight animated" data-wow-duration="2s"><img
               src="{{url('front')}}/img/static-web.jpg" alt="about us" class="img-fluid"></div>
         </div>
@@ -125,7 +125,7 @@
   <section class="why-choose-us ptb-100" id="start">
     <div class="container">
       <div class="row justify-content-center">
-        <div class="col-md-10 col-lg-9">
+        <div class="col-md-10 col-lg-9 mb-4">
           <div class="section-heading text-center">
             <h2>What makes our <strong class="color-secondary">services unique?</strong></h2>
             <span class="animate-border mr-auto ml-auto mb-4"></span>
@@ -134,30 +134,30 @@
           </div>
         </div>
       </div>
-      <div class="row align-items-center">
-        <div class="col-md-7 col-lg-7">
+      <div class="row align-items-center flex-column-reverse flex-md-row">
+        <div class="col-md-7 col-lg-7 mb-4">
           <div class="why-choose-us-wrap wow zoomInDown animated" data-wow-duration="2s">
             <div class="row">
               <div class="col-md-6 col-sm-6 promo-col-col">
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Secure</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Responsive</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">SEO-Optimized</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Fast</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
@@ -166,25 +166,25 @@
               </div>
 
               <div class="col-md-6 col-sm-6 promo-col-col">
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Flexible</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Scalable</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Maintainable</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Highly Usable</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
@@ -195,7 +195,7 @@
             </div>
           </div>
         </div>
-        <div class="col-md-5 col-lg-5">
+        <div class="col-md-5 col-lg-5 mb-4">
           <div class="image-wrap wow fadeInRight animated" data-wow-duration="2s"><img
               src="{{url('front')}}/img/web-development-2.svg" alt="shape" class="img-fluid float-ani"></div>
         </div>
@@ -314,7 +314,7 @@
     <div class="container">
       <div class="row d-flex align-items-center">
         <div class="col-md-12 col-lg-12">
-          <div class="about-us-content-wrap pr-4 wow fadeInUp animated" data-wow-duration="1.5s">
+          <div class="about-us-content-wrap wow fadeInUp animated" data-wow-duration="1.5s">
             <h2>Importance of <span class="color-secondary">Website Designing Company</span></h2>
             <span class="animate-border mb-4"></span>
             <p class="lead">Gurugram is a massive metropolitan area in India's north. Gurugram is considered as the core
@@ -352,7 +352,7 @@
         </div>
       </div>
 
-      <div class="row mt-5">
+      <div class="row mt-5 justify-content-center">
         <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
           <div class="services-single text-center p-5  shadow-sm white-bg rounded h-100 "
             data-wow-duration="0.5s">
@@ -611,14 +611,14 @@
     <div class="container">
       <div class="row justify-content-around align-items-center">
         <div class="col-md-7">
-          <div class="subscribe-content">
+          <div class="subscribe-content text-center text-md-left text-sm-center ">
             <h3 class="mb-1">Best Agency to Grow Your Business</h3>
             <p>Rapidiously engage fully tested e-commerce with progressive architectures.</p>
           </div>
         </div>
         <div class="col-md-4">
-          <div class="action-btn text-lg-right text-sm-left">
-            <a href="{{url('contact')}}" class="btn secondary-solid-btn">Get in touch with us</a>
+          <div class="action-btn text-lg-right text-sm-center text-center">
+            <a href="{{ url('contact') }}" class="btn secondary-solid-btn">Get in touch with us</a>
           </div>
         </div>
       </div>

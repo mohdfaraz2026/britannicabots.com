@@ -9,15 +9,15 @@
   <!--banner section start-->
   <section class="ptb-70 gradient-bg">
     <div class="container">
-      <div class="row align-items-center">
-        <div class="col-md-12 col-lg-6">
+      <div class="row align-items-center flex-column-reverse flex-md-row">
+        <div class="col-md-6 col-lg-6 mb-4">
           <div class="hero-slider-content text-white">
             <h1 class="text-white">Best IOS App Development Company</h1>
             <p class="lead">Britannica Bots is widely recognised as the best IOS App Development Company in Gurugram since, and we have worked with over 100 firms globally. We prioritise customer relationships above
               high-ticket proposals.</p>
           </div>
         </div>
-        <div class="col-md-12 col-lg-6">
+        <div class="col-md-6 col-lg-6 mb-4">
           <div class="image-wrap wow fadeInRight animated" data-wow-duration="2s">
             <img src="{{url('front')}}/img/ios-app.svg" class="img-fluid m-auto float-ani" alt="hero">
           </div>
@@ -27,11 +27,11 @@
   </section>
   <!--banner section end-->
 
-  <!--services box start-->
+ <!--services box start-->
   <section class="why-choose-us ptb-70">
     <div class="container">
       <div class="row wow fadeInUp animated" data-wow-duration="1.5s">
-        <div class="col-md-3 col-sm-6 col-12 mb-4">
+        <div class="col-lg-3 col-md-6 col-sm-6 col-12 mb-4">
           <div class="promo-item main-promo single-promo-hover">
             <div class="promo-img">
               <span class="ti-bar-chart-alt icon-lg color-secondary d-flex float-left mb-3"></span>
@@ -44,7 +44,7 @@
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-sm-6 col-12 mb-4">
+        <div class="col-lg-3 col-md-6 col-sm-6 col-12 mb-4">
           <div class="promo-item main-promo single-promo-hover">
             <div class="promo-img">
               <span class="ti-shield icon-lg color-secondary d-flex float-left mb-3"></span>
@@ -57,7 +57,7 @@
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-sm-6 col-12 mb-4">
+        <div class="col-lg-3 col-md-6 col-sm-6 col-12 mb-4">
           <div class="promo-item main-promo single-promo-hover">
             <div class="promo-img">
               <span class="ti-check-box icon-lg color-secondary d-flex float-left mb-3"></span>
@@ -70,7 +70,7 @@
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-sm-6 col-12 mb-4">
+        <div class="col-lg-3 col-md-6 col-sm-6 col-12 mb-4">
           <div class="promo-item main-promo single-promo-hover">
             <div class="promo-img">
               <span class="ti-headphone-alt icon-lg color-secondary d-flex float-left mb-3"></span>
@@ -92,23 +92,23 @@
   <!--about section start-->
   <section class="about-us-section ptb-100 gray-light-bg">
     <div class="container">
-      <div class="row d-flex align-items-center">
-        <div class="col-md-7 col-lg-7">
-          <div class="about-us-content-wrap pr-4">
+      <div class="row align-items-center flex-column-reverse flex-md-row">
+        <div class="col-md-7 col-lg-7 mb-4">
+          <div class="about-us-content-wrap">
             <h2><span class="color-secondary">IOS App Development to</span> Make Your Life Easier</h2>
             <span class="animate-border mb-4"></span>
-            <p class="lead">Britannica Bots is a well-known iOS app development company in Gurugram, capable of
-              developing cutting-edge iOS mobile apps that will provide your organisation a competitive advantage. Users
-              of iPhones and other Apple devices are accustomed to seamless and efficient performance, so they want iOS
+            <p class="lead">Britannica Bots is a well-known IOS app development company in Gurugram, capable of
+              developing cutting-edge IOS mobile apps that will provide your organisation a competitive advantage. Users
+              of iPhones and other Apple devices are accustomed to seamless and efficient performance, so they want IOS
               mobile apps to be well-designed, user-friendly, sturdy, and lively. We have skilled app developers who
-              create iOS apps that are adaptable, upgradable, convenient, and straightforward. We collaborate with
+              create IOS apps that are adaptable, upgradable, convenient, and straightforward. We collaborate with
               start-ups to huge corporations to turn their ideas into mobile applications.</p>
             <a href="{{url('get-quote')}}" class="btn btn secondary-solid-btn"><span class="blink"></span> Lets talk
               with
               us</a>
           </div>
         </div>
-        <div class="col-md-5 col-lg-5">
+        <div class="col-md-5 col-lg-5 mb-4">
           <div class="image-frame wow fadeInRight animated" data-wow-duration="2s"><img
               src="{{url('front')}}/img/ios-app.jpg" alt="about us" class="img-fluid"></div>
         </div>
@@ -129,31 +129,31 @@
           </div>
         </div>
       </div>
-      <div class="row align-items-center">
-        <div class="col-md-7 col-lg-7">
+      <div class="row align-items-center flex-column-reverse flex-md-row">
+        <div class="col-md-7 col-lg-7 mb-4">
           <div class="why-choose-us-wrap wow zoomInDown animated" data-wow-duration="2s">
             <div class="row">
               <div class="col-md-6 col-sm-6 promo-col">
-                <div class="promo-item pb-2">
-                  <h5 class="mb-4">iOS UI/UX Design</h5>
+                <div class="promo-item pb-2 mb-4">
+                  <h5 class="mb-4">IOS UI/UX Design</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
-                  <h5 class="mb-4">Custom iOS Apps</h5>
+                <div class="promo-item pb-2 mb-4">
+                  <h5 class="mb-4">Custom IOS Apps</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Apple Watch App Development</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
-                  <h5 class="mb-4">iOS App Testing</h5>
+                <div class="promo-item pb-2 mb-4">
+                  <h5 class="mb-4">IOS App Testing</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
@@ -161,25 +161,25 @@
               </div>
 
               <div class="col-md-6 col-sm-6 promo-col">
-                <div class="promo-item pb-2">
-                  <h5 class="mb-4">iOS App Development</h5>
+                <div class="promo-item pb-2 mb-4">
+                  <h5 class="mb-4">IOS App Development</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
-                  <h5 class="mb-4">iOS Game Development</h5>
+                <div class="promo-item pb-2 mb-4">
+                  <h5 class="mb-4">IOS Game Development</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
-                  <h5 class="mb-4">Enterprise iOS Apps</h5>
+                <div class="promo-item pb-2 mb-4">
+                  <h5 class="mb-4">Enterprise IOS Apps</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">iOS Maintenance & Support</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
@@ -190,7 +190,7 @@
             </div>
           </div>
         </div>
-        <div class="col-md-5 col-lg-5">
+        <div class="col-md-5 col-lg-5 mb-4">
           <div class="image-wrap wow fadeInRight  animated" data-wow-duration="2s"><img
               src="{{url('front')}}/img/ios-app.png" alt="shape" class="img-fluid float-ani"></div>
         </div>
@@ -279,93 +279,124 @@
         </div>
       </div>
 
-      <div class="row mt-2 wow fadeInUp animated" data-wow-duration="1.5s">
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
+     <div class="row mt-2 wow fadeInUp animated" data-wow-duration="1.5s">
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
           
-          <div class=" p-4 gradient-bg roundedUp">
+         <div class="h-100">
+           <div class=" p-4 gradient-bg roundedUp">
             <img src="{{url('front')}}/img/icons/autoh.png"
           
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Automobile Engineering</b>
           </div>
+         </div>
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/b2bh.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
+          <div class="h-100">
+  <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/b2bh.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>B2B & B2C Portal</b>
           </div>
+          </div>
+        
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/bankh.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
+          <div class="h-100">
+            <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/bankh.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Banking & Finance</b>
           </div>
+          </div>
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/consth.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
+         <div class="h-100">
+           <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/consth.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Construction & Interiors</b>
           </div>
+         </div>
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/eduh.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
+         <div class="h-100">
+           <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/eduh.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Education & Learning</b>
           </div>
+         </div>
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/eventh.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+         <div class="h-100">
+           <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/eventh.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Events & Banking</b>
           </div>
+         </div>
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/insuranceh.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+          <div class="h-100">
+            <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/insuranceh.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Healthcare & Fitness</b>
           </div>
+          </div>
+          
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/logih.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+           <div class="h-100">
+             <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/logih.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Transportation & Logistics</b>
           </div>
+           </div>
+         
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/ecomh.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+           <div class="h-100">
+            <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/ecomh.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Ecommerce Solution</b>
           </div>
+           </div>
+          
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/plantah.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+           <div class="h-100">
+             <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/plantah.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Agriculture</b>
           </div>
+           </div>
+         
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/mediah.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+           <div class="h-100">
+             <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/mediah.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Entertainment Media</b>
           </div>
+           </div>
+         
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/taxih.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+           <div class="h-100">
+             <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/taxih.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Cab Aggregation</b>
           </div>
+           </div>
+         
         </div>
       </div>
     </div>
@@ -385,7 +416,7 @@
       </div>
 
       <div class="row mt-5">
-        <div class="col-lg-4 col-md-6 col-sm-6">
+        <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
           <div
             class="services-single text-center p-5 my-md-3 my-lg-3 my-sm-0 shadow-sm white-bg rounded wow zoomInDown animated"
             data-wow-duration="2s">
@@ -396,7 +427,7 @@
           </div>
         </div>
 
-        <div class="col-lg-4 col-md-6 col-sm-6">
+        <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
           <div
             class="services-single text-center p-5 my-md-3 my-lg-3 my-sm-0 shadow-sm white-bg rounded wow zoomInDown animated"
             data-wow-duration="2.5s">
@@ -407,7 +438,7 @@
           </div>
         </div>
 
-        <div class="col-lg-4 col-md-6 col-sm-6">
+        <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
           <div
             class="services-single text-center p-5 my-md-3 my-lg-3 my-sm-0 shadow-sm white-bg rounded wow zoomInDown animated"
             data-wow-duration="3s">
@@ -643,14 +674,14 @@
     <div class="container">
       <div class="row justify-content-around align-items-center">
         <div class="col-md-7">
-          <div class="subscribe-content">
+          <div class="subscribe-content text-sm-center text-md-left text-lg-left ">
             <h3 class="mb-1">Best Agency to Grow Your Business</h3>
             <p>Rapidiously engage fully tested e-commerce with progressive architectures.</p>
           </div>
         </div>
         <div class="col-md-4">
-          <div class="action-btn text-lg-right text-sm-left">
-            <a href="{{url('contact')}}" class="btn secondary-solid-btn">Get in touch with us</a>
+          <div class="action-btn text-lg-right text-sm-center text-center">
+            <a href="{{ url('contact') }}" class="btn secondary-solid-btn">Get in touch with us</a>
           </div>
         </div>
       </div>

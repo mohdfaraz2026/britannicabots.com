@@ -112,23 +112,21 @@
                       <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 mb-3 ">
                         <h3 class="designings-headings">Website Designing</h3>
                         <div class="mega-link update-llinks">
-                          <a href="{{ url('/') }}/static-website-designing/"><i class="fa fa-circle"
-                              aria-hidden="true"></i>
-
+                          <a href="{{ url('/') }}/static-website-designing/">
+<i class="fa fa-file-code-o mr-3"></i>
                             Static Website Designing</a>
-                          <a href="{{ url('/') }}/dynamic-website-designing/"><i class="fa fa-circle"
-                              aria-hidden="true"></i>
-
+                          <a href="{{ url('/') }}/dynamic-website-designing/">
+<i class="fa fa-cogs mr-3"></i>
                             Dynamic Website Designing</a>
-                          <a href="{{ url('/') }}/landing-page-website-designing/"><i class="fa fa-circle"
-                              aria-hidden="true"></i>
+                          <a href="{{ url('/') }}/landing-page-website-designing/">
+<i class="fa fa-flag mr-3"></i>
                             Landing Page Website Designing</a>
-                          <a href="{{ url('/') }}/website-re-designing/"><i class="fa fa-circle"
-                              aria-hidden="true"></i>
+                          <a href="{{ url('/') }}/website-re-designing/">
+                            <i class="fa fa-refresh mr-3"></i> 
                             Website
                             Re-Designing</a>
-                          <a href="{{ url('/') }}/website-maintenance/"><i class="fa fa-circle"
-                              aria-hidden="true"></i>
+                          <a href="{{ url('/') }}/website-maintenance/">
+                            <i class="fa fa-wrench mr-3"></i>
                             Website
                             Maintenance</a>
                         </div>
@@ -137,21 +135,21 @@
                       <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 mb-3 ">
                         <h3 class="designings-headings">Website Development</h3>
                         <div class="mega-link update-llinks">
-                          <a href="{{ url('/') }}/cms-web-development/"><i class="fa fa-circle"
-                              aria-hidden="true"></i>
-                            CMS Web
+                          <a href="{{ url('/') }}/cms-web-development/">
+<i class="fa fa-database mr-3"></i>
+                          CMS Web
                             Development</a>
-                          <a href="{{ url('/') }}/web-development/"><i class="fa fa-circle"
-                              aria-hidden="true"></i>
+                          <a href="{{ url('/') }}/web-development/">
+<i class="fa fa-code mr-3"></i> 
 
                             Web
                             Development</a>
-                          <a href="{{ url('/') }}/ecommerce-web-development/"><i class="fa fa-circle"
-                              aria-hidden="true"></i>
+                          <a href="{{ url('/') }}/ecommerce-web-development/">
 
+<i class="fa fa-shopping-cart mr-3"></i>
                             Ecommerce Web Development</a>
-                          <a href="{{ url('/') }}/shopify-website-development/"><i class="fa fa-circle"
-                              aria-hidden="true"></i>
+                          <a href="{{ url('/') }}/shopify-website-development/">
+<i class="fa fa-cart-plus mr-3"></i>
 
                             Shopify Website Development</a>
                         </div>
@@ -160,16 +158,15 @@
                       <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 mb-3 ">
                         <h3 class="designings-headings">Graphic Designing</h3>
                         <div class="mega-link update-llinks">
-                          <a href="{{ url('/') }}/logo-design/"><i class="fa fa-circle" aria-hidden="true"></i>
+                          <a href="{{ url('/') }}/logo-design/">
+                            <i class="fa fa-paint-brush mr-3"></i>
                             Logo Design</a>
-                          <a href="{{ url('/') }}/brochure-design/"><i class="fa fa-circle"
-                              aria-hidden="true"></i>
-
+                          <a href="{{ url('/') }}/brochure-design/">
+<i class="fa fa-file-pdf-o mr-3"></i>
                             Brochure
                             Design</a>
-                          <a href="{{ url('/') }}/social-creative/"><i class="fa fa-circle"
-                              aria-hidden="true"></i>
-
+                          <a href="{{ url('/') }}/social-creative/">
+<i class="fa fa-share-alt mr-3"></i>
                             Social
                             Creative</a>
                         </div>
@@ -178,12 +175,12 @@
                       <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 mb-3 ">
                         <h3 class="designings-headings">App Development</h3>
                         <div class="mega-link update-llinks">
-                          <a href="{{ url('/') }}/android-app-development/"><i class="fa fa-circle"
-                              aria-hidden="true"></i>
+                          <a href="{{ url('/') }}/android-app-development/">
 
+<i class="fa fa-mobile mr-3"></i>
                             Android App development</a>
-                          <a href="{{ url('/') }}/ios-app-development/"><i class="fa fa-circle"
-                              aria-hidden="true"></i>
+                          <a href="{{ url('/') }}/ios-app-development/">
+                            <i class="fa fa-tablet mr-3"></i>
                             IOS App
                             development</a>
                         </div>
@@ -192,13 +189,11 @@
                       <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 mb-3 ">
                         <h3 class="designings-headings">Digital Marketing</h3>
                         <div class="mega-link update-llinks">
-                          <a href="{{ url('/') }}/search-engine-optimization/"><i class="fa fa-circle"
-                              aria-hidden="true"></i>
-
+                          <a href="{{ url('/') }}/search-engine-optimization/">
+<i class="fa fa-search mr-3"></i>
                             Search Engine Optimization</a>
-                          <a href="{{ url('/') }}/social-media-optimization/"><i class="fa fa-circle"
-                              aria-hidden="true"></i>
-
+                          <a href="{{ url('/') }}/social-media-optimization/">
+<i class="fa fa-thumbs-up mr-3"></i>
                             Social Media Optimization</a>
                         </div>
                       </div>
@@ -206,13 +201,11 @@
                       <div class="col-12 col-sm-12 col-md-6 col-lg-6 col-xl-4 mb-3 ">
                         <h3 class="designings-headings">Other Services</h3>
                         <div class="mega-link update-llinks">
-                          <a href="{{ url('/') }}/payment-gateway-integration/"><i class="fa fa-circle"
-                              aria-hidden="true"></i>
-
+                          <a href="{{ url('/') }}/payment-gateway-integration/">
+<i class="fa fa-credit-card mr-3"></i>
                             Payment Gateway Integration</a>
-                          <a href="{{ url('/') }}/api-development/"><i class="fa fa-circle"
-                              aria-hidden="true"></i>
-
+                          <a href="{{ url('/') }}/api-development/">
+<i class="fa fa-plug mr-3"></i>
                             API
                             Development</a>
                         </div>
@@ -275,7 +268,10 @@
                                     @foreach ($row->subCategories as $item)
                                       <div class="col-lg-6">
                                         <a href="{{ route('hire.resources.subcategory', ['category_slug' => $row->category_slug, 'sub_category_slug' => $item->sub_category_slug]) }}"
-                                          class="developers">{{ $item->sub_category_name }}</a>
+
+                                          class="developers">  <i class="fa fa-mobile mr-2"></i> {{ $item->sub_category_name }}</a>
+                                          <!-- -icons÷ -->
+                                          
                                       </div>
                                     @endforeach
                                   </div>
@@ -312,7 +308,7 @@
                                       @foreach ($row->subCategories as $item)
                                         <div class="col-lg-12">
                                           <a class="developers"
-                                            href="{{ route('hire.resources.subcategory', ['category_slug' => $row->category_slug, 'sub_category_slug' => $item->sub_category_slug]) }}">{{ $item->sub_category_name }}</a>
+                                            href="{{ route('hire.resources.subcategory', ['category_slug' => $row->category_slug, 'sub_category_slug' => $item->sub_category_slug]) }}"> <i class="fa fa-mobile mr-2" ></i>  {{ $item->sub_category_name }}</a>
                                         </div>
                                       @endforeach
                                     </div>
@@ -352,7 +348,7 @@
                           <div class="row">
                             <div class="col-12 col-sm-6 col-md-6 col-lg-4 mb-3">
                               <a class=" mainlinks" href="{{ url('/blogs') }}/">
-                                <span> Blogs <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                                <span> <i class="fa fa-pencil-square-o "></i> Blogs <i class="fa fa-arrow-right main-rr" aria-hidden="true"></i>
                                 </span>
                                 <p>Discover brief insights and articles.
 
@@ -361,7 +357,7 @@
                             </div>
                             <div class="col-12 col-sm-6 col-md-6 col-lg-4 mb-3">
                               <a class=" mainlinks" href="{{ url('/career') }}/">
-                                <span> Career <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                                <span><i class="fa fa-briefcase"></i> Career <i class="fa fa-arrow-right main-rr" aria-hidden="true"></i>
                                 </span>
                                 <p>Discover brief insights and articles.
 
@@ -370,7 +366,7 @@
                             </div>
                             <div class="col-12 col-sm-6 col-md-6 col-lg-4 mb-3">
                               <a class=" mainlinks" href="{{ url('/portfolio') }}/">
-                                <span>Portfolio <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                                <span><i class="fa fa-archive "></i> Portfolio <i class="fa fa-arrow-right main-rr" aria-hidden="true"></i>
                                 </span>
                                 <p>Discover brief insights and articles.
 
@@ -380,57 +376,12 @@
                             <div class="col-12 col-sm-6 col-md-6 col-lg-4 mb-3">
                               <a class=" mainlinks" href="{{ asset('brochure/BritannicaBots-Brochures.pdf') }}"
                                 target="_blank">
-                                <span>Download brochure <i class="fa fa-arrow-right" aria-hidden="true"></i>
+                                <span><i class="fa fa-download "></i>  Download brochure <i class="fa fa-arrow-right main-rr" aria-hidden="true"></i>
                                 </span>
                                 <p>Download our brochure to explore Britannica Bots in detail.</p>
                               </a>
                             </div>
-                            <!-- <div class="col-12 col-sm-6 col-md-6 col-lg-4 mb-3">
-                              <a class=" mainlinks" href="{{ url('/blogs') }}/">
-                                <span>Tech news <i class="fa fa-arrow-right" aria-hidden="true"></i>
-                                </span>
-                                <p>Stay alert on latest tech happenings.
-
-                                </p>
-                              </a>
-                            </div>
-
-                            <div class="col-12 col-sm-4 col-md-4">
-                              <a class=" mainlinks" href="{{ url('/blogs') }}/">
-                                <span>Latest Blogs <i class="fa fa-arrow-right" aria-hidden="true"></i>
-                                </span>
-                                <p>Discover brief insights and articles.
-
-                                </p>
-                              </a>
-                            </div> -->
-                            <!-- <div class="col-12 col-sm-4 col-md-4">
-                              <a class=" mainlinks" href="{{ url('/blogs') }}/">
-                                <span>Latest Blogs <i class="fa fa-arrow-right" aria-hidden="true"></i>
-                                </span>
-                                <p>Discover brief insights and articles.
-
-                                </p>
-                              </a>
-                            </div>
-                            <div class="col-12 col-sm-4 col-md-4">
-                              <a class=" mainlinks" href="{{ url('/blogs') }}/">
-                                <span>Latest Blogs <i class="fa fa-arrow-right" aria-hidden="true"></i>
-                                </span>
-                                <p>Discover brief insights and articles.
-
-                                </p>
-                              </a>
-                            </div>
-                            <div class="col-12 col-sm-4 col-md-4">
-                              <a class=" mainlinks" href="{{ url('/blogs') }}/" href="{{ url('/blogs') }}/">
-                                <span>Latest Blogs <i class="fa fa-arrow-right" aria-hidden="true"></i>
-                                </span>
-                                <p>Discover brief insights and articles.
-
-                                </p>
-                              </a>
-                            </div> -->
+                            
 
                           </div>
                         </div>
@@ -443,7 +394,7 @@
 
               </ul>
             </li>
-            <li class="nav-item dropdown">
+            <li class="nav-item dropdown my-auto"> 
               <a href="{{ url('/get-quote') }}/" class="btn secondary-solid-btn check-btn"><i
                   class="fas fa-pencil-alt mr-1"></i> Get Quote</a>
             </li>

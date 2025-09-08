@@ -27,11 +27,11 @@
   </section>
   <!--banner section end-->
 
-  <!--services box start-->
+<!--services box start-->
   <section class="why-choose-us ptb-70">
     <div class="container">
       <div class="row wow fadeInUp animated" data-wow-duration="1.5s">
-        <div class="col-md-3 col-sm-6 col-12 mb-4">
+        <div class="col-lg-3 col-md-6 col-sm-6 col-12 mb-4">
           <div class="promo-item main-promo single-promo-hover">
             <div class="promo-img">
               <span class="ti-bar-chart-alt icon-lg color-secondary d-flex float-left mb-3"></span>
@@ -44,7 +44,7 @@
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-sm-6 col-12 mb-4">
+        <div class="col-lg-3 col-md-6 col-sm-6 col-12 mb-4">
           <div class="promo-item main-promo single-promo-hover">
             <div class="promo-img">
               <span class="ti-shield icon-lg color-secondary d-flex float-left mb-3"></span>
@@ -57,7 +57,7 @@
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-sm-6 col-12 mb-4">
+        <div class="col-lg-3 col-md-6 col-sm-6 col-12 mb-4">
           <div class="promo-item main-promo single-promo-hover">
             <div class="promo-img">
               <span class="ti-check-box icon-lg color-secondary d-flex float-left mb-3"></span>
@@ -70,7 +70,7 @@
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-sm-6 col-12 mb-4">
+        <div class="col-lg-3 col-md-6 col-sm-6 col-12 mb-4">
           <div class="promo-item main-promo single-promo-hover">
             <div class="promo-img">
               <span class="ti-headphone-alt icon-lg color-secondary d-flex float-left mb-3"></span>
@@ -94,7 +94,7 @@
     <div class="container">
       <div class="row d-flex align-items-center">
         <div class="col-md-7 col-lg-7">
-          <div class="about-us-content-wrap pr-4">
+          <div class="about-us-content-wrap">
             <h2><span class="color-secondary">Best Website</span> Maintenance Company in Gurugram</h2>
             <span class="animate-border mb-4"></span>
             <p>The ability to keep the website breathing is a crucial part of website maintenance. It is a common
@@ -139,25 +139,25 @@
           <div class="why-choose-us-wrap wow zoomInDown animated" data-wow-duration="2s">
             <div class="row">
               <div class="col-md-6 col-sm-6 promo-col">
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Secure</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Responsive</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">SEO-Optimized</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Fast</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
@@ -166,25 +166,25 @@
               </div>
 
               <div class="col-md-6 col-sm-6 promo-col">
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Flexible</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Scalable</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Maintainable</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Highly Usable</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
@@ -217,93 +217,124 @@
         </div>
       </div>
 
-      <div class="row mt-2 wow fadeInUp animated" data-wow-duration="1.5s">
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
+       <div class="row mt-2 wow fadeInUp animated" data-wow-duration="1.5s">
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
           
-          <div class=" p-4 gradient-bg roundedUp">
+         <div class="h-100">
+           <div class=" p-4 gradient-bg roundedUp">
             <img src="{{url('front')}}/img/icons/autoh.png"
           
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Automobile Engineering</b>
           </div>
+         </div>
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/b2bh.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
+          <div class="h-100">
+  <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/b2bh.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>B2B & B2C Portal</b>
           </div>
+          </div>
+        
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/bankh.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
+          <div class="h-100">
+            <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/bankh.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Banking & Finance</b>
           </div>
+          </div>
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/consth.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
+         <div class="h-100">
+           <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/consth.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Construction & Interiors</b>
           </div>
+         </div>
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/eduh.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
+         <div class="h-100">
+           <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/eduh.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Education & Learning</b>
           </div>
+         </div>
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/eventh.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+         <div class="h-100">
+           <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/eventh.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Events & Banking</b>
           </div>
+         </div>
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/insuranceh.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+          <div class="h-100">
+            <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/insuranceh.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Healthcare & Fitness</b>
           </div>
+          </div>
+          
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/logih.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+           <div class="h-100">
+             <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/logih.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Transportation & Logistics</b>
           </div>
+           </div>
+         
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/ecomh.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+           <div class="h-100">
+            <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/ecomh.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Ecommerce Solution</b>
           </div>
+           </div>
+          
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/plantah.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+           <div class="h-100">
+             <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/plantah.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Agriculture</b>
           </div>
+           </div>
+         
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/mediah.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+           <div class="h-100">
+             <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/mediah.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Entertainment Media</b>
           </div>
+           </div>
+         
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/taxih.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+           <div class="h-100">
+             <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/taxih.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Cab Aggregation</b>
           </div>
+           </div>
+         
         </div>
       </div>
     </div>

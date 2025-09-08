@@ -9,8 +9,8 @@
   <!--banner section start-->
   <section class="ptb-70 gradient-bg">
     <div class="container">
-      <div class="row align-items-center">
-        <div class="col-md-12 col-lg-6">
+      <div class="row align-items-center flex-column-reverse flex-md-row">
+        <div class="col-md-6 col-lg-6 mb-4">
           <div class="hero-slider-content text-white">
             <h1 class="text-white">Who are we?</h1>
             <p class="lead">Britannica Bots creates digital tools that enable businesses to operate in an original and
@@ -21,7 +21,7 @@
                 EXPLORE NOW</a></div>
           </div>
         </div>
-        <div class="col-md-12 col-lg-6">
+        <div class="col-md-6 col-lg-6 mb-4">
           <div class="wow fadeInRight animated" data-wow-duration="2s"><img src="{{ url('/front/') }}/img/work2.svg"
               class="img-fluid float-ani" alt="hero"></div>
         </div>
@@ -41,7 +41,7 @@
           </div>
         </div>
         <div class="col-md-8 col-lg-8">
-          <div class="about-us-content-wrap pl-4">
+          <div class="about-us-content-wrap">
             <h2 class="font-weight-bolder">What <span class="color-secondary">we do?</span></h2>
             <span class="animate-border mb-4"></span>
             <p class="lead">We brainstorm and create innovative, affordable web applications and mobile apps that aid
@@ -59,9 +59,9 @@
 
   <section class="about-us-section ptb-100">
     <div class="container">
-      <div class="row d-flex align-items-center">
-        <div class="col-md-8 col-lg-8">
-          <div class="about-us-content-wrap pr-4">
+      <div class="row d-flex align-items-center flex-column-reverse flex-md-row">
+        <div class="col-md-8 col-lg-8 mb-4">
+          <div class="about-us-content-wrap">
             <h2 class="font-weight-bolder">Our <span class="color-secondary">Goal</span></h2>
             <span class="animate-border mb-4"></span>
             <p class="lead">Our goal is to apply a special approach that combines both established and cutting-edge
@@ -70,7 +70,7 @@
               items, our goal is to earn our customers' trust.</p>
           </div>
         </div>
-        <div class="col-md-4 col-lg-4">
+        <div class="col-md-4 col-lg-4 mb-4">
           <div class="wow fadeInRight animated" data-wow-duration="2s">
             <div class="custom-port-col-image w-anuimation-image4"><img alt="Britannica Bots"
                 src="{{ url('/front/') }}/img/goal.png">
@@ -94,7 +94,7 @@
           </div>
         </div>
         <div class="col-md-8 col-lg-8">
-          <div class="about-us-content-wrap pl-4">
+          <div class="about-us-content-wrap">
             <h2 class="font-weight-bolder">How do <span class="color-secondary">we operate?</span></h2>
             <span class="animate-border mb-4"></span>
             <p class="lead">At all times, our staff acts in our clients' best interests. Our team at Britannica Bots
@@ -110,9 +110,9 @@
 
   <section class="about-us-section ptb-100">
     <div class="container">
-      <div class="row d-flex align-items-center">
-        <div class="col-md-8 col-lg-8">
-          <div class="about-us-content-wrap pr-4">
+      <div class="row d-flex align-items-center flex-column-reverse flex-md-row">
+        <div class="col-md-8 col-lg-8 mb-4">
+          <div class="about-us-content-wrap">
             <h2 class="font-weight-bolder">Our <span class="color-secondary">Priority</span></h2>
             <span class="animate-border mb-4"></span>
             <p class="lead">Our staff constantly aspires to excellence and works to strike a balance between optimism
@@ -122,7 +122,7 @@
               clients.</p>
           </div>
         </div>
-        <div class="col-md-4 col-lg-4">
+        <div class="col-md-4 col-lg-4 mb-4">
           <div class="wow fadeInRight animated" data-wow-duration="2s">
             <div class="custom-port-col-image w-anuimation-image4"><img alt="Britannica Bots"
                 src="{{ url('/front/') }}/img/priority.jpg"></div>
@@ -138,9 +138,9 @@
 
   <section class="about-us-section ptb-100">
     <div class="container">
-      <div class="row d-flex align-items-center">
-        <div class="col-md-7 col-lg-7">
-          <div class="about-us-content-wrap pr-4">
+      <div class="row d-flex align-items-center flex-column-reverse flex-md-row">
+        <div class="col-md-7 col-lg-7 mb-4">
+          <div class="about-us-content-wrap">
             <h2 class="font-weight-bolder">Our <span class="color-secondary">Vision</span></h2>
             <span class="animate-border mb-4"></span>
             <p>Every firm must adjust adaptability and evolve consistently with software development upgrades in the
@@ -157,7 +157,7 @@
               flexible techniques, and a superior user experience.</p>
           </div>
         </div>
-        <div class="col-md-5 col-lg-5">
+        <div class="col-md-5 col-lg-5 mb-4">
           <div class="image-frame wow fadeInRight  animated" data-wow-duration="2s"><img
               src="{{ url('/front/') }}/img/static-web.jpg" alt="about us" class="img-fluid"></div>
         </div>
@@ -178,8 +178,8 @@
           </div>
         </div>
       </div>
-      <div class="row align-items-center">
-        <div class="col-md-7 col-lg-7">
+      <div class="row align-items-center flex-column-reverse flex-md-row">
+        <div class="col-md-7 col-lg-7 mb-4">
           <div class="why-choose-us-wrap wow zoomInDown  animated" data-wow-duration="2s"
             style="visibility: visible; animation-duration: 2s; animation-name: zoomInDown;">
             <div class="row">
@@ -240,7 +240,7 @@
             </div>
           </div>
         </div>
-        <div class="col-md-5 col-lg-5">
+        <div class="col-md-5 col-lg-5 mb-4">
           <div class="image-wrap wow fadeInRight  animated" data-wow-duration="2s"><img
               src="{{ url('/front/') }}/img/dynamik-web2.png" alt="shape" class="img-fluid float-ani"></div>
         </div>
@@ -253,8 +253,8 @@
 
   <section class="why-choose-us ptb-100">
     <div class="container">
-      <div class="row justify-content-center">
-        <div class="col-md-7 col-lg-7">
+      <div class="row justify-content-center flex-column-reverse flex-md-row">
+        <div class="col-md-7 col-lg-7 mb-4">
           <div class="section-heading">
             <h2 class="font-weight-bolder">Concerning <strong class="color-secondary font-weight-bolder">Britannica
                 Bots</strong></h2>
@@ -279,7 +279,7 @@
             </ul>
           </div>
         </div>
-        <div class="col-md-5 col-lg-5">
+        <div class="col-md-5 col-lg-5 mb-4">
           <div class="wow fadeInRight  animated" data-wow-duration="2s">
             <div class="custom-port-col-image w-anuimation-image4"><img alt="Britannica Bots"
                 src="{{ url('/front/') }}/img/about.png">

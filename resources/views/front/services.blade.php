@@ -7,11 +7,11 @@
 <div class="main pt-80">
 
   <!--banner section start-->
-  <section class="hero-equal-height"
+  <section class="py-5 hero-equal-height"
     style="background: url('{{ url('/front/') }}/img/hero-bg-1.jpg')no-repeat center center / cover">
     <div class="container">
-      <div class="row align-items-center">
-        <div class="col-md-12 col-lg-5">
+      <div class="row align-items-center flex-column-reverse flex-md-row">
+        <div class="col-md-6  col-lg-6 mb-4">
           <div class="hero-slider-content text-white pt-4">
             {{-- <span>Loream Ipsum Loream Ipsum</span> --}}
             <h1 class="text-white">Top-Notch Digital Services Ensuring The Growth Of Your Business</h1>
@@ -19,7 +19,7 @@
             <div class="action-btns mt-3"><a href="#start" class="btn secondary-solid-btn">Get Start Now</a></div>
           </div>
         </div>
-        <div class="col-md-12 col-lg-7">
+        <div class="col-md-6 col-lg-6 mb-4">
           <div class="image-wrap wow fadeInRight animated" data-wow-duration="2s"><img
               src="{{ url('/front/') }}/img/t2-hero-img.svg" alt="hero" class="img-fluid float-ani ml-auto"></div>
         </div>
@@ -32,7 +32,7 @@
   <section class="why-choose-us ptb-100" id="start">
     <div class="container">
       <div class="row justify-content-center">
-        <div class="col-md-10 col-lg-9">
+        <div class="col-md-10 col-lg-9 mb-4">
           <div class="section-heading text-center">
             <h2><strong class="color-secondary">Services</strong> To Grow Business Faster</h2>
             <span class="animate-border mr-auto ml-auto mb-4"></span>
@@ -42,15 +42,15 @@
         </div>
       </div>
       <div class="row align-items-center">
-        <div class="col-md-6 col-lg-5">
+        <div class="col-md-12 col-lg-4 mb-4">
           <div class="image-wrap wow fadeInLeft animated" data-wow-duration="2s"><img
               src="{{ url('/front/') }}/img/tab-img.png" alt="why choose us" class="img-fluid m-auto float-ani"></div>
         </div>
-        <div class="col-md-6 col-lg-7">
+        <div class="col-md-12 col-lg-8 mb-4">
           <div class="why-choose-us-wrap wow zoomInDown animated" data-wow-duration="2s">
             <div class="row">
-              <div class="col-md-4 col-sm-4 promo-col">
-                <a href="#app">
+              <div class="col-12 col-lg-4 col-md-6 col-sm-6 mb-4 ">
+                <a class="h-100 proomo-bx" href="#app">
                   <div class="promo-item pb-3">
                     <div class="promo-img">
                       <span class="ti-mobile icon-lg color-secondary d-block mb-4"></span>
@@ -64,7 +64,10 @@
                     </div>
                   </div>
                 </a>
-                <a href="#digital">
+               
+              </div>
+              <div class="col-12 col-lg-4 col-md-6 col-sm-6 mb-4">
+                 <a class="h-100 proomo-bx" href="#digital">
                   <div class="promo-item pb-3">
                     <div class="promo-img">
                       <span class="ti-announcement icon-lg color-secondary d-block mb-4"></span>
@@ -78,8 +81,8 @@
                   </div>
                 </a>
               </div>
-              <div class="col-md-4 col-sm-4 promo-col">
-                <a href="#design">
+              <div class="col-12 col-lg-4 col-md-6 col-sm-6 mb-4">
+                 <a class="h-100 proomo-bx" href="#design">
                   <div class="promo-item pb-3">
                     <div class="promo-img">
                       <span class="ti-desktop icon-lg color-secondary d-block mb-4"></span>
@@ -93,7 +96,28 @@
                     </div>
                   </div>
                 </a>
-                <a href="#graphic">
+              </div>
+              <div class="col-12 col-lg-4 col-md-6 col-sm-6 mb-4">
+                 <a class="h-100 proomo-bx" href="#development">
+                  <div class="promo-item pb-3">
+                    <div class="promo-img">
+                      <span class="ti-cup icon-lg color-secondary d-block mb-4"></span>
+                    </div>
+                    <h5 class="mb-2">Web<br>Development</h5>
+                    <p>Scalable solutions built for digital success.
+</p>
+                    <span class="ti-arrow-right ani-arrow"></span>
+                    <div class="promo-bottom-shape">
+                      <img src="{{ url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
+                    </div>
+                  </div>
+                </a>
+              </div>
+              
+             
+              <div class="col-12 col-lg-4 col-md-6 col-sm-6 mb-4 ">
+               
+                <a class="h-100 proomo-bx" href="#graphic">
                   <div class="promo-item pb-3">
                     <div class="promo-img">
                       <span class="ti-brush icon-lg color-secondary d-block mb-4"></span>
@@ -108,22 +132,9 @@
                   </div>
                 </a>
               </div>
-              <div class="col-md-4 col-sm-4 promo-col">
-                <a href="#development">
-                  <div class="promo-item pb-3">
-                    <div class="promo-img">
-                      <span class="ti-cup icon-lg color-secondary d-block mb-4"></span>
-                    </div>
-                    <h5 class="mb-2">Web<br>Development</h5>
-                    <p>Scalable solutions built for digital success.
-</p>
-                    <span class="ti-arrow-right ani-arrow"></span>
-                    <div class="promo-bottom-shape">
-                      <img src="{{ url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
-                    </div>
-                  </div>
-                </a>
-                <a href="#other">
+              <div class="col-12 col-lg-4 col-md-6 col-sm-6 mb-4 ">
+               
+                <a class="h-100 proomo-bx" href="#other">
                   <div class="promo-item pb-3">
                     <div class="promo-img">
                       <span class="ti-settings icon-lg color-secondary d-block mb-4"></span>
@@ -148,9 +159,9 @@
   <!--services section start-->
   <section class="about-us-section ptb-100 gray-light-bg" id="design">
     <div class="container">
-      <div class="row d-flex align-items-center">
-        <div class="col-md-7 col-lg-7">
-          <div class="about-us-content-wrap pr-4">
+      <div class="row align-items-center flex-column-reverse flex-lg-row">
+        <div class="col-md-12 col-lg-7 mb-4 ">
+          <div class="about-us-content-wrap">
             <h2>WEBSITE <span class="color-secondary">DESIGNING</span></h2>
             <span class="animate-border mb-4"></span>
             <p>Britannica Bots being one of the best website designing company offerings include various web design
@@ -179,7 +190,7 @@
             </div>
           </div>
         </div>
-        <div class="col-md-5 col-lg-5 wow fadeInRight animated" data-wow-duration="2s">
+        <div class="col-md-12 col-lg-5 mb-4 wow fadeInRight animated" data-wow-duration="2s">
           <div class="image-frame"><img src="{{ url('/front/') }}/img/services/web-designing.jpg" alt="about us"
               class="img-fluid"></div>
         </div>
@@ -190,13 +201,13 @@
   <section class="about-us-section ptb-100" id="development">
     <div class="container">
       <div class="row d-flex align-items-center">
-        <div class="col-md-5 col-lg-5 wow fadeInLeft animated" data-wow-duration="2s">
+        <div class="col-md-12 col-lg-5 mb-4 wow fadeInLeft animated" data-wow-duration="2s">
           <div class="image-frame-left"><img src="{{ url('/front/') }}/img/services/web-development.jpg" alt="about us"
               class="img-fluid">
           </div>
         </div>
-        <div class="col-md-7 col-lg-7">
-          <div class="about-us-content-wrap pl-5">
+        <div class="col-md-12 col-lg-7 mb-4">
+          <div class="about-us-content-wrap ">
             <h2>WEBSITE <span class="color-secondary">DEVELOPMENT</span></h2>
             <span class="animate-border mb-4"></span>
             <p>Britannica Bots Expertise in robust & dynamic development starting from website CMS, web portal,
@@ -230,12 +241,12 @@
 
   <section class="about-us-section ptb-100 gray-light-bg" id="app">
     <div class="container">
-      <div class="row d-flex align-items-center">
-        <div class="col-md-7 col-lg-7">
-          <div class="about-us-content-wrap pr-4">
+      <div class="row align-items-center flex-column-reverse flex-lg-row">
+        <div class="col-md-12 col-lg-7 mb-4">
+          <div class="about-us-content-wrap">
             <h2>APP <span class="color-secondary">DEVELOPMENT</span></h2>
             <span class="animate-border mb-4"></span>
-            <p>We are top Android & iOS App development company, designing and developing native applications,
+            <p>We are top Android & IOS App development company, designing and developing native applications,
               cross-platform applications, Hybrid applications and progressive applications. With consumers being more
               digitized & mobile friendly, your business deserves a excellent performimg & user friendly mobile
               applications. The mobile app has becomes one of the crucial part for every individual, whether it is
@@ -257,7 +268,7 @@
             </div>
           </div>
         </div>
-        <div class="col-md-5 col-lg-5 wow fadeInRight animated" data-wow-duration="2s">
+        <div class="col-md-12 col-lg-5 mb-4 wow fadeInRight animated" data-wow-duration="2s">
           <div class="image-frame"><img src="{{ url('/front/') }}/img/services/app.jpg" alt="about us"
               class="img-fluid"></div>
         </div>
@@ -269,12 +280,12 @@
   <section class="about-us-section ptb-100" id="digital">
     <div class="container">
       <div class="row d-flex align-items-center">
-        <div class="col-md-5 col-lg-5 wow fadeInLeft animated" data-wow-duration="2s">
+        <div class="col-md-12 col-lg-5 wow fadeInLeft animated" data-wow-duration="2s">
           <div class="image-frame-left"><img src="{{ url('/front/') }}/img/services/digital.jpg" alt="about us"
               class="img-fluid"></div>
         </div>
-        <div class="col-md-7 col-lg-7">
-          <div class="about-us-content-wrap pl-5">
+        <div class="col-md-12 col-lg-7">
+          <div class="about-us-content-wrap">
             <h2>DIGITAL <span class="color-secondary">MARKETING</span></h2>
             <span class="animate-border mb-4"></span>
             <p>We offer SEO Services for all websites including corporate websites, e-commerce websites, and blogs. Do
@@ -306,12 +317,12 @@
 
   <section class="about-us-section ptb-100 gray-light-bg" id="graphic">
     <div class="container">
-      <div class="row d-flex align-items-center">
-        <div class="col-md-7 col-lg-7">
-          <div class="about-us-content-wrap pr-4">
+      <div class="row align-items-center flex-column-reverse flex-lg-row">
+        <div class="col-md-12 col-lg-7 mb-4">
+          <div class="about-us-content-wrap">
             <h2>GRAPHIC <span class="color-secondary">DESIGN</span></h2>
             <span class="animate-border mb-4"></span>
-            <p>We are top Android & iOS App development company, designing and developing native applications,
+            <p>We are top Android & IOS App development company, designing and developing native applications,
               cross-platform applications, Hybrid applications and progressive applications. With consumers being more
               digitized & mobile friendly, your business deserves a excellent performimg & user friendly mobile
               applications. The mobile app has becomes one of the crucial part for every individual, whether it is
@@ -335,7 +346,7 @@
             </div>
           </div>
         </div>
-        <div class="col-md-5 col-lg-5 wow fadeInRight animated" data-wow-duration="2s">
+        <div class="col-md-12 col-lg-5 mb-4 wow fadeInRight animated" data-wow-duration="2s">
           <div class="image-frame"><img src="{{ url('/front/') }}/img/services/graphic.jpg" alt="about us"
               class="img-fluid"></div>
         </div>
@@ -346,12 +357,12 @@
   <section class="about-us-section ptb-100" id="other">
     <div class="container">
       <div class="row d-flex align-items-center">
-        <div class="col-md-5 col-lg-5 wow fadeInLeft animated" data-wow-duration="2s">
+        <div class="col-md-12 col-lg-5 mb-4 wow fadeInLeft animated" data-wow-duration="2s">
           <div class="image-frame-left"><img src="{{ url('/front/') }}/img/services/other.jpg" alt="about us"
               class="img-fluid"></div>
         </div>
-        <div class="col-md-7 col-lg-7">
-          <div class="about-us-content-wrap pl-5">
+        <div class="col-md-12 col-lg-7 mb-4">
+          <div class="about-us-content-wrap">
             <h2>OTHER <span class="color-secondary">SERVICES</span></h2>
             <span class="animate-border mb-4"></span>
             <p>We are the top Payment Gateway Services Company in Delhi,Delhi Ncr,Bihar,India. A payment gateway is an
@@ -400,8 +411,8 @@
       </div>
 
 
-      <div class="row mt-5">
-        <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
+      <div class="row mt-5 justify-content-center">
+        <div class="col-lg-4 col-md-6 col-sm-12  mb-4">
           <div
             class="services-single text-center p-5 my-md-3 my-lg-3 my-sm-0 shadow-sm white-bg rounded wow zoomInDown animated"
             data-wow-duration="2s">
@@ -413,7 +424,7 @@
           </div>
         </div>
 
-        <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
+        <div class="col-lg-4 col-md-6 col-sm-12  mb-4">
           <div
             class="services-single text-center p-5 my-md-3 my-lg-3 my-sm-0 shadow-sm white-bg rounded wow zoomInDown animated"
             data-wow-duration="2.5s">
@@ -425,7 +436,7 @@
           </div>
         </div>
 
-        <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
+        <div class="col-lg-4 col-md-6 col-sm-12  mb-4">
           <div
             class="services-single text-center p-5 my-md-3 my-lg-3 my-sm-0 shadow-sm white-bg rounded wow zoomInDown animated"
             data-wow-duration="3s">
@@ -447,13 +458,13 @@
     <div class="container">
       <div class="row justify-content-around align-items-center">
         <div class="col-md-7">
-          <div class="subscribe-content">
+          <div class="subscribe-content text-sm-center text-md-left text-lg-left ">
             <h3 class="mb-1">Best Agency to Grow Your Business</h3>
             <p>Rapidiously engage fully tested e-commerce with progressive architectures.</p>
           </div>
         </div>
         <div class="col-md-4">
-          <div class="action-btn text-lg-right text-sm-left">
+          <div class="action-btn text-lg-right text-sm-center text-center">
             <a href="{{ url('contact') }}" class="btn secondary-solid-btn">Get in touch with us</a>
           </div>
         </div>

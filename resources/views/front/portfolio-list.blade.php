@@ -53,7 +53,7 @@
   <!--btn 1 section end-->
 
   <!--contact us section start-->
-  <section class="our-portfolio-section ptb-70">
+  <section class="our-portfolio-section">
     <div class="container">
 
       <div class="row">

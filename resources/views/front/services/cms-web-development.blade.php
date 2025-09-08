@@ -9,8 +9,8 @@
   <!--banner section start-->
   <section class="ptb-70 gradient-bg">
     <div class="container">
-      <div class="row align-items-center">
-        <div class="col-md-12 col-lg-6">
+      <div class="row align-items-center flex-column-reverse flex-md-row">
+        <div class="col-md-6 col-lg-6 mb-4">
           <div class="hero-slider-content text-white">
             <h1 class="text-white">CUSTOM WEBSITE DEVELOPMENT FOR BETTER IMPACT</h1>
             <p class="lead">Getting in touch with Britannica Bots CMS Web Development Agency in Gurugram means getting
@@ -21,7 +21,7 @@
             </p>
           </div>
         </div>
-        <div class="col-md-12 col-lg-6">
+        <div class="col-md-6 col-lg-6 mb-4">
           <div class="image-wrap wow fadeInRight animated" data-wow-duration="2s">
             <img src="{{url('front')}}/img/cms-web2.png" class="img-fluid float-ani" alt="hero">
           </div>
@@ -31,11 +31,11 @@
   </section>
   <!--banner section end-->
 
-  <!--services box start-->
+ <!--services box start-->
   <section class="why-choose-us ptb-70">
     <div class="container">
       <div class="row wow fadeInUp animated" data-wow-duration="1.5s">
-        <div class="col-md-3 col-sm-6 col-12 mb-4">
+        <div class="col-lg-3 col-md-6 col-sm-6 col-12 mb-4">
           <div class="promo-item main-promo single-promo-hover">
             <div class="promo-img">
               <span class="ti-bar-chart-alt icon-lg color-secondary d-flex float-left mb-3"></span>
@@ -48,7 +48,7 @@
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-sm-6 col-12 mb-4">
+        <div class="col-lg-3 col-md-6 col-sm-6 col-12 mb-4">
           <div class="promo-item main-promo single-promo-hover">
             <div class="promo-img">
               <span class="ti-shield icon-lg color-secondary d-flex float-left mb-3"></span>
@@ -61,7 +61,7 @@
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-sm-6 col-12 mb-4">
+        <div class="col-lg-3 col-md-6 col-sm-6 col-12 mb-4">
           <div class="promo-item main-promo single-promo-hover">
             <div class="promo-img">
               <span class="ti-check-box icon-lg color-secondary d-flex float-left mb-3"></span>
@@ -74,7 +74,7 @@
             </div>
           </div>
         </div>
-        <div class="col-md-3 col-sm-6 col-12 mb-4">
+        <div class="col-lg-3 col-md-6 col-sm-6 col-12 mb-4">
           <div class="promo-item main-promo single-promo-hover">
             <div class="promo-img">
               <span class="ti-headphone-alt icon-lg color-secondary d-flex float-left mb-3"></span>
@@ -98,7 +98,7 @@
     <div class="container">
       <div class="row d-flex align-items-center">
         <div class="col-md-7 col-lg-7">
-          <div class="about-us-content-wrap pr-4">
+          <div class="about-us-content-wrap">
             <h2><span class="color-secondary">Britannica Bots Can Help You Get</span> Highly Innovative CMS Web
               Development!</h2>
             <span class="animate-border mb-4"></span>
@@ -143,7 +143,7 @@
   <section class="why-choose-us ptb-100">
     <div class="container">
       <div class="row justify-content-center">
-        <div class="col-md-10 col-lg-9">
+        <div class="col-md-10 col-lg-9 mb-4">
           <div class="section-heading text-center">
             <h2>What makes our <strong class="color-secondary">Services Unique?</strong></h2>
             <span class="animate-border mr-auto ml-auto mb-4"></span>
@@ -152,30 +152,30 @@
           </div>
         </div>
       </div>
-      <div class="row align-items-center">
-        <div class="col-md-7 col-lg-7">
+      <div class="row align-items-center flex-column-reverse flex-md-row">
+        <div class="col-md-7 col-lg-7 mb-4">
           <div class="why-choose-us-wrap wow zoomInDown animated" data-wow-duration="2s">
             <div class="row">
               <div class="col-md-6 col-sm-6 promo-col-col">
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Secure</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Responsive</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">SEO-Optimized</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Fast</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
@@ -184,25 +184,25 @@
               </div>
 
               <div class="col-md-6 col-sm-6 promo-col-col">
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Flexible</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Scalable</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Maintainable</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Highly Usable</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{url('front')}}/img/promo-box-shape-bottom.png" alt="shape">
@@ -213,7 +213,7 @@
             </div>
           </div>
         </div>
-        <div class="col-md-5 col-lg-5">
+        <div class="col-md-5 col-lg-5 mb-4">
           <div class="wow fadeInRight animated" data-wow-duration="2s"><img src="{{url('front')}}/img/cms-web.svg"
               alt="shape" class="img-fluid float-ani"></div>
         </div>
@@ -236,92 +236,123 @@
       </div>
 
       <div class="row mt-2 wow fadeInUp animated" data-wow-duration="1.5s">
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
           
-          <div class=" p-4 gradient-bg roundedUp">
+         <div class="h-100">
+           <div class=" p-4 gradient-bg roundedUp">
             <img src="{{url('front')}}/img/icons/autoh.png"
           
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Automobile Engineering</b>
           </div>
+         </div>
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/b2bh.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
+          <div class="h-100">
+  <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/b2bh.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>B2B & B2C Portal</b>
           </div>
+          </div>
+        
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/bankh.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
+          <div class="h-100">
+            <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/bankh.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Banking & Finance</b>
           </div>
+          </div>
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/consth.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
+         <div class="h-100">
+           <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/consth.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Construction & Interiors</b>
           </div>
+         </div>
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/eduh.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
+         <div class="h-100">
+           <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/eduh.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Education & Learning</b>
           </div>
+         </div>
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/eventh.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+         <div class="h-100">
+           <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/eventh.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Events & Banking</b>
           </div>
+         </div>
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/insuranceh.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+          <div class="h-100">
+            <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/insuranceh.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Healthcare & Fitness</b>
           </div>
+          </div>
+          
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/logih.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+           <div class="h-100">
+             <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/logih.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Transportation & Logistics</b>
           </div>
+           </div>
+         
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/ecomh.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+           <div class="h-100">
+            <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/ecomh.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Ecommerce Solution</b>
           </div>
+           </div>
+          
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/plantah.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+           <div class="h-100">
+             <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/plantah.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Agriculture</b>
           </div>
+           </div>
+         
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/mediah.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+           <div class="h-100">
+             <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/mediah.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Entertainment Media</b>
           </div>
+           </div>
+         
         </div>
-        <div class="col-lg-3 col-md-3 col-sm-6 text-center mb-4">
-          <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/taxih.png"
+        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
+           <div class="h-100">
+             <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/taxih.png"
               class="main-roundlap"></div>
           <div class="p-3 white-bg roundedDown shadow-lg">
             <b>Cab Aggregation</b>
           </div>
+           </div>
+         
         </div>
       </div>
     </div>
@@ -443,54 +474,54 @@
 
       <div class="row">
 
-        <div class="col-lg-4 col-md-4 col-sm-6 mb-4">
+        <div class="col-lg-4 col-md-6 col-sm-6 col-12  mb-4">
           <div class="services-single text-center p-5 my-md-3 my-lg-3 my-sm-0 shadow-sm white-bg rounded">
-            <img src="{{url('front')}}/img/wp-logo.png">
+            <img src="{{url('front')}}/img/wp-logo.png" class="img-fluid" >
             <p>Bloggers and businesses alike frequently utilise WordPress blogs. You can construct a self-hosted blog
               with a customised domain name using the WordPress platform; it is not only used for building blogs, but
               you can also develop an awesome website by using the available themes and plugins.</p>
           </div>
         </div>
 
-        <div class="col-lg-4 col-md-4 col-sm-6 mb-4">
+        <div class="col-lg-4 col-md-6 col-sm-6 col-12  mb-4">
           <div class="services-single text-center p-5 my-md-3 my-lg-3 my-sm-0 shadow-sm white-bg rounded">
-            <img src="{{url('front')}}/img/joomla-logo.png">
+            <img src="{{url('front')}}/img/joomla-logo.png" class="img-fluid">
             <p>Joomla is an open-source software that may be used to create websites in any industry. It allows for
               easier transfer to any preferred server and access to any database; Joomla aids in the development of a
               user-friendly interface and gives a large range of themes and templates for development.</p>
           </div>
         </div>
 
-        <div class="col-lg-4 col-md-4 col-sm-6 mb-4">
+        <div class="col-lg-4 col-md-6 col-sm-6 col-12  mb-4">
           <div class="services-single text-center p-5 my-md-3 my-lg-3 my-sm-0 shadow-sm white-bg rounded">
-            <img src="{{url('front')}}/img/drupal-logo.png">
+            <img src="{{url('front')}}/img/drupal-logo.png" class="img-fluid">
             <p>Drupal provides a variety of common features required for creating an exceptional website; it simplifies
               RSS feeds, website administration, user registration, and customization for users. Drupal enhances website
               performance and versatility by providing extensive controls for website administration.</p>
           </div>
         </div>
 
-        <div class="col-lg-4 col-md-4 col-sm-6 mb-4">
+        <div class="col-lg-4 col-md-6 col-sm-6 col-12  mb-4">
           <div class="services-single text-center p-5 my-md-3 my-lg-3 my-sm-0 shadow-sm white-bg rounded">
-            <img src="{{url('front')}}/img/concrete5-logo.png">
+            <img src="{{url('front')}}/img/concrete5-logo.png" class="img-fluid">
             <p>Concrete5 is a basic CMS that allows you to change content directly from the web page. Search engine
               optimization, server caching, version tracking, and a developer API are among its features. It is based on
               the model view container architecture, sometimes known as MVC, and object oriented programming.</p>
           </div>
         </div>
 
-        <div class="col-lg-4 col-md-4 col-sm-6 mb-4">
+        <div class="col-lg-4 col-md-6 col-sm-6 col-12  mb-4">
           <div class="services-single text-center p-5 my-md-3 my-lg-3 my-sm-0 shadow-sm white-bg rounded">
-            <img src="{{url('front')}}/img/modx-logo.png">
+            <img src="{{url('front')}}/img/modx-logo.png" class="img-fluid">
             <p>MODX encourages the creation of a customised website with powerful controls; it delivers the finest
               end-user experience and allows users to manage any type of material without limitations. MODX enables the
               user to fully utilise the website design; it provides numerous developer options.</p>
           </div>
         </div>
 
-        <div class="col-lg-4 col-md-4 col-sm-6 mb-4">
+        <div class="col-lg-4 col-md-6 col-sm-6 col-12  mb-4">
           <div class="services-single text-center p-5 my-md-3 my-lg-3 my-sm-0 shadow-sm white-bg rounded">
-            <img src="{{url('front')}}/img/duke-logo.png">
+            <img src="{{url('front')}}/img/duke-logo.png" class="img-fluid">
             <p>DotNetNuke is a robust CMS platform that has comprehensive tools for managing email, advertisements,
               documents, blogs, and integrating multilingual functionality. It provides the best platform versatility,
               website speed optimization, and community support.</p>
@@ -517,8 +548,8 @@
         </div>
       </div>
 
-      <div class="row mt-5">
-        <div class="col-lg-4 col-md-6 col-sm-6">
+       <div class="row mt-5">
+        <div class="col-lg-4 col-md-6 col-sm-12 col-12 mb-4">
           <div
             class="services-single text-center p-5 my-md-3 my-lg-3 my-sm-0 shadow-sm white-bg rounded wow zoomInDown animated"
             data-wow-duration="2s">
@@ -530,7 +561,7 @@
           </div>
         </div>
 
-        <div class="col-lg-4 col-md-6 col-sm-6">
+        <div class="col-lg-4 col-md-6 col-sm-12 col-12 mb-4">
           <div
             class="services-single text-center p-5 my-md-3 my-lg-3 my-sm-0 shadow-sm white-bg rounded wow zoomInDown animated"
             data-wow-duration="2.5s">
@@ -542,7 +573,7 @@
           </div>
         </div>
 
-        <div class="col-lg-4 col-md-6 col-sm-6">
+        <div class="col-lg-4 col-md-6 col-sm-12 col-12 mb-4">
           <div
             class="services-single text-center p-5 my-md-3 my-lg-3 my-sm-0 shadow-sm white-bg rounded wow zoomInDown animated"
             data-wow-duration="3s">
@@ -777,13 +808,13 @@
     <div class="container">
       <div class="row justify-content-around align-items-center">
         <div class="col-md-7">
-          <div class="subscribe-content">
+          <div class="subscribe-content text-sm-center text-md-left text-lg-left ">
             <h3 class="mb-1">Best Agency to Grow Your Business</h3>
             <p>Rapidiously engage fully tested e-commerce with progressive architectures.</p>
           </div>
         </div>
         <div class="col-md-4">
-          <div class="action-btn text-lg-right text-sm-left">
+          <div class="action-btn text-lg-right text-sm-center text-center">
             <a href="{{url('contact')}}" class="btn secondary-solid-btn">Get in touch with us</a>
           </div>
         </div>

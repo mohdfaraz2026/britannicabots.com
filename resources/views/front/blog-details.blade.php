@@ -13,7 +13,7 @@
         <div class="col-md-8 col-lg-10">
           <div class="page-header-content text-white text-center pt-sm-5 pt-md-5 pt-lg-0">
             <h1 class="text-white mb-0">{{ $row->title }}</h1>
-            <div class="custom-breadcrumb">
+            <div class="custom-breadcrumb mt-3">
               <ol class="breadcrumb d-inline-block bg-transparent list-inline py-0">
                 <li class="list-inline-item breadcrumb-item"><a href="{{ url('/') }}">Home</a></li>
                 <li class="list-inline-item breadcrumb-item"><a href="{{ url('/blogs') }}/">Blogs</a></li>
@@ -122,13 +122,13 @@
     <div class="container">
       <div class="row justify-content-around align-items-center">
         <div class="col-md-7">
-          <div class="subscribe-content">
+          <div class="subscribe-content text-sm-center text-md-left text-lg-left ">
             <h3 class="mb-1">Best Agency to Grow Your Business</h3>
             <p>Rapidiously engage fully tested e-commerce with progressive architectures.</p>
           </div>
         </div>
         <div class="col-md-4">
-          <div class="action-btn text-lg-right text-sm-left">
+          <div class="action-btn text-lg-right text-sm-center text-center">
             <a href="{{ url('contact') }}" class="btn secondary-solid-btn">Get in touch with us</a>
           </div>
         </div>

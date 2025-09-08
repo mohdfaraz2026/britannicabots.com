@@ -9,8 +9,8 @@
   <!--banner section start-->
   <section class="ptb-70 gradient-bg">
     <div class="container">
-      <div class="row align-items-center">
-        <div class="col-md-12 col-lg-6">
+      <div class="row align-items-center flex-column-reverse flex-md-row">
+        <div class="col-md-6 col-lg-6 mb-4">
           <div class="hero-slider-content text-white">
             <h1 class="text-white">Explore #1 Website Company Portfolio</h1>
             <p class="lead">See for yourself why we’re the preferred vendor for many pharma and healthcare companies,
@@ -21,37 +21,37 @@
                   class="blink"></span> EXPLORE NOW</a></div>
           </div>
         </div>
-        <div class="col-md-12 col-lg-6">
+        <div class="col-md-6 col-lg-6 mb-4">
           <div class="wow fadeInRight animated" data-wow-duration="2s"><img src="{{ url('/front/') }}/img/work2.svg"
               class="img-fluid float-ani" alt="hero"></div>
         </div>
       </div>
     </div>
   </section>
-  <!--banner section end-->
+  <!--banner section end--> 
 
   <!--btn 1 section start-->
-  <section class="bg-light pt-4 pb-4">
+  <section class="bg-light pt-4 main-proto pb-4">
     <div class="container">
       <div class="row">
-        <div class="col-lg-2 col-md-2 col-sm-4 col-6"><a href="#designing"
-            class="btn btn secondary-solid-btn pt-4 pb-3 w-100"><span class="ti-desktop icon-sm d-block mb-2"></span>
-            WEBSITE<br>DESIGNING</a></div>
-        <div class="col-lg-2 col-md-2 col-sm-4 col-6"><a href="#development"
-            class="btn btn secondary-solid-btn pt-4 pb-3 w-100"><span class="ti-cup icon-sm d-block mb-2"></span>
-            WEBSITE<br>DEVELOPMENT</a></div>
-        <div class="col-lg-2 col-md-2 col-sm-4 col-6"><a href="#app"
-            class="btn btn secondary-solid-btn pt-4 pb-3 w-100"><span class="ti-mobile icon-sm d-block mb-2"></span>
-            APP<br>DEVELOPMENT</a></div>
-        <div class="col-lg-2 col-md-2 col-sm-4 col-6"><a href="#digital"
-            class="btn btn secondary-solid-btn pt-4 pb-3 w-100"><span
-              class="ti-announcement icon-sm d-block mb-2"></span> DIGITAL<br>MARKETING</a></div>
-        <div class="col-lg-2 col-md-2 col-sm-4 col-6"><a href="#graphic"
-            class="btn btn secondary-solid-btn pt-4 pb-3 w-100"><span class="ti-brush icon-sm d-block mb-2"></span>
-            GRAPHIC<br>DESIGN</a></div>
-        <div class="col-lg-2 col-md-2 col-sm-4 col-6"><a href="#other"
-            class="btn btn secondary-solid-btn pt-4 pb-3 w-100"><span class="ti-settings icon-sm d-block mb-2"></span>
-            OTHER<br>SERVICES</a></div>
+        <div class="col-xl-2 col-lg-4 col-md-4 col-sm-6 col mb-4 "><a  href="#designing"
+            class="btn btn secondary-solid-btn pt-4 pb-3 w-100 h-100"><span class="ti-desktop icon-sm d-block mb-2"></span>
+            WEBSITE <br> DESIGNING</a></div>
+        <div class="col-xl-2 col-lg-4 col-md-4 col-sm-6 col mb-4 "><a  href="#development"
+            class="btn btn secondary-solid-btn pt-4 pb-3 w-100 h-100"><span class="ti-cup icon-sm d-block mb-2"></span>
+            WEBSITE <br> DEVELOPMENT</a></div>
+        <div class="col-xl-2 col-lg-4 col-md-4 col-sm-6 col mb-4 "><a  href="#app"
+            class="btn btn secondary-solid-btn pt-4 pb-3 w-100 h-100"><span class="ti-mobile icon-sm d-block mb-2"></span>
+            APP <br> DEVELOPMENT</a></div>
+        <div class="col-xl-2 col-lg-4 col-md-4 col-sm-6 col mb-4 "><a  href="#digital"
+            class="btn btn secondary-solid-btn pt-4 pb-3 w-100 h-100"><span
+              class="ti-announcement icon-sm d-block mb-2"></span> DIGITAL <br> MARKETING</a></div>
+        <div class="col-xl-2 col-lg-4 col-md-4 col-sm-6 col mb-4 "><a  href="#graphic"
+            class="btn btn secondary-solid-btn pt-4 pb-3 w-100 h-100"><span class="ti-brush icon-sm d-block mb-2"></span>
+            GRAPHIC <br> DESIGN</a></div>
+        <div class="col-xl-2 col-lg-4 col-md-4 col-sm-6 col mb-4 "><a  href="#other"
+            class="btn btn secondary-solid-btn pt-4 pb-3 w-100 h-100"><span class="ti-settings icon-sm d-block mb-2"></span>
+            OTHER <br> SERVICES</a></div>
       </div>
     </div>
   </section>
@@ -62,15 +62,15 @@
   <!--contact us section start-->
   <section class="about-us-section ptb-100" id="designing">
     <div class="container">
-      <div class="row d-flex align-items-center">
-        <div class="col-md-5 col-lg-5">
+      <div class="row align-items-center ">
+        <div class="col-md-5 col-lg-5 mb-4">
           <div class="wow fadeInLeft animated" data-wow-duration="2s">
             <div class="custom-port-col-image w-anuimation-image4"><img alt=""
                 src="{{ url('/front/') }}/img/portfolios/website.jpg"></div>
           </div>
         </div>
-        <div class="col-md-7 col-lg-7">
-          <div class="about-us-content-wrap pl-4">
+        <div class="col-md-7 col-lg-7 mb-4">
+          <div class="about-us-content-wrap">
             <h2 class="font-weight-bolder">Website <span class="color-secondary">Designing</span></h2>
             <p>The best website design company in Gurugram, Britannica Bots, is known for offering cutting-edge web
               design services to clients throughout the world while keeping in mind the most important characteristics
@@ -91,9 +91,9 @@
 
   <section class="about-us-section ptb-100" id="development">
     <div class="container">
-      <div class="row d-flex align-items-center">
-        <div class="col-md-7 col-lg-7">
-          <div class="about-us-content-wrap pr-4">
+      <div class="row align-items-center flex-column-reverse flex-md-row">
+        <div class="col-md-7 col-lg-7 mb-4">
+          <div class="about-us-content-wrap">
             <h2 class="font-weight-bolder">Website <span class="color-secondary">Development</span></h2>
             <p>With experience in the agile development process and a user-friendly admin panel, Britannica Bots can
               help you maintain your website in the most straightforward way possible. For any of your web-related
@@ -106,7 +106,7 @@
               WORK</a>
           </div>
         </div>
-        <div class="col-md-5 col-lg-5">
+        <div class="col-md-5 col-lg-5 mb-4">
           <div class="wow fadeInRight animated" data-wow-duration="2s">
             <div class="custom-port-col-image w-anuimation-image4"><img alt=""
                 src="{{ url('/front/') }}/img/portfolios/development.jpg">
@@ -130,9 +130,9 @@
           </div>
         </div>
         <div class="col-md-7 col-lg-7">
-          <div class="about-us-content-wrap pl-4">
+          <div class="about-us-content-wrap">
             <h2 class="font-weight-bolder">App <span class="color-secondary">Development</span></h2>
-            <p>Britannica Bots is a leading Android and iOS app development firm that creates native, cross-platform,
+            <p>Britannica Bots is a leading Android and IOS app development firm that creates native, cross-platform,
               hybrid, and progressive applications. Your company deserves a well-performing and user-friendly mobile
               application because consumers are becoming more digitised and mobile-friendly. Every person now relies
               heavily on smartphone applications for a variety of tasks, including shopping, cab or taxi booking,
@@ -151,9 +151,9 @@
 
   <section class="about-us-section ptb-100" id="digital">
     <div class="container">
-      <div class="row d-flex align-items-center">
-        <div class="col-md-7 col-lg-7">
-          <div class="about-us-content-wrap pr-4">
+      <div class="row align-items-center flex-column-reverse flex-md-row">
+        <div class="col-md-7 col-lg-7 mb-4">
+          <div class="about-us-content-wrap">
             <h2 class="font-weight-bolder">Digital <span class="color-secondary">Marketing</span></h2>
             <p>The best website design company in Gurugram, Britannica Bots, is known for offering cutting-edge web
               design services to clients throughout the world while keeping in mind the most important characteristics
@@ -166,7 +166,7 @@
               WORK</a>
           </div>
         </div>
-        <div class="col-md-5 col-lg-5">
+        <div class="col-md-5 col-lg-5 mb-4">
           <div class="wow fadeInRight animated" data-wow-duration="2s">
             <div class="custom-port-col-image w-anuimation-image4"><img alt=""
                 src="{{ url('/front/') }}/img/portfolios/digital.jpg"></div>
@@ -181,9 +181,9 @@
 
   <section class="about-us-section ptb-100" id="graphic">
     <div class="container">
-      <div class="row d-flex align-items-center">
-        <div class="col-md-7 col-lg-7">
-          <div class="about-us-content-wrap pr-4">
+      <div class="row align-items-center flex-column-reverse flex-md-row">
+        <div class="col-md-7 col-lg-7 mb-4">
+          <div class="about-us-content-wrap">
             <h2 class="font-weight-bolder">Graphic <span class="color-secondary">Designing</span></h2>
             <p>Britannica Bots creates amazing, ever-changing images that effectively communicate your company's
               identity and goal. Your visual must convey everything about your business, and our team of graphic design
@@ -194,7 +194,7 @@
               WORK</a>
           </div>
         </div>
-        <div class="col-md-5 col-lg-5">
+        <div class="col-md-5 col-lg-5 mb-4">
           <div class="wow fadeInRight animated" data-wow-duration="2s">
             <div class="custom-port-col-image w-anuimation-image4"><img alt=""
                 src="{{ url('/front/') }}/img/portfolios/graphic.jpg"></div>
@@ -218,9 +218,9 @@
         </div>
         <div class="col-md-7 col-lg-7">
         <div class="mb-4">
-            <div class="about-us-content-wrap pl-4">
+            <div class="about-us-content-wrap">
             <h2 class="font-weight-bolder">Other <span class="color-secondary">Work</span></h2>
-            <p>We are top Android & iOS App development company, designing and developing native applications,
+            <p>We are top Android & IOS App development company, designing and developing native applications,
               cross-platform applications, Hybrid applications and progressive applications. With consumers being more
               digitized & mobile friendly, your business deserves a excellent performimg & user friendly mobile
               applications. The mobile app has becomes one of the crucial part for every individual, whether it is

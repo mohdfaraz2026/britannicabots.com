@@ -26,7 +26,7 @@
       <div class="row d-flex align-items-center">
 
         @foreach ($rows as $row)
-        <div class="col-md-3 col-lg-3">
+        <div class="col-12 col-sm-6 col-md-4 col-lg-4 col-xl-3 ">
           <div class="staff-member mb-4 shadow">
             <div class="card text-center">
               <div class="custom-port-col-image w-anuimation-image4">

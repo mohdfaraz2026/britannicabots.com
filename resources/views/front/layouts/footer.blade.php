@@ -6,11 +6,11 @@
       <div class="row">
         <div class="col-sm-12 col-md-12 col-lg-9">
           <div class="row footer-top-wrap">
-            <div class="col-md-6 col-sm-6">
+            <div class="col-md-6 col-sm-6 mb-4">
               <div class="footer-nav-wrap text-white">
                 <img src="{{ url('/front/') }}/img/logo-white.png" alt="logo" class="mb-2">
                 <p>Innovative marketing solutions to accelerate your growth.</p>
-                <div class="social-nav mt-4">
+                <div class="social-nav mb-4">
                   <ul class="list-unstyled social-list mb-0">
                     <li class="list-inline-item tooltip-hover"><a href="https://www.facebook.com/britannicabots" class="rounded"><span
                           class="fab fa-facebook"></span></a>
@@ -32,43 +32,43 @@
               </div>
             </div>
 
-            <div class="col-md-3 col-sm-6">
+            <div class="col-md-3 col-sm-6 mb-4">
               <div class="footer-nav-wrap text-white">
                 <h4 class="text-white">COMPANY</h4>
                 <ul class="nav flex-column">
-                  <li class="nav-item"><a class="nav-link" href="{{ url('services') }}">Our Services</a></li>
+                  <li class="nav-item"><a class="nav-link" href="{{ url('services') }}"><i class="fa fa-cogs mr-2"></i> Our Services</a></li>
                   {{-- <li class="nav-item"><a class="nav-link" href="javascript:void()">Our Affiliates Program</a></li>
                   --}}
-                  <li class="nav-item"><a class="nav-link" href="{{ url('blogs') }}">Our Blog</a></li>
-                  <li class="nav-item"><a class="nav-link" href="{{ url('career') }}">Our Careers</a></li>
-                   <li class="nav-item"><a class="nav-link" href="{{ url('/get-quote') }}/">Contacts Us</a></li>
+                  <li class="nav-item"><a class="nav-link" href="{{ url('blogs') }}"> <i class="fa fa-file-text mr-2" > </i> Our Blog</a></li>
+                  <li class="nav-item"><a class="nav-link" href="{{ url('career') }}"><i class="fa fa-briefcase mr-2"></i> Our Careers</a></li>
+                   <li class="nav-item"><a class="nav-link" href="{{ url('/get-quote') }}/"><i class="fa fa-phone-alt mr-2"></i> Contacts Us</a></li>
                 </ul>
               </div>
             </div>
 
-            <div class="col-md-3 col-sm-6">
+            <div class="col-md-3 col-sm-6 mb-4">
               <div class="footer-nav-wrap text-white">
                 <h4 class="text-white">LEGAL</h4>
                 <ul class="nav flex-column">
                   {{-- <li class="nav-item"><a class="nav-link" href="javascript:void()">Legal Information</a></li> --}}
-                  <li class="nav-item"><a class="nav-link" href="{{ url('privacy-disclaimer') }}">Privacy &
+                  <li class="nav-item"><a class="nav-link" href="{{ url('privacy-disclaimer') }}"><i class="fa fa-lock mr-2"></i> Privacy &
                       Disclaimer</a>
                   </li>
                   {{-- <li class="nav-item"><a class="nav-link" href="javascript:void()">Report Abuse</a></li> --}}
-                  <li class="nav-item"><a class="nav-link" href="{{ url('terms-of-use') }}">Terms of Use</a></li>
+                  <li class="nav-item"><a class="nav-link" href="{{ url('terms-of-use') }}"><i class="fa fa-gavel mr-2"></i> Terms of Use</a></li>
                 </ul>
               </div>
             </div>
           </div>
         </div>
 
-        <div class="col-sm-12 col-md-6 col-lg-3">
+        <div class="col-sm-12 col-md-6 col-lg-3 mb-4">
           <div class="row footer-top-wrap mt-md-4 mt-sm-0 mt-lg-0">
             <div class="col-12">
               <div class="footer-nav-wrap text-white">
                 <h4 class="text-white">GET IN TOUCH</h4>
                 <ul class="get-in-touch-list">
-                 <li class="d-flex align-items-center py-2"><span class="fas fa-map-marker-alt mr-2"></span>B-16 Ground Floor, Mayfield Garden, Sector 50, Gurugram, Haryana - 122002</li>
+                 <li class="d-flex  py-2"><span class="fas fa-map-marker-alt mt-2 mr-2"></span>B-16 Ground Floor, Mayfield Garden, Sector 50, Gurugram, Haryana - 122002</li>
                   <li class="d-flex align-items-center py-2"><span class="fas fa-envelope mr-2"></span>
                   <a href="mailto:info@britannicabots.com">info@britannicabots.com</a>
                   </li>

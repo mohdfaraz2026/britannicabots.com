@@ -39,7 +39,7 @@
             <div class="card">
               <div class="card-header py-4" id="heading-1-1" data-toggle="collapse" role="button"
                 data-target="#collapse-1-1" aria-expanded="false" aria-controls="collapse-1-1">
-                <h5 class="mb-0"><span class="ti-receipt mr-3"></span>Project Terms</h5>
+                <h5 class="mb-0"><i class="fa fa-file-contract mr-3"></i>Project Terms</h5>
               </div>
               <div id="collapse-1-1" class="collapse" aria-labelledby="heading-1-1" data-parent="#accordion-1">
                 <div class="card-body">
@@ -170,7 +170,7 @@
             <div class="card">
               <div class="card-header py-4" id="heading-1-2" data-toggle="collapse" role="button"
                 data-target="#collapse-1-2" aria-expanded="false" aria-controls="collapse-1-2">
-                <h5 class="mb-0"><span class="ti-receipt mr-3"></span>Digital Marketing/Strategy Terms</h5>
+                <h5 class="mb-0"><i class="fa fa-bullhorn mr-3"></i>Digital Marketing/Strategy Terms</h5>
               </div>
               <div id="collapse-1-2" class="collapse" aria-labelledby="heading-1-2" data-parent="#accordion-1">
                 <div class="card-body">
@@ -212,7 +212,7 @@
             <div class="card">
               <div class="card-header py-4" id="heading-1-3" data-toggle="collapse" role="button"
                 data-target="#collapse-1-3" aria-expanded="false" aria-controls="collapse-1-3">
-                <h5 class="mb-0"><span class="ti-receipt mr-3"></span>Annual Maintenance Terms</h5>
+                <h5 class="mb-0"><i class="fa fa-tools mr-3"></i>Annual Maintenance Terms</h5>
               </div>
               <div id="collapse-1-3" class="collapse" aria-labelledby="heading-1-3" data-parent="#accordion-1">
                 <div class="card-body">
@@ -253,7 +253,7 @@
             <div class="card">
               <div class="card-header py-4" id="heading-1-4" data-toggle="collapse" role="button"
                 data-target="#collapse-1-4" aria-expanded="false" aria-controls="collapse-1-4">
-                <h5 class="mb-0"><span class="ti-receipt mr-3"></span>General Approach</h5>
+                <h5 class="mb-0"><i class="fa fa-lightbulb mr-3"></i>General Approach</h5>
               </div>
               <div id="collapse-1-4" class="collapse" aria-labelledby="heading-1-4" data-parent="#accordion-1">
                 <div class="card-body">
@@ -307,7 +307,7 @@
             <div class="card">
               <div class="card-header py-4" id="heading-1-5" data-toggle="collapse" role="button"
                 data-target="#collapse-1-5" aria-expanded="false" aria-controls="collapse-1-5">
-                <h5 class="mb-0"><span class="ti-receipt mr-3"></span>Payment/Refund Terms</h5>
+                <h5 class="mb-0"><i class="fa fa-credit-card mr-3"></i>Payment/Refund Terms</h5>
               </div>
               <div id="collapse-1-5" class="collapse" aria-labelledby="heading-1-5" data-parent="#accordion-1">
                 <div class="card-body">
@@ -367,7 +367,7 @@
             <div class="card">
               <div class="card-header py-4" id="heading-1-6" data-toggle="collapse" role="button"
                 data-target="#collapse-1-6" aria-expanded="false" aria-controls="collapse-1-6">
-                <h5 class="mb-0"><span class="ti-receipt mr-3"></span>Dispute, Liability And Indemnity</h5>
+                <h5 class="mb-0"><i class="fa fa-balance-scale mr-3"></i>Dispute, Liability And Indemnity</h5>
               </div>
               <div id="collapse-1-6" class="collapse" aria-labelledby="heading-1-6" data-parent="#accordion-1">
                 <div class="card-body">
@@ -415,7 +415,7 @@
             <div class="card">
               <div class="card-header py-4" id="heading-1-7" data-toggle="collapse" role="button"
                 data-target="#collapse-1-7" aria-expanded="false" aria-controls="collapse-1-7">
-                <h5 class="mb-0"><span class="ti-receipt mr-3"></span>Hosting</h5>
+                <h5 class="mb-0"><i class="fa fa-server mr-3"></i>Hosting</h5>
               </div>
               <div id="collapse-1-7" class="collapse" aria-labelledby="heading-1-7" data-parent="#accordion-1">
                 <div class="card-body">
@@ -442,7 +442,7 @@
             <div class="card">
               <div class="card-header py-4" id="heading-1-8" data-toggle="collapse" role="button"
                 data-target="#collapse-1-8" aria-expanded="false" aria-controls="collapse-1-8">
-                <h5 class="mb-0"><span class="ti-receipt mr-3"></span>Intellectual Property</h5>
+                <h5 class="mb-0"><i class="fa fa-copyright mr-3"></i>Intellectual Property</h5>
               </div>
               <div id="collapse-1-8" class="collapse" aria-labelledby="heading-1-8" data-parent="#accordion-1">
                 <div class="card-body">

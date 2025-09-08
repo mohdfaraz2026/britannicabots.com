@@ -19,32 +19,32 @@
        
       <div id="latest-info" class="owl-carousel owl-theme custom-dot">
         <div class="item">
-         <div class="row align-items-center">
-            <div class="col-md-6 col-lg-6">
-              <div class="hero-slider-content text-white pt-5">
+         <div class="row align-items-center flex-column-reverse flex-md-row ">
+            <div class="col-md-6 col-lg-6 mb-4">
+              <div class="hero-slider-content text-white">
                 <h1 class="text-white"> <span>Brand Promise</span> Innovative IT & Digital Marketing Solutions That Drive Real Results</h1>
                 <p class="lead">We help brands grow faster with data-driven strategies and future-ready digital solutions.</p>
                 <div class="action-btns mt-3"><a href="{{ url('/get-quote') }}/" class="btn secondary-solid-btn">Start Now</a></div>
               </div>
             </div>
-            <div class="col-md-6 col-lg-6">
-              <div class="image-wrap pt-5"><img src="{{ url('front/') }}/img/slider-one.png"
+            <div class="col-md-6 col-lg-6 mb-4">
+              <div class="image-wrap"><img src="{{ url('front/') }}/img/slider-one.png"
                   class="img-fluid custom-width" alt="hero" />
               </div>
             </div>
           </div>
         </div>
          <div class="item">
-         <div class="row align-items-center">
-            <div class="col-md-6 col-lg-6">
-              <div class="hero-slider-content text-white pt-5">
+         <div class="row align-items-center flex-column-reverse flex-md-row ">
+            <div class="col-md-6 col-lg-6 mb-4">
+              <div class="hero-slider-content text-white ">
                 <h1 class="text-white"><span>Credibility & Reach</span> Years of Excellence | 150+ Clients | Global Presence</h1>
                 <p class="lead"> Trusted by businesses worldwide to deliver technology and marketing that scales.</p>
                 <div class="action-btns mt-3"><a href="{{ url('/get-quote') }}/" class="btn secondary-solid-btn">Start Now</a></div>
               </div>
             </div>
-            <div class="col-md-6 col-lg-6">
-              <div class="image-wrap pt-5"><img src="{{ url('front/') }}/img/slider-two.png"
+            <div class="col-md-6 col-lg-6 mb-4">
+              <div class="image-wrap"><img src="{{ url('front/') }}/img/slider-two.png"
                   class="img-fluid custom-width" alt="hero" />
               </div>
             </div>
@@ -52,16 +52,16 @@
         </div>
 
          <div class="item">
-         <div class="row align-items-center">
-            <div class="col-md-6 col-lg-6">
-              <div class="hero-slider-content text-white pt-5">
+         <div class="row align-items-center flex-column-reverse flex-md-row ">
+            <div class="col-md-6 col-lg-6 mb-4">
+              <div class="hero-slider-content text-white ">
                 <h1 class="text-white"><span>Core Value Proposition </span>From Code to Conversions — We Build Growth Engines, Not Just Campaigns</h1>
                 <p class="lead">Custom IT and marketing solutions designed to attract, engage, and convert customers.</p>
                 <div class="action-btns mt-3"><a href="{{ url('/get-quote') }}/" class="btn secondary-solid-btn">Start Now</a></div>
               </div>
             </div>
-            <div class="col-md-6 col-lg-6">
-              <div class="image-wrap pt-5"><img src="{{ url('front/') }}/img/slider-three.png"
+            <div class="col-md-6 col-lg-6 mb-4">
+              <div class="image-wrap"><img src="{{ url('front/') }}/img/slider-three.png"
                   class="img-fluid custom-width" alt="hero" />
               </div>
             </div>
@@ -69,16 +69,16 @@
         </div>
 
          <div class="item">
-         <div class="row align-items-center">
-            <div class="col-md-6 col-lg-6">
-              <div class="hero-slider-content text-white pt-5">
+         <div class="row align-items-center flex-column-reverse flex-md-row ">
+            <div class="col-md-6 col-lg-6 mb-4">
+              <div class="hero-slider-content text-white ">
                 <h1 class="text-white"><span>Unique Initiative</span>  Empowering Rural & B-town Talent Through Technical Training</h1>
-                <p class="lead">Stay ahead with creative and customized digital marketing. We blend innovation with technology to bring you powerful campaigns that increase engagement, sales, and brand loyalty across multiple platforms.</p>
+                <p class="lead">Upskilling local talent to create sustainable growth and innovative digital experiences.</p>
                 <div class="action-btns mt-3"><a href="{{ url('/get-quote') }}/" class="btn secondary-solid-btn">Start Now</a></div>
               </div>
             </div>
-            <div class="col-md-6 col-lg-6">
-              <div class="image-wrap pt-5"><img src="{{ url('front/') }}/img/slider-four.png"
+            <div class="col-md-6 col-lg-6 mb-4">
+              <div class="image-wrap"><img src="{{ url('front/') }}/img/slider-four.png"
                   class="img-fluid custom-width" alt="hero" />
               </div>
             </div>
@@ -277,7 +277,7 @@
               <div class="services-single single-serv  text-center">
             <span class="ti-mobile icon-lg color-secondary d-block mb-4"></span>
             <h5>App Development</h5>
-            <p class="mb-0">Britannica Bots is a leading Android and iOS app development firm that creates native,
+            <p class="mb-0">Britannica Bots is a leading Android and IOS app development firm that creates native,
               cross-platform...</p>
             <p class="detail-link mt-4 font-weight-bold d-flex align-items-center justify-content-center">Read more <span class="ti-arrow-right ml-1"></span></p>
           </div>
@@ -385,8 +385,8 @@
   <!--why choose us section start-->
   <section class="why-choose-us ptb-100">
     <div class="container">
-      <div class="row align-items-center justify-content-between">
-        <div class="col-md-6 col-lg-5">
+      <div class="row align-items-center justify-content-between flex-column-reverse flex-md-row">
+        <div class="col-md-6 col-lg-5 mb-4">
           <div class="why-choose-us-wrap">
             <strong class="color-secondary">Why Choose Us</strong>
             <h3>Best agency to grow your Business</h3>
@@ -433,7 +433,7 @@
             </div>
           </div>
         </div>
-        <div class="col-md-6 col-lg-6">
+        <div class="col-md-6 col-lg-6 mb-4">
           <div class="image-wrap">
             <img src="{{ url('front/') }}/img/why-choose-us.png" alt="why choose us" class="img-fluid">
           </div>
@@ -964,13 +964,13 @@
     <div class="container">
       <div class="row justify-content-around align-items-center">
         <div class="col-md-7">
-          <div class="subscribe-content">
+          <div class="subscribe-content text-sm-center text-md-left text-lg-left ">
             <h3 class="mb-1">Best Agency to Grow Your Business</h3>
             <p>Rapidiously engage fully tested e-commerce with progressive architectures.</p>
           </div>
         </div>
         <div class="col-md-4">
-          <div class="action-btn text-lg-right text-sm-left">
+          <div class="action-btn text-lg-right text-sm-center text-center">
             <a href="{{ url('contact') }}" class="btn secondary-solid-btn">Get in touch with us</a>
           </div>
         </div>

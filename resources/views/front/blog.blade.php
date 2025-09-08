@@ -15,7 +15,7 @@
         <div class="col-md-8 col-lg-10">
           <div class="page-header-content text-white text-center pt-sm-5 pt-md-5 pt-lg-0">
             <h1 class="text-white mb-0">{{ $page_title }}</h1>
-            <div class="custom-breadcrumb">
+            <div class="custom-breadcrumb mt-3">
               <ol class="breadcrumb d-inline-block bg-transparent list-inline py-0">
                 <li class="list-inline-item breadcrumb-item"><a href="{{ url('/') }}">Home</a></li>
                 <li class="list-inline-item breadcrumb-item active">{{ $page_title }}</li>
@@ -52,10 +52,10 @@
             </div>
           </div>
         </div> -->
-        <div class="col-md-4 mb-4 ">
+        <div class=" col-12 col-sm-12  col-md-6 col-lg-4 mb-4 ">
         <a href="{{ url('blog/'.$row->title_slug) }}/" class="h-100 card border-0 shadow-sm text-decoration-none">
     <div class="blog-img position-relative">
-        <img src="{{ asset($row->thumbnail_path) }}" class="card-img-top" alt="blog">
+        <img src="{{ asset($row->thumbnail_path) }}" class="card-img-top h-100" alt="blog">
         <div class="meta-date">
             <strong>{{ getFormattedDate($row->created_at,'d') }}</strong>
             <small>{{ getFormattedDate($row->created_at,'M') }}</small>
@@ -104,13 +104,13 @@
     <div class="container">
       <div class="row justify-content-around align-items-center">
         <div class="col-md-7">
-          <div class="subscribe-content">
+          <div class="subscribe-content text-sm-center text-md-left text-lg-left ">
             <h3 class="mb-1">Best Agency to Grow Your Business</h3>
             <p>Rapidiously engage fully tested e-commerce with progressive architectures.</p>
           </div>
         </div>
         <div class="col-md-4">
-          <div class="action-btn text-lg-right text-sm-left">
+          <div class="action-btn text-lg-right text-sm-center text-center">
             <a href="{{ url('contact') }}" class="btn secondary-solid-btn">Get in touch with us</a>
           </div>
         </div>
