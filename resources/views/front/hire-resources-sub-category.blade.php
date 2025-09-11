@@ -445,20 +445,23 @@
           </div>
           <div class="all-hired">
             <div class="row">
-              <div class="col-12 col-sm-6 col-md-6  col-xl-4 mb-4 ">
+              <div class="col-12 col-md-6 col-xl-4 mb-4 ">
                 <div class="card startups">
-
-                  <img src="{{ url('/front/') }}/img/business1.png" class="main-buss" alt="">
+                  <div class="content-media">
+                    <img src="{{ url('/front/') }}/img/business1.png" class="main-buss" alt="">
+                  </div>
                   <div class="all-business">
-                    <h3 class="mid-title mb-2">Startups</h3>
+                    <h3 class="mid-title">Startups</h3>
                     <p class="desc mb-0 c-white">Global startups can hire a dedicated development team from britannica bots to access the large pool of developers that can help them accelerate their project
                       development process while keeping their budget and timeframe in the center.</p>
                   </div>
                 </div>
               </div>
-              <div class="col-12 col-sm-6 col-md-6  col-xl-4 mb-4 ">
+              <div class="col-12 col-md-6 col-xl-4 mb-4 ">
                 <div class="card startups">
-                  <img src="{{ url('/front/') }}/img/web-development.jpg" class="main-buss" alt="">
+                  <div class="content-media">
+                    <img src="{{ url('/front/') }}/img/web-development.jpg" class="main-buss" alt="">
+                  </div>
                   <div class="all-business">
                     <h3 class="mid-title">Mid-Size Businesses</h3>
                     <p class="desc mb-0 c-white">Mid-size businesses can hire dedicated developers from britannica bots to build more scalable and robust digital solutions that can bring more innovation and
@@ -466,9 +469,11 @@
                   </div>
                 </div>
               </div>
-              <div class="col-12 col-sm-6 col-md-6  col-xl-4 mb-4 ">
+              <div class="col-12 col-md-6 col-xl-4 mb-4 ">
                 <div class="card startups">
-                  <img src="{{ url('/front/') }}/img/bussiness-level.jpg" class="main-buss" alt="">
+                  <div class="content-media">
+                    <img src="{{ url('/front/') }}/img/bussiness-level.jpg" class="main-buss" alt="">
+                  </div>
                   <div class="all-business">
                     <h3 class="mid-title">Enterprise Level Businesses</h3>
                     <p class="desc mb-0 c-white">Large-scale enterprises hire experienced developers from our theme who

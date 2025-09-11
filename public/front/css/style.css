@@ -1945,18 +1945,14 @@ select.form-control.has-value{
     float: left;
     right: auto;
 }
-
-@media (max-width: 767px) {
-    .switchable .imageblock-section-img[class*='col-'] {
-        float: none !important;
-    }
-}
-
 .switchable > div[class*='col-'] {
     padding: 0;
 }
 
 @media (max-width: 767px) {
+    .switchable .imageblock-section-img[class*='col-'] {
+        float: none !important;
+    }
     .imageblock-section .imageblock-section-img {
         position: relative;
         min-height: 18.57142857em;
@@ -2953,6 +2949,7 @@ a.detail-link:hover span{
 .staff-member {
     position: relative;
     display: block;
+    height: 100%;
 }
 
 .staff-member h5, .staff-member p, .staff-member span {
@@ -3384,14 +3381,13 @@ a.video-play-icon-without-bip:hover{
     margin-top: 30px;
 }
 
-.promo-item p {
+/* .promo-item p {
     display: -webkit-box;
     -webkit-line-clamp: 1;
-    /* number of lines to show */
     -webkit-box-orient: vertical;
     overflow: hidden;
     text-overflow: ellipsis;
-}
+} */
 
 @media (min-width: 320px) and (max-width: 575px){
     .promo-col:nth-child(2n+2) {
@@ -3502,6 +3498,7 @@ a.video-play-icon-without-bip:hover{
 
 .staff-member .card {
     padding: 14px !important;
+    height: 100%;
 }
 
 .staff-member .teacher {
@@ -3684,6 +3681,9 @@ a.video-play-icon-without-bip:hover{
 .team-images img {
     height: 100%;
     width: 100%;
+    object-fit: cover;
+    max-height: 240px;
+    object-position: top;
 }
 @media (min-width: 320px) and (max-width: 1199px){
     .testimonial-content-wrap .testimonial-tb-shape.shape-top, .testimonial-content-wrap .testimonial-tb-shape.shape-bottom{
@@ -5221,6 +5221,7 @@ header.header {
 }
 .login-signup-form .form-group{
     position: relative;
+    margin-bottom: 20px !important;
 }
 .login-signup-form .form-group label{
     font-family: 'Montserrat', sans-serif;
@@ -5436,6 +5437,7 @@ opacity: 1;
     width: 100%;
     max-width: 54px !important;
     height: 39px !important;
+    object-fit: contain;
 }
 
 #blog:hover .owl-prev {
@@ -6020,8 +6022,8 @@ a.developers {
     text-transform: capitalize;
 }
 .main-resources {
-        background-color: #fcfcfc !important;
-    padding: 40px;
+    background-color: #fcfcfc !important;
+    padding: 20px !important;
     padding-top: 0px;
 }
 .mainehireds{
@@ -6452,27 +6454,36 @@ ul.tech-list li:last-child {
 .startups img {
     width: 100%;
     height: 100%;
+    max-height: 250px;
     object-fit: cover;
+    border-radius: 10px 10px 0px 0px;
 }
 
 .startups {
-     position: relative;
+    position: relative;
     height: 100%;
+    background: #ffff;
+    border: none;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.24);
+    border-radius: 10px;
 }
-
-.startups .all-business {
-     position: absolute;
-    top: 0;
-    left: 0;
-    padding: 20px;
-    width: 100%;
-    color: #fff;
+.card.startups .content-media {
     height: 100%;
-    background: linear-gradient(169deg, #00336a, #ffffff00);
-    
+    max-height: 250px;
+    overflow: hidden;
+}
+.startups .all-business {
+    /* position: absolute;
+    top: 0;
+    left: 0; */
+    padding: 25px 16px 16px 16px;
+    width: 100%;
+    /* color: #fff;
+    height: 100%;
+    background: linear-gradient(169deg, #00336a, #ffffff00); */
 }
 .startups .all-business .mid-title {
-    color: #fff;
+    /* color: #fff; */
     font-size: 23px;
 }
 
@@ -6482,24 +6493,44 @@ ul.tech-list li:last-child {
     margin-top: 0 !important;
 }
 /* new css added  */
-.main-bots .dropdown-menu.show, .main-botsone .dropdown-menu.show,
-.main-botstwo .dropdown-menu.show{
-        display: block;
+.dropdown-menu.menuwho {
+    top: 81px;
+}
+.navbar.affix .dropdown-menu.menuwho {
+    top: 77px;
+}
+/* .main-bots .dropdown-menu.show, .main-botsone .dropdown-menu.show, .main-botstwo .dropdown-menu.show{
+    display: block;
     margin-top: 0 !important;
     min-width: 1200px !important; 
-     position: absolute !important; 
+    position: absolute !important; 
     top: 50%;
     left: 50%;
+} */
+.dropdown.main-bots, .dropdown.main-botsone, .dropdown.main-botstwo {
+    position: unset;
 }
-.main-bots .dropdown-menu.show{
-        transform: translate(-55%, 8%) !important;
+.main-bots .dropdown-menu, .main-botsone .dropdown-menu, .main-botstwo .dropdown-menu {
+    top: 100%;
+    left: 0px;
+    right: 0px;
+    border-radius: 0px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    height: calc(100vh - 89px);
+    max-height: 450px;
+    overflow: auto;
 }
-.main-botsone .dropdown-menu.show {
-           transform: translate(-68%, 8%) !important;
+/* .main-bots .dropdown-menu.show {
+    transform: translate(-55%, 8%) !important;
+} */
+/* .main-botsone .dropdown-menu.show {
+    transform: translate(-68%, 8%) !important;
 }
 .main-botstwo .dropdown-menu.show {
-           transform: translate(-80%, 8%) !important;
-}
+    transform: translate(-80%, 8%) !important;
+} */
 
 /* new css end  */
 /* 
@@ -6716,11 +6747,7 @@ ul.tech-list {
 .item .image-wrap img {
     height: 100%;
 }
-
-
-
-
-    .main-mobiles .card {
+.main-mobiles .card {
     border: 1px solid #dededf !important;
     margin-bottom: 12px;
     overflow: hidden;
@@ -6736,14 +6763,13 @@ ul.tech-list {
     .mobile-services{
     display: block;
 }
-    .navbar-collapse {
-     background-color: #ffffff;
+/* .navbar-collapse {
+    background-color: #ffffff;
     padding: 12px;
     border: 1px solid #dcdcdceb;
     border-radius: 6px;
-}
-
-  .mains-pills {
+} */
+    .mains-pills {
     padding: 10px;
     height: unset;
     display: flex;
@@ -6803,39 +6829,39 @@ ul.tech-list {
 .main-resources {
     padding: 10px;
 }
-    .main-bots.dropdown .dropdown-menu, .main-botsone.dropdown .dropdown-menu, .main-botstwo.dropdown .dropdown-menu{
-         min-width: unset !important; 
-     position: unset !important;
-    top: unset;
-    transform: unset !important;
-    left: unset;
-    margin-bottom: 10px;
-    }
-     .main-bots .dropdown-menu, .main-shows .dropdown-menu  , .main-botsone .dropdown-menu, .main-botstwo .dropdown-menu{
+    /* .main-bots.dropdown .dropdown-menu, .main-botsone.dropdown .dropdown-menu, .main-botstwo.dropdown .dropdown-menu{
+        min-width: unset !important; 
+        position: unset !important;
+        top: unset;
+        transform: unset !important;
+        left: unset;
+        margin-bottom: 10px;
+    } */
+    /* .main-bots .dropdown-menu, .main-shows .dropdown-menu  , .main-botsone .dropdown-menu, .main-botstwo .dropdown-menu{
         display: none;
-    margin-top: 0 !important;
-}
+        margin-top: 0 !important;
+    } */
 
-li.main-servicess {
+/* li.main-servicess {
     padding: 16px 0px;
     overflow-y: scroll;
     max-height: 337px;
-}
+} */
     .libox {
     margin-bottom: 5px;
 }
-    .main-navbar .libox{
-         padding: 7px 12px;
-    margin-bottom: 9px;
-    position: relative;
-    border: 1px solid #00000017;
-    }
-       .libox.dropdown-toggle::after {
-    margin-left: auto;
-    position: absolute;
-    right: 16px;
-    top: 19px;
-}
+    /* .main-navbar .libox{
+        padding: 7px 12px;
+        margin-bottom: 9px;
+        position: relative;
+        border: 1px solid #00000017;
+    } */
+    /* .libox.dropdown-toggle::after {
+        margin-left: auto;
+        position: absolute;
+        right: 16px;
+        top: 19px;
+    } */
 .menuwho.show li a {
     font-size: 14px;
 }
@@ -6899,11 +6925,113 @@ li.main-servicess {
     line-height: 20px;
 }
 
-.startups img {
+/* .startups img {
     height: 300px;
+} */
 }
+.service-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    border-radius: 10px;
+    height: 100%;
 }
-@media (max-width:768px){
+.blog-img .card-img-top {
+    object-fit: cover;
+}
+.our-blog-section .card .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.form-group textarea#msg, .form-group textarea#message {
+    resize: none; 
+    overflow: hidden;
+}
+.proomo-bx .promo-item {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.promo-item:hover .profile-icons svg, .services-single:hover .profile-icons svg {
+    fill: #fff;
+}
+.main-proto .secondary-solid-btn:hover .profile-icons svg {
+    fill: #007bff;
+}
+
+
+@media (max-width: 991.98px){
+    .main-navbar .libox{
+        padding: 7px 12px;
+        margin-bottom: 9px;
+        position: relative;
+        border: 1px solid #00000017;
+    }
+    .libox.dropdown-toggle::after {
+        margin-left: auto;
+        position: absolute;
+        right: 16px;
+        top: 19px;
+    }
+    .dropdown.main-bots {
+        position: relative;
+    }
+    .navbar-collapse {
+        background-color: #ffffff;
+        padding: 12px;
+        border: 1px solid #dcdcdceb;
+        border-radius: 6px;
+        position: absolute;
+        left: 0px;
+        width: 100%;
+        top: 100%;
+        border-radius: 0px;
+        height: calc(100vh - 180px) !important;
+        overflow: auto;
+    }
+    .dropdown-menu {
+        position: relative !important;
+        margin-bottom: 10px !important;
+    }
+    .dropdown-menu.menuwho {
+        top: 100% !important;
+    }
+    .navbar-nav.main-navbar {
+        width: 100%;
+        max-width: 720px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 767.98px){
+    .navbar-nav.main-navbar {
+        max-width: 540px;
+    }
+}
+
+@media (max-width: 575.98px){
+    .team-images {
+        height: 350px;
+    }
+    .team-images img {
+        max-height: 350px;
+    }
+}
+
+@media (max-width: 479.98px){
+    .team-images {
+        height: 280px;
+    }
+    .team-images img {
+        max-height: 280px;
+    }
+}
+
+
+
+
+@media (max-width:768px) {
  .hire-apps p, .hire-apps h2 {
     text-align: center;
 }
@@ -6941,14 +7069,15 @@ li.main-servicess {
     font-size: 16px;
     margin-top: 13px;
 }
+
 @media (max-width:576px){
-    .main-proto .secondary-solid-btn br {
+    /* .main-proto .secondary-solid-btn br {
     display: none !important;
     white-space: nowrap;
-}
-.main-proto .secondary-solid-btn{
+} */
+/* .main-proto .secondary-solid-btn{
     white-space: nowrap;
-}
+} */
     .call-to-action {
         text-align: center;
 }
@@ -6958,7 +7087,7 @@ li.main-servicess {
 }
     .brand-image {
     max-width: 126px;
-}l
+}
     .t-maind{
         text-align: center;
     }
@@ -7049,10 +7178,10 @@ li.main-servicess {
 .main-promo {
     text-align: center;
 }
-    .team-images {
+    /* .team-images {
     height: 299px;
 
-}
+} */
 
 
 .staff-member .teacher {

@@ -162,14 +162,20 @@
                     </span>
                   </div>
                 </div>
-
                 <div class="col-12 col-md-12">
                   <div class="form-group">
                     <label class="pb-1">Your Message</label>
                     <div class="input-group input-group-merge">
-                      <div class="input-icon" style="height:100px;"><span class="ti-pencil-alt color-primary" style="height:100px;"></span></div>
+                      <div class="input-icon"><span class="ti-pencil-alt color-primary border-0"></span></div>
                       <textarea id="message" name="message" class="form-control" style="height:100px; padding-top:17px" placeholder="Enter your message here">{{ old('message') }}</textarea>
                     </div>
+                  </div>
+                </div>
+                <div class="col-12 col-md-12">
+                  <div class="form-group">
+                    <button type="submit" class="btn secondary-solid-btn border-radius">
+                      Submit
+                    </button>
                   </div>
                 </div>
 

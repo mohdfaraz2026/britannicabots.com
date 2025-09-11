@@ -286,7 +286,7 @@
     </div>
   </section>
 
- <!--12 box start-->
+<!--12 box start-->
   <section class="why-choose-us ptb-100">
     <div class="container">
       <div class="row justify-content-center">
@@ -299,125 +299,126 @@
           </div>
         </div>
       </div>
-
-        <div class="row mt-2 wow fadeInUp animated" data-wow-duration="1.5s">
-        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
-          
-         <div class="h-100">
+      <div class="row mt-2 wow fadeInUp animated" data-wow-duration="1.5s">
+        <div class="col-lg-3 col-md-4 col-sm-6 text-center mb-4">
+          <div class="service-box shadow-lg white-bg roundedDown">
+            <div class=" p-4 gradient-bg roundedUp">
+              <img src="{{url('front')}}/img/icons/autoh.png" class="main-roundlap">
+            </div>
+              <div class="p-3">
+                <b>Automobile Engineering</b>
+              </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6 text-center mb-4">
+          <div class="service-box shadow-lg white-bg roundedDown">
+            <div class=" p-4 gradient-bg roundedUp">
+              <img src="{{url('front')}}/img/icons/b2bh.png" class="main-roundlap">
+            </div>
+            <div class="p-3">
+              <b>B2B & B2C Portal</b>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6 text-center mb-4">
+          <div class="service-box shadow-lg white-bg roundedDown">
+            <div class=" p-4 gradient-bg roundedUp">
+              <img src="{{url('front')}}/img/icons/bankh.png" class="main-roundlap">
+            </div>
+            <div class="p-3">
+              <b>Banking & Finance</b>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-4 col-sm-6 text-center mb-4">
+         <div class="service-box shadow-lg white-bg roundedDown">
            <div class=" p-4 gradient-bg roundedUp">
-            <img src="{{url('front')}}/img/icons/autoh.png"
-          
-              class="main-roundlap"></div>
-          <div class="p-3 white-bg roundedDown shadow-lg">
-            <b>Automobile Engineering</b>
-          </div>
+              <img src="{{url('front')}}/img/icons/consth.png" class="main-roundlap">
+            </div>
+            <div class="p-3">
+              <b>Construction & Interiors</b>
+            </div>
          </div>
         </div>
-        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
-          <div class="h-100">
-  <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/b2bh.png"
-              class="main-roundlap"></div>
-          <div class="p-3 white-bg roundedDown shadow-lg">
-            <b>B2B & B2C Portal</b>
-          </div>
-          </div>
-        
-        </div>
-        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
-          <div class="h-100">
-            <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/bankh.png"
-              class="main-roundlap"></div>
-          <div class="p-3 white-bg roundedDown shadow-lg">
-            <b>Banking & Finance</b>
-          </div>
-          </div>
-        </div>
-        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
-         <div class="h-100">
-           <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/consth.png"
-              class="main-roundlap"></div>
-          <div class="p-3 white-bg roundedDown shadow-lg">
-            <b>Construction & Interiors</b>
-          </div>
+        <div class="col-lg-3 col-md-4 col-sm-6 text-center mb-4">
+          <div class="service-box shadow-lg white-bg roundedDown">
+            <div class=" p-4 gradient-bg roundedUp">
+              <img src="{{url('front')}}/img/icons/eduh.png" class="main-roundlap">
+            </div>
+            <div class="p-3">
+              <b>Education & Learning</b>
+            </div>
          </div>
         </div>
-        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 text-center mb-4">
-         <div class="h-100">
-           <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/eduh.png"
-              class="main-roundlap"></div>
-          <div class="p-3 white-bg roundedDown shadow-lg">
-            <b>Education & Learning</b>
+        <div class="col-lg-3 col-md-4 col-sm-6 text-center mb-4">
+          <div class="service-box shadow-lg white-bg roundedDown">
+            <div class=" p-4 gradient-bg roundedUp">
+              <img src="{{url('front')}}/img/icons/eventh.png" class="main-roundlap">
+            </div>
+            <div class="p-3">
+              <b>Events & Banking</b>
+            </div>
           </div>
-         </div>
         </div>
-        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
-         <div class="h-100">
-           <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/eventh.png"
-              class="main-roundlap"></div>
-          <div class="p-3 white-bg roundedDown shadow-lg">
-            <b>Events & Banking</b>
+        <div class="col-lg-3 col-md-4 col-sm-6 text-center mb-4">
+          <div class="service-box shadow-lg white-bg roundedDown">
+            <div class=" p-4 gradient-bg roundedUp">
+              <img src="{{url('front')}}/img/icons/insuranceh.png" class="main-roundlap">
+            </div>
+            <div class="p-3">
+              <b>Healthcare & Fitness</b>
+            </div>
           </div>
-         </div>
         </div>
-        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
-          <div class="h-100">
-            <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/insuranceh.png"
-              class="main-roundlap"></div>
-          <div class="p-3 white-bg roundedDown shadow-lg">
-            <b>Healthcare & Fitness</b>
-          </div>
-          </div>
-          
-        </div>
-        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
-           <div class="h-100">
-             <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/logih.png"
-              class="main-roundlap"></div>
-          <div class="p-3 white-bg roundedDown shadow-lg">
-            <b>Transportation & Logistics</b>
-          </div>
+        <div class="col-lg-3 col-md-4 col-sm-6 text-center mb-4">
+          <div class="service-box shadow-lg white-bg roundedDown">
+            <div class=" p-4 gradient-bg roundedUp">
+              <img src="{{url('front')}}/img/icons/logih.png" class="main-roundlap">
+            </div>
+            <div class="p-3">
+              <b>Transportation & Logistics</b>
+            </div>
            </div>
-         
         </div>
-        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
-           <div class="h-100">
-            <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/ecomh.png"
-              class="main-roundlap"></div>
-          <div class="p-3 white-bg roundedDown shadow-lg">
-            <b>Ecommerce Solution</b>
-          </div>
+        <div class="col-lg-3 col-md-4 col-sm-6 text-center mb-4">
+           <div class="service-box shadow-lg white-bg roundedDown">
+            <div class=" p-4 gradient-bg roundedUp">
+              <img src="{{url('front')}}/img/icons/ecomh.png" class="main-roundlap">
+            </div>
+            <div class="p-3">
+              <b>Ecommerce Solution</b>
+            </div>
            </div>
-          
         </div>
-        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
-           <div class="h-100">
-             <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/plantah.png"
-              class="main-roundlap"></div>
-          <div class="p-3 white-bg roundedDown shadow-lg">
-            <b>Agriculture</b>
-          </div>
+        <div class="col-lg-3 col-md-4 col-sm-6 text-center mb-4">
+           <div class="service-box shadow-lg white-bg roundedDown">
+             <div class=" p-4 gradient-bg roundedUp">
+              <img src="{{url('front')}}/img/icons/plantah.png" class="main-roundlap">
+            </div>
+            <div class="p-3">
+              <b>Agriculture</b>
+            </div>
            </div>
-         
         </div>
-        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
-           <div class="h-100">
-             <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/mediah.png"
-              class="main-roundlap"></div>
-          <div class="p-3 white-bg roundedDown shadow-lg">
-            <b>Entertainment Media</b>
-          </div>
+        <div class="col-lg-3 col-md-4 col-sm-6 text-center mb-4">
+           <div class="service-box shadow-lg white-bg roundedDown">
+              <div class=" p-4 gradient-bg roundedUp">
+                <img src="{{url('front')}}/img/icons/mediah.png" class="main-roundlap">
+              </div>
+              <div class="p-3">
+                <b>Entertainment Media</b>
+              </div>
            </div>
-         
         </div>
-        <div class=" col-xl-3 col-lg-4 col-md-6 col-sm-6 col-12 text-center mb-4">
-           <div class="h-100">
-             <div class=" p-4 gradient-bg roundedUp"><img src="{{url('front')}}/img/icons/taxih.png"
-              class="main-roundlap"></div>
-          <div class="p-3 white-bg roundedDown shadow-lg">
-            <b>Cab Aggregation</b>
-          </div>
+        <div class="col-lg-3 col-md-4 col-sm-6 text-center mb-4">
+            <div class="service-box shadow-lg white-bg roundedDown">
+              <div class=" p-4 gradient-bg roundedUp">
+                <img src="{{url('front')}}/img/icons/taxih.png" class="main-roundlap">
+              </div>
+              <div class="p-3">
+                <b>Cab Aggregation</b>
+              </div>
            </div>
-         
         </div>
       </div>
     </div>

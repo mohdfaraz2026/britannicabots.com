@@ -23,11 +23,10 @@
 
   <section class="about-us-section ptb-100 gray-light-bg">
     <div class="container">
-      <div class="row d-flex align-items-center">
-
+      <div class="row d-flex">
         @foreach ($rows as $row)
-        <div class="col-12 col-sm-6 col-md-4 col-lg-4 col-xl-3 ">
-          <div class="staff-member mb-4 shadow">
+        <div class="col-12 col-sm-6 col-md-4 col-lg-4 col-xl-3 mb-4">
+          <div class="staff-member shadow">
             <div class="card text-center">
               <div class="custom-port-col-image w-anuimation-image4">
                 <div class="team-images">

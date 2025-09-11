@@ -275,7 +275,7 @@
                         <div class="input-icon"><span class="ti-pencil-alt color-primary border-0"></span></div>
                         <textarea maxlength="1000" name="msg" id="msg" type="text" class="form-control"
                           placeholder="Enter your message here"
-                          style="min-height:49px; padding-top:17px;     padding-left: 40px; text-indent: 5px;"></textarea>
+                          style="padding-top:17px; padding-left: 40px; text-indent: 5px;"></textarea>
                       </div>
                       <span class="text-danger">
                         @error('msg')

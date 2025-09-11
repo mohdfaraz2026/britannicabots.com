@@ -547,4 +547,18 @@ jQuery(function ($) {
       }
   }
 
+  // textarea expand start
+  const textareas = document.querySelectorAll("#msg, #message");
+    textareas.forEach(textarea => {
+      const baseHeight = textarea.clientHeight;
+      textarea.addEventListener("input", () => {
+        textarea.style.height = baseHeight + "px";
+        if (textarea.scrollHeight > baseHeight) {
+          textarea.style.height = textarea.scrollHeight + "px";
+        }
+    });
+  });
+  // textarea expand end
+
+  
 }); // JQuery end
