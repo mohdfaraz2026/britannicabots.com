@@ -235,20 +235,19 @@
       <div class="row">
         <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
           <a class="h-100" href="{{ url('static-website-designing') }}">
-            <div class="services-single single-serv  text-center">
+            <div class="services-single single-serv text-center">
             <span class="ti-desktop icon-lg color-secondary d-block mb-4"></span>
             <h5>Website Designing</h5>
             <p class="mb-0">The best website design company in Gurugram, Britannica Bots, is known for offering
               cutting-edge web...</p>
-            <span class="detail-link mt-4">Read more <span
-                class="ti-arrow-right"></span></span>
+            <p class="detail-link mt-4 font-weight-bold d-flex align-items-center justify-content-center">Read more <span class="ti-arrow-right ml-1"></span></p>
           </div>
           </a>
           
         </div>
         <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
           <a class="h-100" href="web-development" >
-            <div class="services-single single-serv  text-center">
+            <div class="services-single single-serv text-center">
               <span class="profile-icons d-block mb-4">
                 <svg fill="#3395ff" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40px" height="40px" viewBox="0 0 419.931 419.931" xml:space="preserve">
                   <g>
@@ -314,7 +313,7 @@
         </div>
         <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
           <a class="h-100" href="{{ url('logo-design') }}">
-            <div class="services-single single-serv  text-center">
+            <div class="services-single single-serv text-center">
             <span class="profile-icons d-block mb-4">
               <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#3395ff" height="40px" width="40px" version="1.1" id="Layer_1" viewBox="0 0 491.52 491.52" xml:space="preserve">
                 <g>
@@ -341,7 +340,7 @@
         <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
           
           <a class="h-100" href="android-app-development">
-              <div class="services-single single-serv  text-center">
+              <div class="services-single single-serv text-center">
             <span class="ti-mobile icon-lg color-secondary d-block mb-4"></span>
             <h5>App Development</h5>
             <p class="mb-0">Britannica Bots is a leading Android and IOS app development firm that creates native,
@@ -353,7 +352,7 @@
         </div>
         <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
           <a class="h-100" href="{{ url('social-media-optimization') }}">
-             <div class="services-single single-serv  text-center">
+             <div class="services-single single-serv text-center">
             <span class="ti-announcement icon-lg color-secondary d-block mb-4"></span>
             <h5>Digital Marketing</h5>
             <p class="mb-0">Boost audience, reach & traffic with SMO on Facebook, Instagram & more. Britannica Bots builds strong brands....</p>
@@ -364,7 +363,7 @@
         </div>
         <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
           <a class="h-100" href="{{ url('payment-gateway-integration') }}">
-             <div class="services-single single-serv  text-center">
+             <div class="services-single single-serv text-center">
             <span class="ti-settings icon-lg color-secondary d-block mb-4"></span>
             <h5>Other Services</h5>
             <p class="mb-0">Integrate multiple payment gateways to process online orders securely. Trusted services in Gurugram...</p>

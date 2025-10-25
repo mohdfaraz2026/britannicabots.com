@@ -25,12 +25,9 @@
   <!--contact us section start-->
   <section class="our-portfolio-section ptb-70">
     <div class="container">
-
       <div class="row">
-
         <div class="col-md-5 col-lg-5">
           <div id="gallery" class="owl-carousel owl-theme custom-dot">
-
             @foreach ($rows as $row)
             <div class="item">
               <div class="portfolio-wrapper mb-2">

@@ -128,11 +128,11 @@
                 out-of-box, dynamic, and unique in the market.</p>
             </div>
           </div>
-          <div class="col-12 col-sm-12 col-md-12 ">
+          <div class="col-12 col-sm-12 col-md-12">
             <div class="row  ">
               <div class="col-12 col-sm-6 col-md-6 col-xl-4  mb-4">
                 <div class="text-developers">
-                  <img src="{{ url('/front/') }}/img/junior-developers.svg" width="60" height="60"
+                  <img src="{{ url('/front/') }}/img/junior-developer.svg" width="60" height="60"
                     alt="junior developers">
                   <h3 class="title-h6 font-w-600 mt-4 mb-3">Junior Developers</h3>
                   <p class="desc mb-0">Our Junior Developers with 1 to 2 years of experience understand the client's needs
@@ -142,7 +142,7 @@
               </div>
               <div class="col-12 col-sm-6 col-md-6 col-xl-4  mb-4">
                 <div class="text-developers">
-                  <img src="{{ url('/front/') }}/img/senior-developers.svg" width="60" height="60"
+                  <img src="{{ url('/front/') }}/img/senior-developer.svg" width="60" height="60"
                     alt="senior developers">
                   <h3 class="title-h6 font-w-600 mt-4 mb-3">Senior Developers</h3>
                   <p class="desc mb-0">Senior Developers having 2 to 8 years of experience are highly skilled and
@@ -152,7 +152,7 @@
               </div>
               <div class="col-12 col-sm-6 col-md-6 col-xl-4  mb-4">
                 <div class="text-developers">
-                  <img src="{{ url('/front/') }}/img/project-managers.svg" width="60" height="60"
+                  <img src="{{ url('/front/') }}/img/project-manager.svg" width="60" height="60"
                     alt="project managers">
                   <h3 class="title-h6 font-w-600 mt-4 mb-3">Project Managers</h3>
                   <p class="desc mb-0">Our project managers are well aware of how to handle and execute projects.
@@ -162,7 +162,7 @@
               </div>
               <div class="col-12 col-sm-6 col-md-6 col-xl-4  mb-4">
                 <div class="text-developers">
-                  <img src="{{ url('/front/') }}/img/ui-ux-designers.svg" width="60" height="60"
+                  <img src="{{ url('/front/') }}/img/ui-ux-designer.svg" width="60" height="60"
                     alt="ui and ux designers">
                   <h3 class="title-h6 font-w-600 mt-4 mb-3">UI/UX Designers</h3>
                   <p class="desc mb-0">Our web developers know the importance of a website for businesses in this
@@ -173,7 +173,7 @@
 
               <div class="col-12 col-sm-6 col-md-6 col-xl-4  mb-4">
                 <div class="text-developers">
-                  <img src="{{ url('/front/') }}/img/web-designers.svg" width="60" height="60"
+                  <img src="{{ url('/front/') }}/img/web-designer.svg" width="60" height="60"
                     alt="ui and ux designers">
                   <h3 class="title-h6 font-w-600 mt-4 mb-3">Web Designers</h3>
                   <p class="desc mb-0">The web designers of britannica bots are outstanding and dedicated. We have a
@@ -183,7 +183,7 @@
               </div>
               <div class="col-12 col-sm-6 col-md-6 col-xl-4  mb-4">
                 <div class="text-developers">
-                  <img src="{{ url('/front/') }}/img/testers.svg" width="60" height="60" alt="testers">
+                  <img src="{{ url('/front/') }}/img/tester.svg" width="60" height="60" alt="testers">
                   <h3 class="title-h6 font-w-600 mt-4 mb-3">Testers</h3>
                   <p class="desc mb-0">Quality Assurance is one of the top aspects of any successful solution. We believe
                     in delivering solutions with the best quality in the market, and our QA team checks every project we

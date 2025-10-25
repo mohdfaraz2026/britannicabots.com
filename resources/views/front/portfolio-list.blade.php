@@ -133,14 +133,12 @@
   <!--btn 1 section end-->
 
   <!--contact us section start-->
-  <section class="our-portfolio-section">
+  <section class="our-portfolio-section ptb-70">
     <div class="container">
-
       <div class="row">
-
         @foreach ($rows as $row)
-        <div class="col-md-4">
-          <div class="portfolio-wrapper mb-4 shadow-lg">
+        <div class="col-md-4 mb-4">
+          <div class="portfolio-wrapper shadow-lg">
             <a href="{{ url('portfolio/'.$row->company_slug) }}">
               <div class="content-overlay"></div>
               <img class="img-fluid" src="{{ asset($row->thumbnail_path) }}" alt="{{ $row->company_name }}" />

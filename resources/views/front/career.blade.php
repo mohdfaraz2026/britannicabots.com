@@ -307,7 +307,7 @@
             <div class="contact-us-contentpl-3 pl-3">
               <h2 class="font-weight-bolder color-black">We are Hiring!</h2>
               <hr class="my-2">
-              <p class="lead">Lead your professional career with BritannicaBoats.</p>
+              <p class="lead">Lead your professional career with Britannica Bots.</p>
               <img src="{{ url('/front/') }}/img/contact-guy.svg" class="img-fluid float-ani" alt="contact">
               <p class="mb-2"><span class="ti-email color-secondary mr-1"></span> <a
                   href="mailto:career@britannicabots.com">career@britannicabots.com</a></p>

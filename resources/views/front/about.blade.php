@@ -184,25 +184,25 @@
             style="visibility: visible; animation-duration: 2s; animation-name: zoomInDown;">
             <div class="row">
               <div class="col-md-6 col-sm-6 promo-col">
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Budget - friendly</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{ url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Innovative</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{ url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Passionate</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{ url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Experienced</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{ url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
@@ -211,25 +211,25 @@
               </div>
 
               <div class="col-md-6 col-sm-6 promo-col">
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Powerful</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{ url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Worthy of Trust</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{ url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Understanding</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{ url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
-                <div class="promo-item pb-2">
+                <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Reliable</h5>
                   <div class="promo-bottom-shape">
                     <img src="{{ url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">

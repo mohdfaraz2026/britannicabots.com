@@ -121,14 +121,14 @@
   </section>
   <!--services section end-->
 
-  <section class="why-choose-us ptb-100">
+  <section class="why-choose-us ptb-100">ū
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-md-12 col-lg-12">
           <div class="section-heading text-center">
             <h2>Service Offerings</h2>
             <span class="animate-border mr-auto ml-auto mb-4"></span>
-            <p>Our Custom API Development Service Offerings</p>
+            <p class="lead mb-4">Our Custom API Development Service Offerings</p>
           </div>
         </div>
       </div>

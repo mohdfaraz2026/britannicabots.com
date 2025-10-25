@@ -172,15 +172,13 @@
                   </div>
                 </div>
                 <div class="col-12 col-md-12">
-                  <div class="form-group">
+                  <div class="form-group text-center">
                     <button type="submit" class="btn secondary-solid-btn border-radius">
                       Submit
                     </button>
                   </div>
                 </div>
-
               </div>
-
             </form>
           </div>
         </div>
