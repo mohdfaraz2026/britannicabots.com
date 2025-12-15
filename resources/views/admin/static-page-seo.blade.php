@@ -1,6 +1,6 @@
 @extends('admin.layouts.main')
 @push('title')
-<title>{{ $page_title }}</title>
+  <title>{{ $page_title }}</title>
 @endpush
 @section('main-section')
   <style>
@@ -33,16 +33,16 @@
       <div class="row">
         <div class="col-xl-12">
           @if (session()->has('smsg'))
-          <div class="alert alert-success alert-dismissible fade show" role="alert">
-            {{ session()->get('smsg') }}
-            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-          </div>
+            <div class="alert alert-success alert-dismissible fade show" role="alert">
+              {{ session()->get('smsg') }}
+              <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
           @endif
           @if (session()->has('emsg'))
-          <div class="alert alert-danger alert-dismissible fade show" role="alert">
-            {{ session()->get('emsg') }}
-            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-          </div>
+            <div class="alert alert-danger alert-dismissible fade show" role="alert">
+              {{ session()->get('emsg') }}
+              <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            </div>
           @endif
         </div>
       </div>
@@ -54,17 +54,19 @@
               <h4 class="card-title">{{ $title }} Record</h4>
             </div>
             <div class="card-body">
-              <form action="{{ $url }}" class="needs-validation" method="post" enctype="multipart/form-data" novalidate>
+              <form action="{{ $url }}" class="needs-validation" method="post" enctype="multipart/form-data"
+                novalidate>
                 @csrf
                 <div class="row">
                   <div class="col-md-4 col-sm-12">
                     <div class="form-group mb-3">
                       <label>Page Name</label>
-                      <input name="page_name" type="text" class="form-control" placeholder="Enter Page Name (Ex : same as in url)"
+                      <input name="page_name" type="text" class="form-control"
+                        placeholder="Enter Page Name (Ex : same as in url)"
                         value="{{ $ft == 'edit' ? $sd->page_name : old('page_name') }}">
                       <span class="text-danger">
                         @error('page_name')
-                        {{ $message }}
+                          {{ $message }}
                         @enderror
                       </span>
                     </div>
@@ -76,7 +78,7 @@
                         value="{{ $ft == 'edit' ? $sd->meta_title : old('meta_title') }}">
                       <span class="text-danger">
                         @error('meta_title')
-                        {{ $message }}
+                          {{ $message }}
                         @enderror
                       </span>
                     </div>
@@ -88,7 +90,7 @@
                         value="{{ $ft == 'edit' ? $sd->meta_keyword : old('meta_keyword') }}">
                       <span class="text-danger">
                         @error('meta_keyword')
-                        {{ $message }}
+                          {{ $message }}
                         @enderror
                       </span>
                     </div>
@@ -99,7 +101,7 @@
                       <textarea name="meta_description" id="meta_description" class="form-control" cols="30" rows="5">{{ $ft == 'edit' ? $sd->meta_description : old('meta_description') }}</textarea>
                       <span class="text-danger">
                         @error('meta_description')
-                        {{ $message }}
+                          {{ $message }}
                         @enderror
                       </span>
                     </div>
@@ -111,7 +113,7 @@
                         value="{{ $ft == 'edit' ? $sd->page_content : old('page_content') }}">
                       <span class="text-danger">
                         @error('page_content')
-                        {{ $message }}
+                          {{ $message }}
                         @enderror
                       </span>
                     </div>
@@ -123,7 +125,7 @@
                         value="{{ $ft == 'edit' ? $sd->seo_rating : old('seo_rating') }}">
                       <span class="text-danger">
                         @error('seo_rating')
-                        {{ $message }}
+                          {{ $message }}
                         @enderror
                       </span>
                     </div>
@@ -131,10 +133,10 @@
                   <div class="col-md-4 col-sm-12 ogImgField">
                     <div class="form-group mb-3">
                       <label>OG Image</label>
-                      <input name="og_image" type="file" class="form-control" placeholder="OG Image" >
+                      <input name="og_image" type="file" class="form-control" placeholder="OG Image">
                       <span class="text-danger">
                         @error('og_image')
-                        {{ $message }}
+                          {{ $message }}
                         @enderror
                       </span>
                     </div>
@@ -147,10 +149,10 @@
                   <div class="col-md-4 col-sm-12 ogImgField hide-this">
                     <div class="form-group mb-3">
                       <label>OG Image</label>
-                      <input name="og_image2" type="text" class="form-control" placeholder="OG Image" >
+                      <input name="og_image2" type="text" class="form-control" placeholder="OG Image">
                       <span class="text-danger">
                         @error('og_image2')
-                        {{ $message }}
+                          {{ $message }}
                         @enderror
                       </span>
                     </div>
@@ -162,14 +164,14 @@
                   </div>
                 </div>
                 @if ($ft == 'add')
-                <button type="reset" class="btn btn-sm btn-warning  mr-1">
-                  <i class="ti-trash"></i> Reset
-                </button>
+                  <button type="reset" class="btn btn-sm btn-warning  mr-1">
+                    <i class="ti-trash"></i> Reset
+                  </button>
                 @endif
                 @if ($ft == 'edit')
-                <a href="{{ url('admin/levels') }}" class="btn btn-sm btn-info ">
-                  <i class="ti-trash"></i> Cancel
-                </a>
+                  <a href="{{ url('admin/levels') }}" class="btn btn-sm btn-info ">
+                    <i class="ti-trash"></i> Cancel
+                  </a>
                 @endif
                 <button class="btn btn-sm btn-primary" type="submit">Submit</button>
               </form>
@@ -198,41 +200,42 @@
                 </thead>
                 <tbody>
                   @php
-                  $i = 1;
+                    $i = 1;
                   @endphp
                   @foreach ($rows as $row)
-                  <tr id="row{{ $row->id }}">
-                    <td>{{ $i }}</td>
-                    <td>{{ ucwords($row->page_name) }}</td>
-                    <td>{{ $row->meta_title }}</td>
-                    <td>{{ $row->meta_keyword }}</td>
-                    <td>{{ $row->meta_description }}</td>
-                    <td>{{ $row->page_content }}</td>
-                    <td>{{ $row->seo_rating }}</td>
-                    <td>
-                      @if ($row->og_image_path!=null)
-                      <a href="{{ asset($row->og_image_path) }}" target="_blank"
-                        class="waves-effect waves-light">
-                        <img class="rounded-circl team-profile-pic" src="{{ asset($row->og_image_path) }}" alt="{{ $row->name }}">
+                    <tr id="row{{ $row->id }}">
+                      <td>{{ $i }}</td>
+                      <td>{{ ucwords($row->page_name) }}</td>
+                      <td>{{ $row->meta_title }}</td>
+                      <td>{{ $row->meta_keyword }}</td>
+                      <td>{{ $row->meta_description }}</td>
+                      <td>{{ $row->page_content }}</td>
+                      <td>{{ $row->seo_rating }}</td>
+                      <td>
+                        @if ($row->og_image_path != null)
+                          <a href="{{ storage_url($row->og_image_path) }}" target="_blank"
+                            class="waves-effect waves-light">
+                            <img class="rounded-circl team-profile-pic" src="{{ storage_url($row->og_image_path) }}"
+                              alt="{{ $row->name }}">
+                          </a>
+                        @else
+                          Not Uploaded
+                        @endif
+                      </td>
+                      <td>
+                        <a href="javascript:void()" onclick="DeleteAjax('{{ $row->id }}')"
+                          class="waves-effect waves-light btn btn-sm btn-outline btn-danger">
+                          <i class="fa fa-trash" aria-hidden="true"></i>
                         </a>
-                      @else
-                      Not Uploaded
-                      @endif
-                    </td>
-                    <td>
-                      <a href="javascript:void()" onclick="DeleteAjax('{{ $row->id }}')"
-                        class="waves-effect waves-light btn btn-sm btn-outline btn-danger">
-                        <i class="fa fa-trash" aria-hidden="true"></i>
-                      </a>
-                      <a href="{{ url('admin/'.$page_path.'/update/' . $row->id) }}"
-                        class="waves-effect waves-light btn btn-sm btn-outline btn-info">
-                        <i class="fa fa-edit" aria-hidden="true"></i>
-                      </a>
-                    </td>
-                  </tr>
-                  @php
-                  $i++;
-                  @endphp
+                        <a href="{{ url('admin/' . $page_path . '/update/' . $row->id) }}"
+                          class="waves-effect waves-light btn btn-sm btn-outline btn-info">
+                          <i class="fa fa-edit" aria-hidden="true"></i>
+                        </a>
+                      </td>
+                    </tr>
+                    @php
+                      $i++;
+                    @endphp
                   @endforeach
                 </tbody>
               </table>
@@ -247,6 +250,7 @@
       $(".fieldChangeBtn").toggle();
       $(".ogImgField").toggle();
     }
+
     function changeStatus(id, val) {
       //alert(id);
       var tbl = 'static_page_seos';
@@ -280,7 +284,7 @@
       var cd = confirm("Are you sure ?");
       if (cd == true) {
         $.ajax({
-          url: "{{ url('admin/'.$page_path.'/delete') }}" + "/" + id,
+          url: "{{ url('admin/' . $page_path . '/delete') }}" + "/" + id,
           success: function(data) {
             if (data == '1') {
               $('#row' + id).remove();

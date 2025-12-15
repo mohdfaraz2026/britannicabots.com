@@ -162,7 +162,7 @@
                           target="_blank">{{ $row->sub_category_name }}</a></td>
                       <td>
                         @if ($row->section2_image)
-                          <a href="{{ asset($row->section2_image) }}" target="_blank">View</a>
+                          <a href="{{ storage_url($row->section2_image) }}" target="_blank">View</a>
                         @else
                           N/A
                         @endif
