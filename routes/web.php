@@ -32,6 +32,8 @@ use App\Http\Controllers\front\PortfolioFc;
 use App\Http\Controllers\front\ServicesFc;
 use App\Http\Controllers\front\TeamFc;
 use App\Http\Controllers\front\TestimonialFc;
+use App\Http\Middleware\AdminLoggedIn;
+use App\Http\Middleware\AdminLoggedOut;
 use App\Models\BlogCategory;
 use App\Models\HireResourcesSubCategoryClient;
 use App\Models\Portfolio;
@@ -101,12 +103,12 @@ Route::get('hire-resources/{category_slug}/{sub_category_slug}', [HireResourcesF
 /* ADMIN ROUTES BEFORE LOGIN */
 
 /* ADMIN ROUTES BEFORE LOGIN */
-Route::middleware(['adminLoggedOut'])->group(function () {
+Route::middleware([AdminLoggedOut::class])->group(function () {
   Route::get('/admin/login/', [AdminLogin::class, 'index']);
   Route::post('/admin/login/', [AdminLogin::class, 'login']);
 });
 /* ADMIN ROUTES AFTER LOGIN */
-Route::middleware(['adminLoggedIn'])->group(function () {
+Route::middleware([AdminLoggedIn::class])->group(function () {
   Route::get('/admin/logout/', function () {
     session()->forget('adminLoggedIn');
     return redirect('admin/login');
