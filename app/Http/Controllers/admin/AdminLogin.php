@@ -5,6 +5,7 @@ namespace App\Http\Controllers\admin;
 use App\Http\Controllers\Controller;
 use App\Models\User;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Auth;
 
 class AdminLogin extends Controller
 {
@@ -28,6 +29,9 @@ class AdminLogin extends Controller
         $field->login_count = $lc;
         $field->last_login = date("Y-m-d H:i:s");
         $field->save();
+        // 🔹 NEW: log in via Laravel Auth
+        Auth::login($field);
+        $request->session()->regenerate(); // recommended for security
         session()->flash('smsg', 'Succesfully logged in');
         $request->session()->put('adminLoggedIn', ['user_id' => $field->id, 'user_name' => $field->name, 'username' => $request['username']]);
         //return "logged in";

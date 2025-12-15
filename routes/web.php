@@ -39,6 +39,7 @@ use App\Models\HireResourcesSubCategoryClient;
 use App\Models\Portfolio;
 use App\Models\Services;
 use Illuminate\Support\Facades\Artisan;
+use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -110,9 +111,19 @@ Route::middleware([AdminLoggedOut::class])->group(function () {
 /* ADMIN ROUTES AFTER LOGIN */
 Route::middleware([AdminLoggedIn::class])->group(function () {
   Route::get('/admin/logout/', function () {
+    Auth::logout(); // logout from Laravel auth
+    session()->invalidate();
+    session()->regenerateToken();
+
+    // If you still use it:
     session()->forget('adminLoggedIn');
+
     return redirect('admin/login');
   });
+  // Route::get('/admin/logout/', function () {
+  //   session()->forget('adminLoggedIn');
+  //   return redirect('admin/login');
+  // });
 
   Route::prefix('/admin')->group(function () {
 
