@@ -5,38 +5,38 @@
   <!--Meta Tag Seo-->
   @stack('seo_meta_tag')
   <!--favicon icon-->
-  <link rel="icon" href="{{ url('front/') }}/img/favicon.png" type="image/png" sizes="16x16">
+  <link rel="icon" href="{{ storage_cdn('front/') }}/img/favicon.png" type="image/png" sizes="16x16">
   <!--google fonts-->
   <link
-    href="{{ url('front/') }}/https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700%7COpen+Sans:400,600&amp;display=swap"
+    href="{{ storage_cdn('front/') }}/https://fonts.googleapis.com/css?family=Montserrat:400,500,600,700%7COpen+Sans:400,600&amp;display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
   <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css"> -->
   <!--Bootstrap css-->
-  <link rel="stylesheet" href="{{ url('front/') }}/css/bootstrap.min.css">
+  <link rel="stylesheet" href="{{ storage_cdn('front/') }}/css/bootstrap.min.css">
   <!--Magnific popup css-->
-  <link rel="stylesheet" href="{{ url('front/') }}/css/magnific-popup.css">
+  <link rel="stylesheet" href="{{ storage_cdn('front/') }}/css/magnific-popup.css">
   <!--Themify icon css-->
-  <link rel="stylesheet" href="{{ url('front/') }}/css/themify-icons.css">
+  <link rel="stylesheet" href="{{ storage_cdn('front/') }}/css/themify-icons.css">
   <!--Fontawesome icon css-->
-  <link rel="stylesheet" href="{{ url('front/') }}/css/all.min.css">
+  <link rel="stylesheet" href="{{ storage_cdn('front/') }}/css/all.min.css">
   <!--animated css-->
-  <link rel="stylesheet" href="{{ url('front/') }}/css/animate.min.css">
+  <link rel="stylesheet" href="{{ storage_cdn('front/') }}/css/animate.min.css">
   <!--ytplayer css-->
-  <link rel="stylesheet" href="{{ url('front/') }}/css/jquery.mb.YTPlayer.min.css">
+  <link rel="stylesheet" href="{{ storage_cdn('front/') }}/css/jquery.mb.YTPlayer.min.css">
   <!--Owl carousel css-->
-  <link rel="stylesheet" href="{{ url('front/') }}/css/owl.carousel.min.css">
-  <link rel="stylesheet" href="{{ url('front/') }}/css/owl.theme.default.min.css">
+  <link rel="stylesheet" href="{{ storage_cdn('front/') }}/css/owl.carousel.min.css">
+  <link rel="stylesheet" href="{{ storage_cdn('front/') }}/css/owl.theme.default.min.css">
   <!--custom css-->
-  <link rel="stylesheet" href="{{ url('front/') }}/css/style.css">
+  <link rel="stylesheet" href="{{ storage_cdn('front/') }}/css/style.css">
   <!--responsive css-->
-  <link rel="stylesheet" href="{{ url('front/') }}/css/responsive.css">
+  <link rel="stylesheet" href="{{ storage_cdn('front/') }}/css/responsive.css">
   <!-- home page slider  -->
   <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"> -->
 
-<!-- end  -->
+  <!-- end  -->
 
   <style>
     .hide-this {
@@ -76,7 +76,7 @@
   <header class="header">
     <nav class="navbar navbar-expand-lg fixed-top white-bg shadow-sm">
       <div class="container">
-        <a class="navbar-brand" href="{{ url('/') }}"><img src="{{ url('front/') }}/img/bots-transparent.png"
+        <a class="navbar-brand" href="{{ url('/') }}"><img src="{{ storage_cdn('front/') }}/img/bots-transparent.png"
             alt="logo" class="brand-image" /></a>
 
         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
@@ -113,16 +113,16 @@
                         <h3 class="designings-headings">Website Designing</h3>
                         <div class="mega-link update-llinks">
                           <a href="{{ url('/') }}/static-website-designing/">
-<i class="fa fa-file-code-o mr-3"></i>
+                            <i class="fa fa-file-code-o mr-3"></i>
                             Static Website Designing</a>
                           <a href="{{ url('/') }}/dynamic-website-designing/">
-<i class="fa fa-cogs mr-3"></i>
+                            <i class="fa fa-cogs mr-3"></i>
                             Dynamic Website Designing</a>
                           <a href="{{ url('/') }}/landing-page-website-designing/">
-<i class="fa fa-flag mr-3"></i>
+                            <i class="fa fa-flag mr-3"></i>
                             Landing Page Website Designing</a>
                           <a href="{{ url('/') }}/website-re-designing/">
-                            <i class="fa fa-refresh mr-3"></i> 
+                            <i class="fa fa-refresh mr-3"></i>
                             Website
                             Re-Designing</a>
                           <a href="{{ url('/') }}/website-maintenance/">
@@ -136,20 +136,20 @@
                         <h3 class="designings-headings">Website Development</h3>
                         <div class="mega-link update-llinks">
                           <a href="{{ url('/') }}/cms-web-development/">
-<i class="fa fa-database mr-3"></i>
-                          CMS Web
+                            <i class="fa fa-database mr-3"></i>
+                            CMS Web
                             Development</a>
                           <a href="{{ url('/') }}/web-development/">
-<i class="fa fa-code mr-3"></i> 
+                            <i class="fa fa-code mr-3"></i>
 
                             Web
                             Development</a>
                           <a href="{{ url('/') }}/ecommerce-web-development/">
 
-<i class="fa fa-shopping-cart mr-3"></i>
+                            <i class="fa fa-shopping-cart mr-3"></i>
                             Ecommerce Web Development</a>
                           <a href="{{ url('/') }}/shopify-website-development/">
-<i class="fa fa-cart-plus mr-3"></i>
+                            <i class="fa fa-cart-plus mr-3"></i>
 
                             Shopify Website Development</a>
                         </div>
@@ -162,11 +162,11 @@
                             <i class="fa fa-paint-brush mr-3"></i>
                             Logo Design</a>
                           <a href="{{ url('/') }}/brochure-design/">
-<i class="fa fa-file-pdf-o mr-3"></i>
+                            <i class="fa fa-file-pdf-o mr-3"></i>
                             Brochure
                             Design</a>
                           <a href="{{ url('/') }}/social-creative/">
-<i class="fa fa-share-alt mr-3"></i>
+                            <i class="fa fa-share-alt mr-3"></i>
                             Social
                             Creative</a>
                         </div>
@@ -177,7 +177,7 @@
                         <div class="mega-link update-llinks">
                           <a href="{{ url('/') }}/android-app-development/">
 
-<i class="fa fa-mobile mr-3"></i>
+                            <i class="fa fa-mobile mr-3"></i>
                             Android App development</a>
                           <a href="{{ url('/') }}/ios-app-development/">
                             <i class="fa fa-tablet mr-3"></i>
@@ -190,10 +190,10 @@
                         <h3 class="designings-headings">Digital Marketing</h3>
                         <div class="mega-link update-llinks">
                           <a href="{{ url('/') }}/search-engine-optimization/">
-<i class="fa fa-search mr-3"></i>
+                            <i class="fa fa-search mr-3"></i>
                             Search Engine Optimization</a>
                           <a href="{{ url('/') }}/social-media-optimization/">
-<i class="fa fa-thumbs-up mr-3"></i>
+                            <i class="fa fa-thumbs-up mr-3"></i>
                             Social Media Optimization</a>
                         </div>
                       </div>
@@ -202,10 +202,10 @@
                         <h3 class="designings-headings">Other Services</h3>
                         <div class="mega-link update-llinks">
                           <a href="{{ url('/') }}/payment-gateway-integration/">
-<i class="fa fa-credit-card mr-3"></i>
+                            <i class="fa fa-credit-card mr-3"></i>
                             Payment Gateway Integration</a>
                           <a href="{{ url('/') }}/api-development/">
-<i class="fa fa-plug mr-3"></i>
+                            <i class="fa fa-plug mr-3"></i>
                             API
                             Development</a>
                         </div>
@@ -233,14 +233,14 @@
                             <div class="nav flex-column mains-pills nav-pills" id="main-hired" role="tablist"
                               aria-orientation="vertical">
                               @foreach ($categories as $row)
-                                <a class="nav-link mainlinks" id="hiring-user-tab{{ $row->id }}"
-                                  href="#hiring-user{{ $row->id }}" role="tab"
-                                  aria-controls="hiring-user{{ $row->id }}" aria-selected="false">
-                                  <span>{{ $row->category_name }} <i class="fa fa-arrow-right"
-                                      aria-hidden="true"></i>
-                                  </span>
-                                  <p>{{ $row->left_note }}</p>
-                                </a>
+                              <a class="nav-link mainlinks" id="hiring-user-tab{{ $row->id }}"
+                                href="#hiring-user{{ $row->id }}" role="tab"
+                                aria-controls="hiring-user{{ $row->id }}" aria-selected="false">
+                                <span>{{ $row->category_name }} <i class="fa fa-arrow-right"
+                                    aria-hidden="true"></i>
+                                </span>
+                                <p>{{ $row->left_note }}</p>
+                              </a>
                               @endforeach
                             </div>
                           </div>
@@ -249,37 +249,37 @@
                         <div class="col-12 col-sm-12 col-md-12 col-lg-8">
                           <div class="tab-content" id="main-hiredContent">
                             @php
-                              $i = 1;
+                            $i = 1;
                             @endphp
                             @foreach ($categories as $row)
-                              <div class="tab-pane fade {{ $i === 1 ? 'active show' : '' }}"
-                                id="hiring-user{{ $row->id }}" role="tabpanel"
-                                aria-labelledby="hiring-user-tab{{ $row->id }}">
-                                <div class="mainehired">
-                                  <h4>
-                                    <a
-                                      href="{{ route('hire.resources.category', ['category_slug' => $row->category_slug]) }}">
-                                      {{ $row->category_name }}
-                                    </a>
-                                  </h4>
-                                  <p>{{ $row->right_note }}</p>
-                                  <hr>
-                                  <div class="row">
-                                    @foreach ($row->subCategories as $item)
-                                      <div class="col-lg-6">
-                                        <a href="{{ route('hire.resources.subcategory', ['category_slug' => $row->category_slug, 'sub_category_slug' => $item->sub_category_slug]) }}"
+                            <div class="tab-pane fade {{ $i === 1 ? 'active show' : '' }}"
+                              id="hiring-user{{ $row->id }}" role="tabpanel"
+                              aria-labelledby="hiring-user-tab{{ $row->id }}">
+                              <div class="mainehired">
+                                <h4>
+                                  <a
+                                    href="{{ route('hire.resources.category', ['category_slug' => $row->category_slug]) }}">
+                                    {{ $row->category_name }}
+                                  </a>
+                                </h4>
+                                <p>{{ $row->right_note }}</p>
+                                <hr>
+                                <div class="row">
+                                  @foreach ($row->subCategories as $item)
+                                  <div class="col-lg-6">
+                                    <a href="{{ route('hire.resources.subcategory', ['category_slug' => $row->category_slug, 'sub_category_slug' => $item->sub_category_slug]) }}"
 
-                                          class="developers">  <i class="fa fa-mobile mr-2"></i> {{ $item->sub_category_name }}</a>
-                                          <!-- -icons÷ -->
-                                          
-                                      </div>
-                                    @endforeach
+                                      class="developers"> <i class="fa fa-mobile mr-2"></i> {{ $item->sub_category_name }}</a>
+                                    <!-- -icons÷ -->
+
                                   </div>
+                                  @endforeach
                                 </div>
                               </div>
-                              @php
-                                $i++;
-                              @endphp
+                            </div>
+                            @php
+                            $i++;
+                            @endphp
                             @endforeach
                           </div>
                         </div>
@@ -289,33 +289,33 @@
                       <div class="main-mobiles">
                         <div class="accordion" id="show-cardss">
                           @foreach ($categories as $row)
-                            <div class="card">
-                              <div class="card-header p-0" id="onecard">
-                                <h2 class="mb-0">
-                                  <button class="btn btn-link ">
-                                    {{ $row->category_name }} <i class="fa fa-chevron-down" aria-hidden="true"></i>
+                          <div class="card">
+                            <div class="card-header p-0" id="onecard">
+                              <h2 class="mb-0">
+                                <button class="btn btn-link ">
+                                  {{ $row->category_name }} <i class="fa fa-chevron-down" aria-hidden="true"></i>
 
-                                  </button>
-                                </h2>
-                              </div>
-                              <div>
-                                <div class="card-body">
-                                  <div class="mainehired">
-                                    <h4>{{ $row->category_name }}</h4>
-                                    <p>{{ $row->right_note }}</p>
-                                    <hr>
-                                    <div class="row">
-                                      @foreach ($row->subCategories as $item)
-                                        <div class="col-lg-12">
-                                          <a class="developers"
-                                            href="{{ route('hire.resources.subcategory', ['category_slug' => $row->category_slug, 'sub_category_slug' => $item->sub_category_slug]) }}"> <i class="fa fa-mobile mr-2" ></i>  {{ $item->sub_category_name }}</a>
-                                        </div>
-                                      @endforeach
+                                </button>
+                              </h2>
+                            </div>
+                            <div>
+                              <div class="card-body">
+                                <div class="mainehired">
+                                  <h4>{{ $row->category_name }}</h4>
+                                  <p>{{ $row->right_note }}</p>
+                                  <hr>
+                                  <div class="row">
+                                    @foreach ($row->subCategories as $item)
+                                    <div class="col-lg-12">
+                                      <a class="developers"
+                                        href="{{ route('hire.resources.subcategory', ['category_slug' => $row->category_slug, 'sub_category_slug' => $item->sub_category_slug]) }}"> <i class="fa fa-mobile mr-2"></i> {{ $item->sub_category_name }}</a>
                                     </div>
+                                    @endforeach
                                   </div>
                                 </div>
                               </div>
                             </div>
+                          </div>
                           @endforeach
                         </div>
                       </div>
@@ -376,12 +376,12 @@
                             <div class="col-12 col-sm-6 col-md-6 col-lg-4 mb-3">
                               <a class=" mainlinks" href="{{ asset('brochure/BritannicaBots-Brochures.pdf') }}"
                                 target="_blank">
-                                <span><i class="fa fa-download "></i>  Download brochure <i class="fa fa-arrow-right main-rr" aria-hidden="true"></i>
+                                <span><i class="fa fa-download "></i> Download brochure <i class="fa fa-arrow-right main-rr" aria-hidden="true"></i>
                                 </span>
                                 <p>Download our brochure to explore Britannica Bots in detail.</p>
                               </a>
                             </div>
-                            
+
 
                           </div>
                         </div>
@@ -394,7 +394,7 @@
 
               </ul>
             </li>
-            <li class="nav-item dropdown my-auto"> 
+            <li class="nav-item dropdown my-auto">
               <a href="{{ url('/get-quote') }}/" class="btn secondary-solid-btn check-btn"><i
                   class="fas fa-pencil-alt mr-1"></i> Get Quote</a>
             </li>

@@ -8,32 +8,32 @@
   <meta content="Premium Multipurpose Admin & Dashboard Template" name="description" />
   <meta content="Themesbrand" name="author" />
   <!-- choices css -->
-  <link href="{{ url('backend/') }}/assets/libs/choices.js/public/assets/styles/choices.min.css" rel="stylesheet"
+  <link href="{{ storage_url('backend/') }}/assets/libs/choices.js/public/assets/styles/choices.min.css" rel="stylesheet"
     type="text/css" />
 
   <!-- DataTables -->
-  <link href="{{ url('backend/') }}/assets/libs/datatables.net-bs4/css/dataTables.bootstrap4.min.css" rel="stylesheet"
+  <link href="{{ storage_url('backend/') }}/assets/libs/datatables.net-bs4/css/dataTables.bootstrap4.min.css" rel="stylesheet"
     type="text/css" />
-  <link href="{{ url('backend/') }}/assets/libs/datatables.net-buttons-bs4/css/buttons.bootstrap4.min.css"
+  <link href="{{ storage_url('backend/') }}/assets/libs/datatables.net-buttons-bs4/css/buttons.bootstrap4.min.css"
     rel="stylesheet" type="text/css" />
 
   <!-- Responsive datatable examples -->
-  <link href="{{ url('backend/') }}/assets/libs/datatables.net-responsive-bs4/css/responsive.bootstrap4.min.css"
+  <link href="{{ storage_url('backend/') }}/assets/libs/datatables.net-responsive-bs4/css/responsive.bootstrap4.min.css"
     rel="stylesheet" type="text/css" />
   <!-- App favicon -->
-  <link rel="shortcut icon" href="{{ url('backend/') }}/assets/images/favicon.ico" />
+  <link rel="shortcut icon" href="{{ storage_url('backend/') }}/assets/images/favicon.ico" />
 
   <!-- plugin css -->
-  <link href="{{ url('backend/') }}/assets/libs/admin-resources/jquery.vectormap/jquery-jvectormap-1.2.2.css"
+  <link href="{{ storage_url('backend/') }}/assets/libs/admin-resources/jquery.vectormap/jquery-jvectormap-1.2.2.css"
     rel="stylesheet" type="text/css" />
 
   <!-- Bootstrap Css -->
-  <link href="{{ url('backend/') }}/assets/css/bootstrap.min.css" id="bootstrap-style" rel="stylesheet"
+  <link href="{{ storage_url('backend/') }}/assets/css/bootstrap.min.css" id="bootstrap-style" rel="stylesheet"
     type="text/css" />
   <!-- Icons Css -->
-  <link href="{{ url('backend/') }}/assets/css/icons.min.css" rel="stylesheet" type="text/css" />
+  <link href="{{ storage_url('backend/') }}/assets/css/icons.min.css" rel="stylesheet" type="text/css" />
   <!-- App Css-->
-  <link href="{{ url('backend/') }}/assets/css/app.min.css" id="app-style" rel="stylesheet" type="text/css" />
+  <link href="{{ storage_url('backend/') }}/assets/css/app.min.css" id="app-style" rel="stylesheet" type="text/css" />
   <script src="{{ url('/') }}/ckeditor/ckeditor.js"></script>
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
@@ -81,20 +81,20 @@
           <div class="navbar-brand-box">
             <a href="{{ url('admin') }}" class="logo logo-dark">
               <span class="logo-sm">
-                <img src="{{ url('backend/') }}/assets/images/logo-sm.svg" alt="" height="24" />
+                <img src="{{ storage_url('backend/') }}/assets/images/logo-sm.svg" alt="" height="24" />
               </span>
               <span class="logo-lg">
-                <img src="{{ url('backend/') }}/assets/images/logo-sm.svg" alt="" height="24" />
+                <img src="{{ storage_url('backend/') }}/assets/images/logo-sm.svg" alt="" height="24" />
                 <span class="logo-txt">IELTS Practice</span>
               </span>
             </a>
 
             <a href="{{ url('admin') }}" class="logo logo-light">
               <span class="logo-sm">
-                <img src="{{ url('backend/') }}/assets/images/logo-sm.svg" alt="" height="24" />
+                <img src="{{ storage_url('backend/') }}/assets/images/logo-sm.svg" alt="" height="24" />
               </span>
               <span class="logo-lg">
-                <img src="{{ url('backend/') }}/assets/images/logo-sm.svg" alt="" height="24" />
+                <img src="{{ storage_url('backend/') }}/assets/images/logo-sm.svg" alt="" height="24" />
                 <span class="logo-txt">IELTS Practice</span>
               </span>
             </a>
@@ -125,19 +125,19 @@
                 <div class="row g-0">
                   <div class="col">
                     <a class="dropdown-icon-item" href="#">
-                      <img src="{{ url('backend/') }}/assets/images/brands/github.png" alt="Github" />
+                      <img src="{{ storage_url('backend/') }}/assets/images/brands/github.png" alt="Github" />
                       <span>GitHub</span>
                     </a>
                   </div>
                   <div class="col">
                     <a class="dropdown-icon-item" href="#">
-                      <img src="{{ url('backend/') }}/assets/images/brands/bitbucket.png" alt="bitbucket" />
+                      <img src="{{ storage_url('backend/') }}/assets/images/brands/bitbucket.png" alt="bitbucket" />
                       <span>Bitbucket</span>
                     </a>
                   </div>
                   <div class="col">
                     <a class="dropdown-icon-item" href="#">
-                      <img src="{{ url('backend/') }}/assets/images/brands/dribbble.png" alt="dribbble" />
+                      <img src="{{ storage_url('backend/') }}/assets/images/brands/dribbble.png" alt="dribbble" />
                       <span>Dribbble</span>
                     </a>
                   </div>
@@ -146,19 +146,19 @@
                 <div class="row g-0">
                   <div class="col">
                     <a class="dropdown-icon-item" href="#">
-                      <img src="{{ url('backend/') }}/assets/images/brands/dropbox.png" alt="dropbox" />
+                      <img src="{{ storage_url('backend/') }}/assets/images/brands/dropbox.png" alt="dropbox" />
                       <span>Dropbox</span>
                     </a>
                   </div>
                   <div class="col">
                     <a class="dropdown-icon-item" href="#">
-                      <img src="{{ url('backend/') }}/assets/images/brands/mail_chimp.png" alt="mail_chimp" />
+                      <img src="{{ storage_url('backend/') }}/assets/images/brands/mail_chimp.png" alt="mail_chimp" />
                       <span>Mail Chimp</span>
                     </a>
                   </div>
                   <div class="col">
                     <a class="dropdown-icon-item" href="#">
-                      <img src="{{ url('backend/') }}/assets/images/brands/slack.png" alt="slack" />
+                      <img src="{{ storage_url('backend/') }}/assets/images/brands/slack.png" alt="slack" />
                       <span>Slack</span>
                     </a>
                   </div>
@@ -171,7 +171,7 @@
             <button type="button" class="btn header-item bg-soft-light border-start border-end"
               id="page-header-user-dropdown" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
               <img class="rounded-circle header-profile-user"
-                src="{{ url('backend/') }}/assets/images/users/avatar-1.jpg" alt="Header Avatar" />
+                src="{{ storage_url('backend/') }}/assets/images/users/avatar-1.jpg" alt="Header Avatar" />
               <span class="d-none d-xl-inline-block ms-1 fw-medium">Admin</span>
               <i class="mdi mdi-chevron-down d-none d-xl-inline-block"></i>
             </button>

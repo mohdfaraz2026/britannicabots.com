@@ -1,6 +1,6 @@
 @extends('front.layouts.main')
 @push('seo_meta_tag')
-@include('front.layouts.dynamic_page_meta_tag')
+  @include('front.layouts.dynamic_page_meta_tag')
 @endpush
 @section('main-section')
   <!--body content wrap start-->
@@ -43,7 +43,7 @@
                 <div class="card hourly-tax">
                   <div class="d-flex hourly-fx  justify-content-between align-items-center p-4">
                     <div class="d-flex align-items-centera set-hourly">
-                      <img src="{{ url('/front/') }}/img/hourly-icon.svg" class="align-self-center" width="40px"
+                      <img src="{{ storage_url('/front/') }}/img/hourly-icon.svg" class="align-self-center" width="40px"
                         height="40px" alt="hourly">
                       <div class="">
                         <h2 class="title-h6">Hourly</h2>
@@ -67,7 +67,7 @@
           @foreach ($cat->clientsLogo as $item)
             <div class="col col-sm-4 col-md-3 col-lg-3 mb-3">
               <div class="img-partners">
-                <img src="{{ asset($item->logo) }}" alt="{{ $item->client_name }}" class>
+                <img src="{{ storage_url($item->logo) }}" alt="{{ $item->client_name }}" class>
               </div>
             </div>
           @endforeach
@@ -84,7 +84,7 @@
               </h2>
               <!-- <button type="button" class="btn btn-outline-primary rounded-pill">{{ $cat->category_name }}</button> -->
             </div>
-    
+
           </div>
           <div class="col-12 col-sm-12 col-md-12 col-lg-8 mb-4">
             <div class="total-skill">
@@ -107,7 +107,7 @@
             </div>
             <div class="col-12 col-sm-12 col-md-6 col-lg-7 mb-3">
               <div class="main-vision">
-                <img src="{{ asset($cat->section2_image) }}" alt="{{ $cat->section2_title }}">
+                <img src="{{ storage_url($cat->section2_image) }}" alt="{{ $cat->section2_title }}">
               </div>
             </div>
           </div>
@@ -132,7 +132,7 @@
             <div class="row  ">
               <div class="col-12 col-sm-6 col-md-6 col-xl-4  mb-4">
                 <div class="text-developers">
-                  <img src="{{ url('/front/') }}/img/junior-developers.svg" width="60" height="60"
+                  <img src="{{ storage_url('/front/') }}/img/junior-developers.svg" width="60" height="60"
                     alt="junior developers">
                   <h3 class="title-h6 font-w-600 mt-4 mb-3">Junior Developers</h3>
                   <p class="desc mb-0">Our Junior Developers with 1 to 2 years of experience understand the client's needs
@@ -142,7 +142,7 @@
               </div>
               <div class="col-12 col-sm-6 col-md-6 col-xl-4  mb-4">
                 <div class="text-developers">
-                  <img src="{{ url('/front/') }}/img/senior-developers.svg" width="60" height="60"
+                  <img src="{{ storage_url('/front/') }}/img/senior-developers.svg" width="60" height="60"
                     alt="senior developers">
                   <h3 class="title-h6 font-w-600 mt-4 mb-3">Senior Developers</h3>
                   <p class="desc mb-0">Senior Developers having 2 to 8 years of experience are highly skilled and
@@ -152,7 +152,7 @@
               </div>
               <div class="col-12 col-sm-6 col-md-6 col-xl-4  mb-4">
                 <div class="text-developers">
-                  <img src="{{ url('/front/') }}/img/project-managers.svg" width="60" height="60"
+                  <img src="{{ storage_url('/front/') }}/img/project-managers.svg" width="60" height="60"
                     alt="project managers">
                   <h3 class="title-h6 font-w-600 mt-4 mb-3">Project Managers</h3>
                   <p class="desc mb-0">Our project managers are well aware of how to handle and execute projects.
@@ -162,7 +162,7 @@
               </div>
               <div class="col-12 col-sm-6 col-md-6 col-xl-4  mb-4">
                 <div class="text-developers">
-                  <img src="{{ url('/front/') }}/img/ui-ux-designers.svg" width="60" height="60"
+                  <img src="{{ storage_url('/front/') }}/img/ui-ux-designers.svg" width="60" height="60"
                     alt="ui and ux designers">
                   <h3 class="title-h6 font-w-600 mt-4 mb-3">UI/UX Designers</h3>
                   <p class="desc mb-0">Our web developers know the importance of a website for businesses in this
@@ -173,7 +173,7 @@
 
               <div class="col-12 col-sm-6 col-md-6 col-xl-4  mb-4">
                 <div class="text-developers">
-                  <img src="{{ url('/front/') }}/img/web-designers.svg" width="60" height="60"
+                  <img src="{{ storage_url('/front/') }}/img/web-designers.svg" width="60" height="60"
                     alt="ui and ux designers">
                   <h3 class="title-h6 font-w-600 mt-4 mb-3">Web Designers</h3>
                   <p class="desc mb-0">The web designers of britannica bots are outstanding and dedicated. We have a
@@ -183,7 +183,8 @@
               </div>
               <div class="col-12 col-sm-6 col-md-6 col-xl-4  mb-4">
                 <div class="text-developers">
-                  <img src="{{ url('/front/') }}/img/testers.svg" width="60" height="60" alt="testers">
+                  <img src="{{ storage_url('/front/') }}/img/testers.svg" width="60" height="60"
+                    alt="testers">
                   <h3 class="title-h6 font-w-600 mt-4 mb-3">Testers</h3>
                   <p class="desc mb-0">Quality Assurance is one of the top aspects of any successful solution. We believe
                     in delivering solutions with the best quality in the market, and our QA team checks every project we
@@ -448,11 +449,12 @@
               <div class="col-12 col-md-6 col-xl-4 mb-4 ">
                 <div class="card startups">
                   <div class="content-media">
-                    <img src="{{ url('/front/') }}/img/business1.png" class="main-buss" alt="">
+                    <img src="{{ storage_url('/front/') }}/img/business1.png" class="main-buss" alt="">
                   </div>
                   <div class="all-business">
                     <h3 class="mid-title">Startups</h3>
-                    <p class="desc mb-0 c-white">Global startups can hire a dedicated development team from britannica bots to access the large pool of developers that can help them accelerate their project
+                    <p class="desc mb-0 c-white">Global startups can hire a dedicated development team from britannica
+                      bots to access the large pool of developers that can help them accelerate their project
                       development process while keeping their budget and timeframe in the center.</p>
                   </div>
                 </div>
@@ -460,11 +462,12 @@
               <div class="col-12 col-md-6 col-xl-4 mb-4 ">
                 <div class="card startups">
                   <div class="content-media">
-                    <img src="{{ url('/front/') }}/img/web-development.jpg" class="main-buss" alt="">
+                    <img src="{{ storage_url('/front/') }}/img/web-development.jpg" class="main-buss" alt="">
                   </div>
                   <div class="all-business">
                     <h3 class="mid-title">Mid-Size Businesses</h3>
-                    <p class="desc mb-0 c-white">Mid-size businesses can hire dedicated developers from britannica bots to build more scalable and robust digital solutions that can bring more innovation and
+                    <p class="desc mb-0 c-white">Mid-size businesses can hire dedicated developers from britannica bots
+                      to build more scalable and robust digital solutions that can bring more innovation and
                       risk mitigation while helping businesses take a step forward toward excellence.</p>
                   </div>
                 </div>
@@ -472,7 +475,7 @@
               <div class="col-12 col-md-6 col-xl-4 mb-4 ">
                 <div class="card startups">
                   <div class="content-media">
-                    <img src="{{ url('/front/') }}/img/bussiness-level.jpg" class="main-buss" alt="">
+                    <img src="{{ storage_url('/front/') }}/img/bussiness-level.jpg" class="main-buss" alt="">
                   </div>
                   <div class="all-business">
                     <h3 class="mid-title">Enterprise Level Businesses</h3>

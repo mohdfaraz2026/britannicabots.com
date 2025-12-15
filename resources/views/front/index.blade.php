@@ -3,23 +3,22 @@
 @include('front.layouts.static_page_meta_tag')
 @endpush
 @section('main-section')
-  <style>
-   
-    .owl-nav i {
-      font-size: 30px;
-      color: #333;
-    }
-  </style>
+<style>
+  .owl-nav i {
+    font-size: 30px;
+    color: #333;
+  }
+</style>
 <!--body content wrap start-->
 <div class="main">
 
   <!--hero section start-->
   <section class="ptb-70 gradient-bg">
     <div class="container pt-5">
-       
+
       <div id="latest-info" class="owl-carousel owl-theme custom-dot">
         <div class="item">
-         <div class="row align-items-center flex-column-reverse flex-md-row ">
+          <div class="row align-items-center flex-column-reverse flex-md-row ">
             <div class="col-md-6 col-lg-6 mb-4">
               <div class="hero-slider-content text-white">
                 <h1 class="text-white"> <span>Brand Promise</span> Innovative IT & Digital Marketing Solutions That Drive Real Results</h1>
@@ -28,14 +27,14 @@
               </div>
             </div>
             <div class="col-md-6 col-lg-6 mb-4">
-              <div class="image-wrap"><img src="{{ url('front/') }}/img/slider-one.png"
+              <div class="image-wrap"><img src="{{ storage_cdn('front/') }}/img/slider-one.png"
                   class="img-fluid custom-width" alt="hero" />
               </div>
             </div>
           </div>
         </div>
-         <div class="item">
-         <div class="row align-items-center flex-column-reverse flex-md-row ">
+        <div class="item">
+          <div class="row align-items-center flex-column-reverse flex-md-row ">
             <div class="col-md-6 col-lg-6 mb-4">
               <div class="hero-slider-content text-white ">
                 <h1 class="text-white"><span>Credibility & Reach</span> Years of Excellence | 150+ Clients | Global Presence</h1>
@@ -44,15 +43,15 @@
               </div>
             </div>
             <div class="col-md-6 col-lg-6 mb-4">
-              <div class="image-wrap"><img src="{{ url('front/') }}/img/slider-two.png"
+              <div class="image-wrap"><img src="{{ storage_cdn('front/') }}/img/slider-two.png"
                   class="img-fluid custom-width" alt="hero" />
               </div>
             </div>
           </div>
         </div>
 
-         <div class="item">
-         <div class="row align-items-center flex-column-reverse flex-md-row ">
+        <div class="item">
+          <div class="row align-items-center flex-column-reverse flex-md-row ">
             <div class="col-md-6 col-lg-6 mb-4">
               <div class="hero-slider-content text-white ">
                 <h1 class="text-white"><span>Core Value Proposition </span>From Code to Conversions — We Build Growth Engines, Not Just Campaigns</h1>
@@ -61,24 +60,24 @@
               </div>
             </div>
             <div class="col-md-6 col-lg-6 mb-4">
-              <div class="image-wrap"><img src="{{ url('front/') }}/img/slider-three.png"
+              <div class="image-wrap"><img src="{{ storage_cdn('front/') }}/img/slider-three.png"
                   class="img-fluid custom-width" alt="hero" />
               </div>
             </div>
           </div>
         </div>
 
-         <div class="item">
-         <div class="row align-items-center flex-column-reverse flex-md-row ">
+        <div class="item">
+          <div class="row align-items-center flex-column-reverse flex-md-row ">
             <div class="col-md-6 col-lg-6 mb-4">
               <div class="hero-slider-content text-white ">
-                <h1 class="text-white"><span>Unique Initiative</span>  Empowering Rural & B-town Talent Through Technical Training</h1>
+                <h1 class="text-white"><span>Unique Initiative</span> Empowering Rural & B-town Talent Through Technical Training</h1>
                 <p class="lead">Upskilling local talent to create sustainable growth and innovative digital experiences.</p>
                 <div class="action-btns mt-3"><a href="{{ url('/get-quote') }}/" class="btn secondary-solid-btn">Start Now</a></div>
               </div>
             </div>
             <div class="col-md-6 col-lg-6 mb-4">
-              <div class="image-wrap"><img src="{{ url('front/') }}/img/slider-four.png"
+              <div class="image-wrap"><img src="{{ storage_cdn('front/') }}/img/slider-four.png"
                   class="img-fluid custom-width" alt="hero" />
               </div>
             </div>
@@ -91,27 +90,27 @@
   <!--hero section end-->
 
   <!--promo section start-->
-  <section class="promo-block ptb-100"> 
+  <section class="promo-block ptb-100">
     <div class="container">
       <div class="row">
         <div class="col-md-6 col-lg-3 mb-4">
           <div class="promo-item main-promo">
-            <div class="promo-img"><img src="{{ url('front/') }}/img/increase.svg" alt="prevention" width="75"></div>
+            <div class="promo-img"><img src="{{ storage_cdn('front/') }}/img/increase.svg" alt="prevention" width="75"></div>
             <h5>Increased Traffic</h5>
             <p>Increase visitors to your site while improving visibility, engagement, and conversions.</p>
           </div>
         </div>
         <div class="col-md-6 col-lg-3 mb-4">
           <div class="promo-item main-promo">
-            <div class="promo-img"><img src="{{ url('front/') }}/img/interface.svg" alt="prevention" width="75"></div>
+            <div class="promo-img"><img src="{{ storage_cdn('front/') }}/img/interface.svg" alt="prevention" width="75"></div>
             <h5>Page Rankings</h5>
             <p>Measure your website’s SEO performance and track search engine rankings for better visibility.
-</p>    
+            </p>
           </div>
         </div>
         <div class="col-md-6 col-lg-3 mb-4">
           <div class="promo-item main-promo">
-            <div class="promo-img"><img src="{{ url('front/') }}/img/search-engine.svg" alt="prevention" width="75">
+            <div class="promo-img"><img src="{{ storage_cdn('front/') }}/img/search-engine.svg" alt="prevention" width="75">
             </div>
             <h5>Site Optimisation</h5>
             <p>Boost website speed, performance, and SEO for better user experience and higher rankings.</p>
@@ -119,7 +118,7 @@
         </div>
         <div class="col-md-6 col-lg-3 mb-4">
           <div class="promo-item main-promo">
-            <div class="promo-img"><img src="{{ url('front/') }}/img/consult.svg" alt="prevention" width="75"></div>
+            <div class="promo-img"><img src="{{ storage_cdn('front/') }}/img/consult.svg" alt="prevention" width="75"></div>
             <h5>Need Help? Call Now</h5>
             <a href="tel:+919818560331" class="emergency-btn">+91 98185 60331</a>
           </div>
@@ -135,8 +134,8 @@
       <div class="row">
         <div class="col-md-6 col-lg-6">
           <div class="about-us-img">
-            <img src="{{ url('front/') }}/img/about-us-img.svg" alt="about us" class="img-fluid about-single-img">
-            <img src="{{ url('front/') }}/img/about-us-img-bg.svg" alt="about bg" class="about-us-bg">
+            <img src="{{ storage_cdn('front/') }}/img/about-us-img.svg" alt="about us" class="img-fluid about-single-img">
+            <img src="{{ storage_cdn('front/') }}/img/about-us-img-bg.svg" alt="about bg" class="about-us-bg">
           </div>
         </div>
         <div class="col-md-6 col-lg-6">
@@ -236,17 +235,17 @@
         <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
           <a class="h-100" href="{{ url('static-website-designing') }}">
             <div class="services-single single-serv text-center">
-            <span class="ti-desktop icon-lg color-secondary d-block mb-4"></span>
-            <h5>Website Designing</h5>
-            <p class="mb-0">The best website design company in Gurugram, Britannica Bots, is known for offering
-              cutting-edge web...</p>
-            <p class="detail-link mt-4 font-weight-bold d-flex align-items-center justify-content-center">Read more <span class="ti-arrow-right ml-1"></span></p>
-          </div>
+              <span class="ti-desktop icon-lg color-secondary d-block mb-4"></span>
+              <h5>Website Designing</h5>
+              <p class="mb-0">The best website design company in Gurugram, Britannica Bots, is known for offering
+                cutting-edge web...</p>
+              <p class="detail-link mt-4 font-weight-bold d-flex align-items-center justify-content-center">Read more <span class="ti-arrow-right ml-1"></span></p>
+            </div>
           </a>
-          
+
         </div>
         <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
-          <a class="h-100" href="web-development" >
+          <a class="h-100" href="web-development">
             <div class="services-single single-serv text-center">
               <span class="profile-icons d-block mb-4">
                 <svg fill="#3395ff" version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="40px" height="40px" viewBox="0 0 419.931 419.931" xml:space="preserve">
@@ -261,7 +260,7 @@
                           c4.807,0,8.702,3.896,8.702,8.703v9.863c0,4.806-3.896,8.702-8.702,8.702h-8.702c-4.807,0-8.702-3.896-8.702-8.702V55.569z
                           M297.56,55.569c0-4.806,3.896-8.703,8.702-8.703h8.703c4.807,0,8.702,3.896,8.702,8.703v9.863c0,4.806-3.896,8.702-8.702,8.702
                           h-8.703c-4.806,0-8.702-3.896-8.702-8.702V55.569z M257.094,55.569c0-4.806,3.897-8.703,8.702-8.703h8.702
-                          c4.807,0,8.703,3.896,8.703,8.703v9.863c0,4.806-3.896,8.702-8.703,8.702h-8.702c-4.805,0-8.702-3.896-8.702-8.702V55.569z"/>
+                          c4.807,0,8.703,3.896,8.703,8.703v9.863c0,4.806-3.896,8.702-8.703,8.702h-8.702c-4.805,0-8.702-3.896-8.702-8.702V55.569z" />
                         <path d="M419.875,335.77l-2.615-14.83c-0.353-1.997-2.256-3.331-4.255-2.979l-13.188,2.324c-1.583-3.715-3.605-7.195-6.005-10.38
                           l8.614-10.268c0.626-0.744,0.931-1.709,0.847-2.68c-0.086-0.971-0.554-1.867-1.3-2.494l-11.534-9.68
                           c-0.746-0.626-1.713-0.93-2.683-0.845c-0.971,0.085-1.867,0.552-2.493,1.298l-8.606,10.26c-3.533-1.8-7.312-3.188-11.271-4.104
@@ -280,97 +279,97 @@
                           c0.318,0,0.64-0.043,0.951-0.125c0.941-0.252,1.743-0.869,2.229-1.711l7.529-13.043c0.486-0.842,0.619-1.846,0.367-2.787
                           c-0.253-0.938-0.868-1.742-1.712-2.229l-11.598-6.693c1.146-3.768,1.856-7.724,2.071-11.812l13.198-2.327
                           c0.96-0.169,1.812-0.712,2.37-1.511C419.825,337.715,420.044,336.729,419.875,335.77z M354.184,359.336
-                          c-11.155,0-20.2-9.045-20.2-20.201s9.046-20.2,20.2-20.2c11.156,0,20.201,9.044,20.201,20.2S365.34,359.336,354.184,359.336z"/>
+                          c-11.155,0-20.2-9.045-20.2-20.201s9.046-20.2,20.2-20.2c11.156,0,20.201,9.044,20.201,20.2S365.34,359.336,354.184,359.336z" />
                         <g>
                           <path d="M164.695,235.373c0-4.752-2.785-9.117-7.096-11.119l-39.455-18.332l39.456-18.334c4.31-2.004,7.095-6.368,7.095-11.118
                             v-0.319c0-4.21-2.119-8.075-5.665-10.334c-1.962-1.253-4.247-1.916-6.606-1.916c-1.778,0-3.563,0.391-5.16,1.133l-63.078,29.333
                             c-4.309,2.004-7.092,6.368-7.092,11.117v0.877c0,4.743,2.782,9.104,7.093,11.118l63.084,29.336
                             c1.631,0.755,3.368,1.138,5.162,1.138c2.338,0,4.616-0.664,6.597-1.924c3.548-2.268,5.666-6.13,5.666-10.335L164.695,235.373
-                            L164.695,235.373z"/>
+                            L164.695,235.373z" />
                           <path d="M226.932,134.012c-2.301-3.15-6.002-5.03-9.901-5.03h-0.314c-5.354,0-10.048,3.425-11.679,8.516L163.478,266.27
                             c-1.183,3.718-0.517,7.813,1.781,10.962c2.301,3.148,6.002,5.029,9.901,5.029h0.315c5.352,0,10.043-3.426,11.672-8.516
-                            l41.555-128.762C229.896,141.268,229.234,137.167,226.932,134.012z"/>
+                            l41.555-128.762C229.896,141.268,229.234,137.167,226.932,134.012z" />
                           <path d="M308.001,194.366l-63.079-29.333c-1.592-0.74-3.374-1.131-5.152-1.131c-2.358,0-4.644,0.661-6.605,1.912
                             c-3.552,2.263-5.671,6.127-5.671,10.337v0.319c0,4.746,2.783,9.111,7.097,11.123l39.454,18.33l-39.455,18.331
                             c-4.311,2.002-7.096,6.367-7.096,11.119v0.321c0,4.205,2.119,8.066,5.669,10.336c1.974,1.258,4.254,1.923,6.595,1.923
                             c1.792,0,3.527-0.383,5.169-1.141l63.082-29.336c4.307-2.009,7.088-6.371,7.088-11.114v-0.877
-                            C315.094,200.735,312.311,196.371,308.001,194.366z"/>
+                            C315.094,200.735,312.311,196.371,308.001,194.366z" />
                         </g>
                       </g>
                     </g>
                   </g>
                 </svg>
               </span>
-            <!-- <span class="ti-files icon-lg color-secondary d-block mb-4"></span> -->
-            <h5>Website Development</h5>
-            <p class="mb-0">With experience in the agile development process and a user-friendly admin panel,
-              Britannica...</p>
-            <p class="detail-link mt-4 font-weight-bold d-flex align-items-center justify-content-center">Read more <span class="ti-arrow-right ml-1"></span></p>
-          </div>
+              <!-- <span class="ti-files icon-lg color-secondary d-block mb-4"></span> -->
+              <h5>Website Development</h5>
+              <p class="mb-0">With experience in the agile development process and a user-friendly admin panel,
+                Britannica...</p>
+              <p class="detail-link mt-4 font-weight-bold d-flex align-items-center justify-content-center">Read more <span class="ti-arrow-right ml-1"></span></p>
+            </div>
           </a>
-          
-       
+
+
         </div>
         <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
           <a class="h-100" href="{{ url('logo-design') }}">
             <div class="services-single single-serv text-center">
-            <span class="profile-icons d-block mb-4">
-              <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#3395ff" height="40px" width="40px" version="1.1" id="Layer_1" viewBox="0 0 491.52 491.52" xml:space="preserve">
-                <g>
+              <span class="profile-icons d-block mb-4">
+                <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" fill="#3395ff" height="40px" width="40px" version="1.1" id="Layer_1" viewBox="0 0 491.52 491.52" xml:space="preserve">
                   <g>
-                    <path d="M287.389,399.36c6.621-54.792,64.479-82.587,65.101-82.88l9.105-4.265l-88.7-199.575H245.76h-27.135L129.94,312.22    l9.09,4.26c0.622,0.293,58.481,28.088,65.101,82.88H122.88v92.16h245.76v-92.16H287.389z M245.76,245.76    c5.645,0,10.24,4.595,10.24,10.24c0,5.645-4.595,10.24-10.24,10.24s-10.24-4.595-10.24-10.24    C235.52,250.355,240.115,245.76,245.76,245.76z M156.575,302.685l75.36-169.565h3.585v94.047    c-11.894,4.241-20.48,15.501-20.48,28.833c0,16.94,13.78,30.72,30.72,30.72s30.72-13.78,30.72-30.72    c0-13.332-8.586-24.592-20.48-28.833V133.12h3.585l75.36,169.565c-19.269,11.306-63.148,42.756-68.196,96.675H224.77    C219.723,345.441,175.844,313.991,156.575,302.685z M348.16,471.04h-204.8v-51.2h204.8V471.04z"/>
+                    <g>
+                      <path d="M287.389,399.36c6.621-54.792,64.479-82.587,65.101-82.88l9.105-4.265l-88.7-199.575H245.76h-27.135L129.94,312.22    l9.09,4.26c0.622,0.293,58.481,28.088,65.101,82.88H122.88v92.16h245.76v-92.16H287.389z M245.76,245.76    c5.645,0,10.24,4.595,10.24,10.24c0,5.645-4.595,10.24-10.24,10.24s-10.24-4.595-10.24-10.24    C235.52,250.355,240.115,245.76,245.76,245.76z M156.575,302.685l75.36-169.565h3.585v94.047    c-11.894,4.241-20.48,15.501-20.48,28.833c0,16.94,13.78,30.72,30.72,30.72s30.72-13.78,30.72-30.72    c0-13.332-8.586-24.592-20.48-28.833V133.12h3.585l75.36,169.565c-19.269,11.306-63.148,42.756-68.196,96.675H224.77    C219.723,345.441,175.844,313.991,156.575,302.685z M348.16,471.04h-204.8v-51.2h204.8V471.04z" />
+                    </g>
                   </g>
-                </g>
-                <g>
                   <g>
-                    <path d="M430.08,0v20.48h-153.6V0h-61.44v20.48H61.44V0H0v61.44h61.44V40.96h105.133c-47.875,26.592-80.612,76.407-84.177,133.12    H61.44v61.44h61.44v-61.44h-20.004c4.538-63.164,50.507-116.276,112.164-129.758V61.44h61.44V44.323    c61.657,13.482,107.627,66.594,112.164,129.758H368.64v61.44h61.44v-61.44h-20.956c-3.566-56.713-36.302-106.528-84.177-133.12    H430.08v20.48h61.44V0H430.08z M40.96,40.96H20.48V20.48h20.48V40.96z M102.4,215.04H81.92v-20.48h20.48V215.04z M256,40.96    h-20.48V20.48H256V40.96z M389.12,194.56h20.48v20.48h-20.48V194.56z M471.04,40.96h-20.48V20.48h20.48V40.96z"/>
+                    <g>
+                      <path d="M430.08,0v20.48h-153.6V0h-61.44v20.48H61.44V0H0v61.44h61.44V40.96h105.133c-47.875,26.592-80.612,76.407-84.177,133.12    H61.44v61.44h61.44v-61.44h-20.004c4.538-63.164,50.507-116.276,112.164-129.758V61.44h61.44V44.323    c61.657,13.482,107.627,66.594,112.164,129.758H368.64v61.44h61.44v-61.44h-20.956c-3.566-56.713-36.302-106.528-84.177-133.12    H430.08v20.48h61.44V0H430.08z M40.96,40.96H20.48V20.48h20.48V40.96z M102.4,215.04H81.92v-20.48h20.48V215.04z M256,40.96    h-20.48V20.48H256V40.96z M389.12,194.56h20.48v20.48h-20.48V194.56z M471.04,40.96h-20.48V20.48h20.48V40.96z" />
+                    </g>
                   </g>
-                </g>
-              </svg>
-            </span>
-            <!-- <span class="ti-brush icon-lg color-secondary d-block mb-4"></span> -->
-            <h5>Graphic Designing</h5>
-            <p class="mb-0">Britannica Bots creates amazing, ever-changing images that effectively communicate your
-              company's...</p>
-            <p class="detail-link mt-4 font-weight-bold d-flex align-items-center justify-content-center">Read more <span class="ti-arrow-right ml-1"></span></p>
-          </div>
+                </svg>
+              </span>
+              <!-- <span class="ti-brush icon-lg color-secondary d-block mb-4"></span> -->
+              <h5>Graphic Designing</h5>
+              <p class="mb-0">Britannica Bots creates amazing, ever-changing images that effectively communicate your
+                company's...</p>
+              <p class="detail-link mt-4 font-weight-bold d-flex align-items-center justify-content-center">Read more <span class="ti-arrow-right ml-1"></span></p>
+            </div>
           </a>
-        
+
         </div>
         <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
-          
+
           <a class="h-100" href="android-app-development">
-              <div class="services-single single-serv text-center">
-            <span class="ti-mobile icon-lg color-secondary d-block mb-4"></span>
-            <h5>App Development</h5>
-            <p class="mb-0">Britannica Bots is a leading Android and IOS app development firm that creates native,
-              cross-platform...</p>
-            <p class="detail-link mt-4 font-weight-bold d-flex align-items-center justify-content-center">Read more <span class="ti-arrow-right ml-1"></span></p>
-          </div>
+            <div class="services-single single-serv text-center">
+              <span class="ti-mobile icon-lg color-secondary d-block mb-4"></span>
+              <h5>App Development</h5>
+              <p class="mb-0">Britannica Bots is a leading Android and IOS app development firm that creates native,
+                cross-platform...</p>
+              <p class="detail-link mt-4 font-weight-bold d-flex align-items-center justify-content-center">Read more <span class="ti-arrow-right ml-1"></span></p>
+            </div>
           </a>
-        
+
         </div>
         <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
           <a class="h-100" href="{{ url('social-media-optimization') }}">
-             <div class="services-single single-serv text-center">
-            <span class="ti-announcement icon-lg color-secondary d-block mb-4"></span>
-            <h5>Digital Marketing</h5>
-            <p class="mb-0">Boost audience, reach & traffic with SMO on Facebook, Instagram & more. Britannica Bots builds strong brands....</p>
-            <p class="detail-link mt-4 font-weight-bold d-flex align-items-center justify-content-center">Read more <span class="ti-arrow-right ml-1"></span></p>
-          </div>
+            <div class="services-single single-serv text-center">
+              <span class="ti-announcement icon-lg color-secondary d-block mb-4"></span>
+              <h5>Digital Marketing</h5>
+              <p class="mb-0">Boost audience, reach & traffic with SMO on Facebook, Instagram & more. Britannica Bots builds strong brands....</p>
+              <p class="detail-link mt-4 font-weight-bold d-flex align-items-center justify-content-center">Read more <span class="ti-arrow-right ml-1"></span></p>
+            </div>
           </a>
-         
+
         </div>
         <div class="col-lg-4 col-md-6 col-sm-6 mb-4">
           <a class="h-100" href="{{ url('payment-gateway-integration') }}">
-             <div class="services-single single-serv text-center">
-            <span class="ti-settings icon-lg color-secondary d-block mb-4"></span>
-            <h5>Other Services</h5>
-            <p class="mb-0">Integrate multiple payment gateways to process online orders securely. Trusted services in Gurugram...</p>
-            <p class="detail-link mt-4 font-weight-bold d-flex align-items-center justify-content-center">Read more <span class="ti-arrow-right ml-1"></span></p>
-          </div>
+            <div class="services-single single-serv text-center">
+              <span class="ti-settings icon-lg color-secondary d-block mb-4"></span>
+              <h5>Other Services</h5>
+              <p class="mb-0">Integrate multiple payment gateways to process online orders securely. Trusted services in Gurugram...</p>
+              <p class="detail-link mt-4 font-weight-bold d-flex align-items-center justify-content-center">Read more <span class="ti-arrow-right ml-1"></span></p>
+            </div>
           </a>
-         
+
         </div>
       </div>
     </div>
@@ -473,7 +472,7 @@
                 <div class="progress-title">
                   <h6>Web Consulting<span class="float-right"><span class="progress-number">100</span>%</span>
                   </h6>
-                </div>   
+                </div>
                 <div class="progress">
                   <span style="width:100%;"><span class="progress-line"></span></span>
                 </div>
@@ -501,7 +500,7 @@
         </div>
         <div class="col-md-6 col-lg-6 mb-4">
           <div class="image-wrap">
-            <img src="{{ url('front/') }}/img/why-choose-us.png" alt="why choose us" class="img-fluid">
+            <img src="{{ storage_cdn('front/') }}/img/why-choose-us.png" alt="why choose us" class="img-fluid">
           </div>
         </div>
       </div>
@@ -514,7 +513,7 @@
     <div class="row m-0">
       <div class="col-lg-6 col-md-12 p-0">
         <div class="free-trial-image text-center">
-          <img src="{{ url('front/') }}/img/cta-2-girl-img.jpg" alt="image" class="img-fluid">
+          <img src="{{ storage_cdn('front/') }}/img/cta-2-girl-img.jpg" alt="image" class="img-fluid">
           <a href="https://www.youtube.com/watch?v=9No-FiEInLA"
             class="popup-youtube video-play-icon white-bip shadow"><span class="ti-control-play"></span> </a>
         </div>
@@ -561,7 +560,7 @@
               <div class="portfolio-wrapper">
                 <a href="project-details" target="_blank">
                   <div class="content-overlay"></div>
-                  <img class="img-fluid" src="{{ url('front/') }}/img/portfolios/3.jpg" alt="portfolio" />
+                  <img class="img-fluid" src="{{ storage_cdn('front/') }}/img/portfolios/3.jpg" alt="portfolio" />
                   <div class="content-details fadeIn-bottom text-white">
                     <h5 class="text-white mb-1">Creative Design</h5>
                     <p>Design</p>
@@ -577,7 +576,7 @@
               <div class="portfolio-wrapper">
                 <a href="project-details" target="_blank">
                   <div class="content-overlay"></div>
-                  <img class="img-fluid" src="{{ url('front/') }}/img/portfolios/2.jpg" alt="portfolio" />
+                  <img class="img-fluid" src="{{ storage_cdn('front/') }}/img/portfolios/2.jpg" alt="portfolio" />
                   <div class="content-details fadeIn-bottom text-white">
                     <h5 class="text-white mb-1">Web UI/UX Design</h5>
                     <p>Web, Design</p>
@@ -593,7 +592,7 @@
               <div class="portfolio-wrapper">
                 <a href="project-details" target="_blank">
                   <div class="content-overlay"></div>
-                  <img class="img-fluid" src="{{ url('front/') }}/img/portfolios/4.jpg" alt="portfolio" />
+                  <img class="img-fluid" src="{{ storage_cdn('front/') }}/img/portfolios/4.jpg" alt="portfolio" />
                   <div class="content-details fadeIn-bottom text-white">
                     <h5 class="text-white mb-1">Corporate Flyer Design</h5>
                     <p>Flyer Design</p>
@@ -609,7 +608,7 @@
               <div class="portfolio-wrapper">
                 <a href="project-details" target="_blank">
                   <div class="content-overlay"></div>
-                  <img class="img-fluid" src="{{ url('front/') }}/img/portfolios/1.jpg" alt="portfolio" />
+                  <img class="img-fluid" src="{{ storage_cdn('front/') }}/img/portfolios/1.jpg" alt="portfolio" />
                   <div class="content-details fadeIn-bottom text-white">
                     <h5 class="text-white mb-1">Web UI/UX Design</h5>
                     <p>Web, Design</p>
@@ -625,7 +624,7 @@
               <div class="portfolio-wrapper">
                 <a href="project-details" target="_blank">
                   <div class="content-overlay"></div>
-                  <img class="img-fluid" src="{{ url('front/') }}/img/portfolios/5.jpg" alt="portfolio" />
+                  <img class="img-fluid" src="{{ storage_cdn('front/') }}/img/portfolios/5.jpg" alt="portfolio" />
                   <div class="content-details fadeIn-bottom text-white">
                     <h5 class="text-white mb-1">Wall Painting Design</h5>
                     <p>Painting Design</p>
@@ -641,7 +640,7 @@
               <div class="portfolio-wrapper">
                 <a href="project-details" target="_blank">
                   <div class="content-overlay"></div>
-                  <img class="img-fluid" src="{{ url('front/') }}/img/portfolios/6.jpg" alt="portfolio" />
+                  <img class="img-fluid" src="{{ storage_cdn('front/') }}/img/portfolios/6.jpg" alt="portfolio" />
                   <div class="content-details fadeIn-bottom text-white">
                     <h5 class="text-white mb-1">Corporate Identity Design</h5>
                     <p>Corporate Design</p>
@@ -665,7 +664,7 @@
 
   <!--testimonial section start-->
   <section class="testimonial-section ptb-100 hide-thi"
-    style="background: url('{{ url('/front/') }}/img/testimonial-bg.png')no-repeat center center / cover">
+    style="background: url('{{ storage_url('/front/') }}/img/testimonial-bg.png')no-repeat center center / cover">
     <div class="container">
       <div class="row align-items-center">
         <div class="col-md-6 col-lg-5">
@@ -678,7 +677,7 @@
         </div>
         <div class="col-md-6 col-lg-6">
           <div class="testimonial-content-wrap">
-            <!-- <img src="{{ url('front/') }}/img/client-1.jpg"
+            <!-- <img src="{{ storage_cdn('front/') }}/img/client-1.jpg"
               class="img-fluid testimonial-tb-shape shape-top" alt="testimonial shape"> -->
             <div class="owl-carousel owl-theme client-testimonial-1 custom-dot testimonial-shape">
               @foreach ($testimonial as $tes)
@@ -704,7 +703,7 @@
               </div>
               @endforeach
             </div>
-            <img src="{{ url('front/') }}/img/testimonial-arrow-bottom.png"
+            <img src="{{ storage_cdn('front/') }}/img/testimonial-arrow-bottom.png"
               class="img-fluid testimonial-tb-shape shape-bottom" alt="testimonial shape">
           </div>
         </div>
@@ -734,7 +733,7 @@
           <div class="item">
             <div class="single-blog-card card border-0 shadow-sm">
               <div class="blog-img position-relative">
-                <img src="{{ url('front/') }}/img/blog/1.jpg" class="card-img-top" alt="blog">
+                <img src="{{ storage_cdn('front/') }}/img/blog/1.jpg" class="card-img-top" alt="blog">
                 <div class="meta-date"><strong>24</strong><small>Apr</small></div>
               </div>
               <div class="card-body">
@@ -754,7 +753,7 @@
           <div class="item">
             <div class="single-blog-card card border-0 shadow-sm">
               <div class="blog-img position-relative">
-                <img src="{{ url('front/') }}/img/blog/2.jpg" class="card-img-top" alt="blog">
+                <img src="{{ storage_cdn('front/') }}/img/blog/2.jpg" class="card-img-top" alt="blog">
                 <div class="meta-date"><strong>24</strong><small>Apr</small></div>
               </div>
               <div class="card-body">
@@ -774,7 +773,7 @@
           <div class="item">
             <div class="single-blog-card card border-0 shadow-sm">
               <div class="blog-img position-relative">
-                <img src="{{ url('front/') }}/img/blog/3.jpg" class="card-img-top" alt="blog">
+                <img src="{{ storage_cdn('front/') }}/img/blog/3.jpg" class="card-img-top" alt="blog">
                 <div class="meta-date"><strong>24</strong><small>Apr</small></div>
               </div>
               <div class="card-body">
@@ -794,7 +793,7 @@
           <div class="item">
             <div class="single-blog-card card border-0 shadow-sm">
               <div class="blog-img position-relative">
-                <img src="{{ url('front/') }}/img/blog/1.jpg" class="card-img-top" alt="blog">
+                <img src="{{ storage_cdn('front/') }}/img/blog/1.jpg" class="card-img-top" alt="blog">
                 <div class="meta-date"><strong>24</strong><small>Apr</small></div>
               </div>
               <div class="card-body">
@@ -814,7 +813,7 @@
           <div class="item">
             <div class="single-blog-card card border-0 shadow-sm">
               <div class="blog-img position-relative">
-                <img src="{{ url('front/') }}/img/blog/2.jpg" class="card-img-top" alt="blog">
+                <img src="{{ storage_cdn('front/') }}/img/blog/2.jpg" class="card-img-top" alt="blog">
                 <div class="meta-date"><strong>24</strong><small>Apr</small></div>
               </div>
               <div class="card-body">
@@ -834,7 +833,7 @@
           <div class="item">
             <div class="single-blog-card card border-0 shadow-sm">
               <div class="blog-img position-relative">
-                <img src="{{ url('front/') }}/img/blog/3.jpg" class="card-img-top" alt="blog">
+                <img src="{{ storage_cdn('front/') }}/img/blog/3.jpg" class="card-img-top" alt="blog">
                 <div class="meta-date"><strong>24</strong><small>Apr</small></div>
               </div>
               <div class="card-body">
@@ -878,7 +877,7 @@
           <div class="item">
             <div class="staff-member my-md-3 my-lg-3 my-sm-0">
               <div class="card text-center">
-                <img src="{{ url('front/') }}/img/c1.png" alt="team image" class="m-auto pt-4" style="width:120px">
+                <img src="{{ storage_cdn('front/') }}/img/c1.png" alt="team image" class="m-auto pt-4" style="width:120px">
                 <div class="card-body">
                   <h5 class="teacher mb-0">Company Name</h5>
                   <span>Country / Location</span>
@@ -902,7 +901,7 @@
           <div class="item">
             <div class="staff-member my-md-3 my-lg-3 my-sm-0">
               <div class="card text-center">
-                <img src="{{ url('front/') }}/img/c1.png" alt="team image" class="m-auto pt-4" style="width:120px">
+                <img src="{{ storage_cdn('front/') }}/img/c1.png" alt="team image" class="m-auto pt-4" style="width:120px">
                 <div class="card-body">
                   <h5 class="teacher mb-0">Company Name</h5>
                   <span>Country / Location</span>
@@ -926,7 +925,7 @@
           <div class="item">
             <div class="staff-member my-md-3 my-lg-3 my-sm-0">
               <div class="card text-center">
-                <img src="{{ url('front/') }}/img/c1.png" alt="team image" class="m-auto pt-4" style="width:120px">
+                <img src="{{ storage_cdn('front/') }}/img/c1.png" alt="team image" class="m-auto pt-4" style="width:120px">
                 <div class="card-body">
                   <h5 class="teacher mb-0">Company Name</h5>
                   <span>Country / Location</span>
@@ -950,7 +949,7 @@
           <div class="item">
             <div class="staff-member my-md-3 my-lg-3 my-sm-0">
               <div class="card text-center">
-                <img src="{{ url('front/') }}/img/c1.png" alt="team image" class="m-auto pt-4" style="width:120px">
+                <img src="{{ storage_cdn('front/') }}/img/c1.png" alt="team image" class="m-auto pt-4" style="width:120px">
                 <div class="card-body">
                   <h5 class="teacher mb-0">Company Name</h5>
                   <span>Country / Location</span>
@@ -974,7 +973,7 @@
           <div class="item">
             <div class="staff-member my-md-3 my-lg-3 my-sm-0">
               <div class="card text-center">
-                <img src="{{ url('front/') }}/img/c1.png" alt="team image" class="m-auto pt-4" style="width:120px">
+                <img src="{{ storage_cdn('front/') }}/img/c1.png" alt="team image" class="m-auto pt-4" style="width:120px">
                 <div class="card-body">
                   <h5 class="teacher mb-0">Company Name</h5>
                   <span>Country / Location</span>
@@ -998,7 +997,7 @@
           <div class="item">
             <div class="staff-member my-md-3 my-lg-3 my-sm-0">
               <div class="card text-center">
-                <img src="{{ url('front/') }}/img/c1.png" alt="team image" class="m-auto pt-4" style="width:120px">
+                <img src="{{ storage_cdn('front/') }}/img/c1.png" alt="team image" class="m-auto pt-4" style="width:120px">
                 <div class="card-body">
                   <h5 class="teacher mb-0">Company Name</h5>
                   <span>Country / Location</span>

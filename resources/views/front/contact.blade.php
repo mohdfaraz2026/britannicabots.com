@@ -7,7 +7,7 @@
 <div class="main pt-80">
 
   <!--header section start-->
-  <section class="hero-section ptb-100 gradient-overlay" style="background: url('{{ url('/front/') }}/img/header-bg-5.jpg')no-repeat center center / cover">
+  <section class="hero-section ptb-100 gradient-overlay" style="background: url('{{ storage_url('/front/') }}/img/header-bg-5.jpg')no-repeat center center / cover">
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-md-10 col-lg-10">
@@ -89,7 +89,7 @@
               <a href="https://in.pinterest.com/Britannicabots/"><span class="ti-pinterest"></span></a>
               <a href="https://www.instagram.com/britannicabots"><span class="ti-instagram"></span></a>
               <a href="https://www.linkedin.com/company/britannicabots"><span class="ti-linkedin"></span></a>
-            
+
           </div>
         </div>
 
@@ -188,7 +188,7 @@
             <p class="lead">We’ve driven over <strong>10 Thousands leads</strong> for our clients. Ready to know how we
               can help you?</p>
             <hr class="my-4">
-            <img src="{{ url('/front/') }}/img/contact.svg" class="img-fluid float-ani" alt="contact">
+            <img src="{{ storage_url('/front/') }}/img/contact.svg" class="img-fluid float-ani" alt="contact">
           </div>
         </div>
       </div>

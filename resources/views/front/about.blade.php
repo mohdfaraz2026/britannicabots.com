@@ -22,7 +22,7 @@
           </div>
         </div>
         <div class="col-md-6 col-lg-6 mb-4">
-          <div class="wow fadeInRight animated" data-wow-duration="2s"><img src="{{ url('/front/') }}/img/work2.svg"
+          <div class="wow fadeInRight animated" data-wow-duration="2s"><img src="{{ storage_url('/front/') }}/img/work2.svg"
               class="img-fluid float-ani" alt="hero"></div>
         </div>
       </div>
@@ -36,8 +36,8 @@
       <div class="row d-flex align-items-center">
         <div class="col-md-4 col-lg-4">
           <div class="wow fadeInLeft animated" data-wow-duration="2s">
-            <div class="custom-port-col-image w-anuimation-image4"><img alt="Britannica Bots"
-                src="{{ url('/front/') }}/img/web-development-2.svg"></div>
+            <div class="custom-port-col-image w-anuimation-image4">alt="Britannica Bots"
+              src="{{ storage_url('/front/') }}/img/web-development-2.svg"></div>
           </div>
         </div>
         <div class="col-md-8 col-lg-8">
@@ -54,7 +54,7 @@
     </div>
   </section>
 
-  <section class="bgimg" style=" background-image:url({{ url('/front/') }}/img/portfolios/website-parallax.jpg)">
+  <section class="bgimg" style=" background-image:url({{ storage_url('/front/') }}/img/portfolios/website-parallax.jpg)">
   </section>
 
   <section class="about-us-section ptb-100">
@@ -73,7 +73,7 @@
         <div class="col-md-4 col-lg-4 mb-4">
           <div class="wow fadeInRight animated" data-wow-duration="2s">
             <div class="custom-port-col-image w-anuimation-image4"><img alt="Britannica Bots"
-                src="{{ url('/front/') }}/img/goal.png">
+                src="{{ storage_url('/front/') }}/img/goal.png">
             </div>
           </div>
         </div>
@@ -81,7 +81,7 @@
     </div>
   </section>
 
-  <section class="bgimg" style=" background-image:url({{ url('/front/') }}/img/portfolios/development-parallax.jpg)">
+  <section class="bgimg" style=" background-image:url({{ storage_url('/front/') }}/img/portfolios/development-parallax.jpg)">
   </section>
 
   <section class="about-us-section ptb-100">
@@ -90,7 +90,7 @@
         <div class="col-md-4 col-lg-4">
           <div class="wow fadeInLeft animated" data-wow-duration="2s">
             <div class="custom-port-col-image w-anuimation-image4"><img alt="Britannica Bots"
-                src="{{ url('/front/') }}/img/website-redesign.svg"></div>
+                src="{{ storage_url('/front/') }}/img/website-redesign.svg"></div>
           </div>
         </div>
         <div class="col-md-8 col-lg-8">
@@ -106,7 +106,7 @@
     </div>
   </section>
 
-  <section class="bgimg" style=" background-image:url({{ url('/front/') }}/img/portfolios/app-parallax.jpg)"></section>
+  <section class="bgimg" style=" background-image:url({{ storage_url('/front/') }}/img/portfolios/app-parallax.jpg)"></section>
 
   <section class="about-us-section ptb-100">
     <div class="container">
@@ -125,14 +125,14 @@
         <div class="col-md-4 col-lg-4 mb-4">
           <div class="wow fadeInRight animated" data-wow-duration="2s">
             <div class="custom-port-col-image w-anuimation-image4"><img alt="Britannica Bots"
-                src="{{ url('/front/') }}/img/priority.jpg"></div>
+                src="{{ storage_url('/front/') }}/img/priority.jpg"></div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="bgimg" style=" background-image:url({{ url('/front/') }}/img/portfolios/digital-parallax.jpg)">
+  <section class="bgimg" style=" background-image:url({{ storage_url('/front/') }}/img/portfolios/digital-parallax.jpg)">
   </section>
 
 
@@ -159,13 +159,13 @@
         </div>
         <div class="col-md-5 col-lg-5 mb-4">
           <div class="image-frame wow fadeInRight  animated" data-wow-duration="2s"><img
-              src="{{ url('/front/') }}/img/static-web.jpg" alt="about us" class="img-fluid"></div>
+              src="{{ storage_url('/front/') }}/img/static-web.jpg" alt="about us" class="img-fluid"></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="bgimg" style=" background-image:url({{ url('/front/') }}/img/portfolios/graphic-parallax.jpg)">
+  <section class="bgimg" style=" background-image:url({{ storage_url('/front/') }}/img/portfolios/graphic-parallax.jpg)">
   </section>
 
   <section class="why-choose-us ptb-100" id="start">
@@ -187,25 +187,25 @@
                 <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Budget - friendly</h5>
                   <div class="promo-bottom-shape">
-                    <img src="{{ url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
+                    <img src="{{ storage_url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
                 <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Innovative</h5>
                   <div class="promo-bottom-shape">
-                    <img src="{{ url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
+                    <img src="{{ storage_url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
                 <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Passionate</h5>
                   <div class="promo-bottom-shape">
-                    <img src="{{ url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
+                    <img src="{{ storage_url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
                 <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Experienced</h5>
                   <div class="promo-bottom-shape">
-                    <img src="{{ url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
+                    <img src="{{ storage_url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
               </div>
@@ -214,25 +214,25 @@
                 <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Powerful</h5>
                   <div class="promo-bottom-shape">
-                    <img src="{{ url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
+                    <img src="{{ storage_url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
                 <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Worthy of Trust</h5>
                   <div class="promo-bottom-shape">
-                    <img src="{{ url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
+                    <img src="{{ storage_url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
                 <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Understanding</h5>
                   <div class="promo-bottom-shape">
-                    <img src="{{ url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
+                    <img src="{{ storage_url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
                 <div class="promo-item pb-2 mb-4">
                   <h5 class="mb-4">Reliable</h5>
                   <div class="promo-bottom-shape">
-                    <img src="{{ url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
+                    <img src="{{ storage_url('/front/') }}/img/promo-box-shape-bottom.png" alt="shape">
                   </div>
                 </div>
               </div>
@@ -242,13 +242,13 @@
         </div>
         <div class="col-md-5 col-lg-5 mb-4">
           <div class="image-wrap wow fadeInRight  animated" data-wow-duration="2s"><img
-              src="{{ url('/front/') }}/img/dynamik-web2.png" alt="shape" class="img-fluid float-ani"></div>
+              src="{{ storage_url('/front/') }}/img/dynamik-web2.png" alt="shape" class="img-fluid float-ani"></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="bgimg" style=" background-image:url({{ url('/front/') }}/img/portfolios/digital-parallax.jpg)">
+  <section class="bgimg" style=" background-image:url({{ storage_url('/front/') }}/img/portfolios/digital-parallax.jpg)">
   </section>
 
   <section class="why-choose-us ptb-100">
@@ -282,7 +282,7 @@
         <div class="col-md-5 col-lg-5 mb-4">
           <div class="wow fadeInRight  animated" data-wow-duration="2s">
             <div class="custom-port-col-image w-anuimation-image4"><img alt="Britannica Bots"
-                src="{{ url('/front/') }}/img/about.png">
+                src="{{ storage_url('/front/') }}/img/about.png">
             </div>
           </div>
         </div>

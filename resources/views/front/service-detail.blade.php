@@ -1,91 +1,91 @@
 @extends('front.layouts.main')
 @push('seo_meta_tag')
-  @include('front.layouts.static_page_meta_tag')
+@include('front.layouts.static_page_meta_tag')
 @endpush
 @section('main-section')
-  <!--body content wrap start-->
-  <div class="main pt-80">
- <section class="serivce-background">
-<div class="container">
-  <div class="services-users">
-  <h2>Services</h2>
-  <p>We provide complete suit of Web-Services, from Readymade Solutions to Customized Development</p>
-  </div>
+<!--body content wrap start-->
+<div class="main pt-80">
+  <section class="serivce-background">
+    <div class="container">
+      <div class="services-users">
+        <h2>Services</h2>
+        <p>We provide complete suit of Web-Services, from Readymade Solutions to Customized Development</p>
+      </div>
 
-</div>
-
- </section>
-
-
- <section class="service-detailss">
-  <div class="container">
-    <div class="row">
-  <div class="col-12 col-sm-6 col-md-4 col-lg-4  mb-4">
-  <div class="card" >
-  <img src="{{ url('/front/') }}/img/web-designing1.jpg" class="card-img-top" alt="...">
-  <div class="card-body">
-    <h5 class="card-title">Design and Experience</h5>
-    <p class="card-text">Progressively leverage existing.</p>
-   
-  </div>
-</div>
-  </div>
-  <div class="col-12 col-sm-6 col-md-4 col-lg-4  mb-4">
-  <div class="card" >
-  <img src="{{ url('/front/') }}/img/web-development1.jpg" class="card-img-top" alt="...">
-  <div class="card-body">
-    <h5 class="card-title">Web Development</h5>
-    <p class="card-text">Wash your hands frequently more</p>
-   
-  </div>
-</div>
-  </div>
-  <div class="col-12 col-sm-6 col-md-4 col-lg-4  mb-4">
-  <div class="card" >
-  <img src="{{ url('/front/') }}/img/app-development1.jpg" class="card-img-top" alt="...">
-  <div class="card-body">
-    <h5 class="card-title">App Development</h5>
-    <p class="card-text">Wash your hands frequently more.</p>
-   
-  </div>
-</div>
-  </div>
-  <div class="col-12 col-sm-6 col-md-4 col-lg-4  mb-4">
-  <div class="card" >
-  <img src="{{ url('/front/') }}/img/digital1.jpg" class="card-img-top" alt="...">
-  <div class="card-body">
-    <h5 class="card-title">Digital Marketing</h5>
-    <p class="card-text">Progressively leverage existing.</p>
-   
-  </div>
-</div>
-  </div>
-  <div class="col-12 col-sm-6 col-md-4 col-lg-4  mb-4">
-  <div class="card" >
-  <img src="{{ url('/front/') }}/img/graphic-designing1.png" class="card-img-top" alt="...">
-  <div class="card-body">
-    <h5 class="card-title">Graphic Designing</h5>
-    <p class="card-text">Progressively leverage existing.</p>
-   
-  </div>
-</div>
-  </div>
-  <div class="col-12 col-sm-6 col-md-4 col-lg-4  mb-4">
-  <div class="card" >
-  <img src="{{ url('/front/') }}/img/other-services1.png" class="card-img-top" alt="...">
-  <div class="card-body">
-    <h5 class="card-title">Other Services</h5>
-    <p class="card-text">Progressively leverage existing.</p>
-   
-  </div>
-</div>
-  </div>
     </div>
-  </div>
- </section>
+
+  </section>
 
 
- <section class="why-choose-us ptb-100 gray-light-bg">
+  <section class="service-detailss">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 col-sm-6 col-md-4 col-lg-4  mb-4">
+          <div class="card">
+            <img src="{{ storage_url('/front/') }}/img/web-designing1.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Design and Experience</h5>
+              <p class="card-text">Progressively leverage existing.</p>
+
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-4 col-lg-4  mb-4">
+          <div class="card">
+            <img src="{{ storage_url('/front/') }}/img/web-development1.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Web Development</h5>
+              <p class="card-text">Wash your hands frequently more</p>
+
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-4 col-lg-4  mb-4">
+          <div class="card">
+            <img src="{{ storage_url('/front/') }}/img/app-development1.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">App Development</h5>
+              <p class="card-text">Wash your hands frequently more.</p>
+
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-4 col-lg-4  mb-4">
+          <div class="card">
+            <img src="{{ storage_url('/front/') }}/img/digital1.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Digital Marketing</h5>
+              <p class="card-text">Progressively leverage existing.</p>
+
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-4 col-lg-4  mb-4">
+          <div class="card">
+            <img src="{{ storage_url('/front/') }}/img/graphic-designing1.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Graphic Designing</h5>
+              <p class="card-text">Progressively leverage existing.</p>
+
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-4 col-lg-4  mb-4">
+          <div class="card">
+            <img src="{{ storage_url('/front/') }}/img/other-services1.png" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Other Services</h5>
+              <p class="card-text">Progressively leverage existing.</p>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="why-choose-us ptb-100 gray-light-bg">
     <div class="container">
       <div class="row justify-content-center">
         <div class="col-md-10 col-lg-9">
@@ -135,68 +135,68 @@
     </div>
   </section>
 
-  
- <section class="service-detailss">
-  <div class="container">
-<div class="d-flex justify-content-center justify-content-sm-between align-items-center flex-wrap">
-  <h2 class="success-stories">
-  Success Stories
-  </h2>
-  <a href="#"><i class="fa fa-arrow-right mr-3" aria-hidden="true"></i>
-  All  Our Success Stories</a>
-</div>
 
-  <div class="row">
-  <div class="col-12 col-sm-6 col-md-4 col-lg-4  mb-3">
-  <div class="card" >
-  <img src="{{ url('/front/') }}/img/web-designing1.jpg" class="card-img-top" alt="...">
-  <div class="card-body">
-    <h5 class="card-title">Design and Experience</h5>
-    <p class="card-text">Progressively leverage existing.</p>
-   
-  </div>
-</div>
-  </div>
-  <div class="col-12 col-sm-6 col-md-4 col-lg-4  mb-3">
-  <div class="card" >
-  <img src="{{ url('/front/') }}/img/web-development1.jpg" class="card-img-top" alt="...">
-  <div class="card-body">
-    <h5 class="card-title">Web Development</h5>
-    <p class="card-text">Wash your hands frequently more</p>
-   
-  </div>
-</div>
-  </div>
-  <div class="col-12 col-sm-6 col-md-4 col-lg-4  mb-3">
-  <div class="card" >
-  <img src="{{ url('/front/') }}/img/app-development1.jpg" class="card-img-top" alt="...">
-  <div class="card-body">
-    <h5 class="card-title">App Development</h5>
-    <p class="card-text">Wash your hands frequently more.</p>
-   
-  </div>
-</div>
-  </div>
- 
+  <section class="service-detailss">
+    <div class="container">
+      <div class="d-flex justify-content-center justify-content-sm-between align-items-center flex-wrap">
+        <h2 class="success-stories">
+          Success Stories
+        </h2>
+        <a href="#"><i class="fa fa-arrow-right mr-3" aria-hidden="true"></i>
+          All Our Success Stories</a>
+      </div>
+
+      <div class="row">
+        <div class="col-12 col-sm-6 col-md-4 col-lg-4  mb-3">
+          <div class="card">
+            <img src="{{ storage_url('/front/') }}/img/web-designing1.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Design and Experience</h5>
+              <p class="card-text">Progressively leverage existing.</p>
+
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-4 col-lg-4  mb-3">
+          <div class="card">
+            <img src="{{ storage_url('/front/') }}/img/web-development1.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Web Development</h5>
+              <p class="card-text">Wash your hands frequently more</p>
+
+            </div>
+          </div>
+        </div>
+        <div class="col-12 col-sm-6 col-md-4 col-lg-4  mb-3">
+          <div class="card">
+            <img src="{{ storage_url('/front/') }}/img/app-development1.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">App Development</h5>
+              <p class="card-text">Wash your hands frequently more.</p>
+
+            </div>
+          </div>
+        </div>
+
+      </div>
     </div>
-  </div>
- </section>
+  </section>
 
   <section class="contact-us">
-  <div class="container">
-    <div class="row align-items-center">
-      <div class="col-12 col-sm-6 col-md-6 col-lg-9 mb-4">
-      <div class="subscribe-content">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-12 col-sm-6 col-md-6 col-lg-9 mb-4">
+          <div class="subscribe-content">
             <h3 class="mb-1">Best Agency to Grow Your Business</h3>
             <p>Rapidiously engage fully tested e-commerce with progressive architectures.</p>
           </div>
-      </div>
-      <div class="col-12 col-sm-6 col-md-6 col-lg-3 text-center mb-4">
-      <a href="http://127.0.0.1:8000/contact" class="btn secondary-solid-btn">Get in touch with us</a>
+        </div>
+        <div class="col-12 col-sm-6 col-md-6 col-lg-3 text-center mb-4">
+          <a href="http://127.0.0.1:8000/contact" class="btn secondary-solid-btn">Get in touch with us</a>
+        </div>
       </div>
     </div>
-  </div>
- </section>
-  </div>
-  <!--body content wrap end-->
+  </section>
+</div>
+<!--body content wrap end-->
 @endsection

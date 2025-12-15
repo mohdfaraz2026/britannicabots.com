@@ -8,7 +8,7 @@
           <div class="row footer-top-wrap">
             <div class="col-md-6 col-sm-6 mb-4">
               <div class="footer-nav-wrap text-white">
-                <img src="{{ url('/front/') }}/img/logo-white.png" alt="logo" class="mb-2">
+                <img src="{{ storage_url('/front/') }}/img/logo-white.png" alt="logo" class="mb-2">
                 <p>Innovative marketing solutions to accelerate your growth.</p>
                 <div class="social-nav mb-4">
                   <ul class="list-unstyled social-list mb-0">
@@ -20,11 +20,11 @@
                       <div class="tooltip-item">Pinterest</div>
                     </li>
                     <li class="list-inline-item tooltip-hover"><a href="https://www.linkedin.com/company/britannicabots/" class="rounded"><i class="fab fa-linkedin-in"></i>
-</a>
+                      </a>
                       <div class="tooltip-item">Linkedin</div>
                     </li>
                     <li class="list-inline-item tooltip-hover"><a href="https://www.instagram.com/britannicabots" class="rounded"><i class="fab fa-instagram"></i>
-</a>
+                      </a>
                       <div class="tooltip-item">Instagram</div>
                     </li>
                   </ul>
@@ -39,9 +39,9 @@
                   <li class="nav-item"><a class="nav-link" href="{{ url('services') }}"><i class="fa fa-cogs mr-2"></i> Our Services</a></li>
                   {{-- <li class="nav-item"><a class="nav-link" href="javascript:void()">Our Affiliates Program</a></li>
                   --}}
-                  <li class="nav-item"><a class="nav-link" href="{{ url('blogs') }}"> <i class="fa fa-file-text mr-2" > </i> Our Blog</a></li>
+                  <li class="nav-item"><a class="nav-link" href="{{ url('blogs') }}"> <i class="fa fa-file-text mr-2"> </i> Our Blog</a></li>
                   <li class="nav-item"><a class="nav-link" href="{{ url('career') }}"><i class="fa fa-briefcase mr-2"></i> Our Careers</a></li>
-                   <li class="nav-item"><a class="nav-link" href="{{ url('/get-quote') }}/"><i class="fa fa-phone-alt mr-2"></i> Contacts Us</a></li>
+                  <li class="nav-item"><a class="nav-link" href="{{ url('/get-quote') }}/"><i class="fa fa-phone-alt mr-2"></i> Contacts Us</a></li>
                 </ul>
               </div>
             </div>
@@ -68,12 +68,12 @@
               <div class="footer-nav-wrap text-white">
                 <h4 class="text-white">GET IN TOUCH</h4>
                 <ul class="get-in-touch-list">
-                 <li class="d-flex  py-2"><span class="fas fa-map-marker-alt mt-2 mr-2"></span>B-16 Ground Floor, Mayfield Garden, Sector 50, Gurugram, Haryana - 122002</li>
+                  <li class="d-flex  py-2"><span class="fas fa-map-marker-alt mt-2 mr-2"></span>B-16 Ground Floor, Mayfield Garden, Sector 50, Gurugram, Haryana - 122002</li>
                   <li class="d-flex align-items-center py-2"><span class="fas fa-envelope mr-2"></span>
-                  <a href="mailto:info@britannicabots.com">info@britannicabots.com</a>
+                    <a href="mailto:info@britannicabots.com">info@britannicabots.com</a>
                   </li>
                   <li class="d-flex align-items-center py-2"><span class="fas fa-phone-alt mr-2"></span>
-                  <a href="tel:+919818560331">+91 9818560331</a>
+                    <a href="tel:+919818560331">+91 9818560331</a>
                   </li>
                 </ul>
                 <form class="newsletter-form mt-3">
@@ -116,29 +116,29 @@
 <!--bottom to top button end-->
 
 <!--jQuery-->
-<script src="{{ url('front/') }}/js/jquery-3.5.0.min.js"></script>
+<script src="{{ storage_cdn('front/') }}/js/jquery-3.5.0.min.js"></script>
 <!--Popper js-->
-<script src="{{ url('front/') }}/js/popper.min.js"></script>
+<script src="{{ storage_cdn('front/') }}/js/popper.min.js"></script>
 <!--Bootstrap js-->
-<script src="{{ url('front/') }}/js/bootstrap.min.js"></script>
+<script src="{{ storage_cdn('front/') }}/js/bootstrap.min.js"></script>
 <!--Magnific popup js-->
-<script src="{{ url('front/') }}/js/jquery.magnific-popup.min.js"></script>
+<script src="{{ storage_cdn('front/') }}/js/jquery.magnific-popup.min.js"></script>
 <!--jquery easing js-->
-<script src="{{ url('front/') }}/js/jquery.easing.min.js"></script>
+<script src="{{ storage_cdn('front/') }}/js/jquery.easing.min.js"></script>
 <!--jquery ytplayer js-->
-<script src="{{ url('front/') }}/js/jquery.mb.YTPlayer.min.js"></script>
+<script src="{{ storage_cdn('front/') }}/js/jquery.mb.YTPlayer.min.js"></script>
 <!--Isotope filter js-->
-<script src="{{ url('front/') }}/js/mixitup.min.js"></script>
+<script src="{{ storage_cdn('front/') }}/js/mixitup.min.js"></script>
 <!--wow js-->
-<script src="{{ url('front/') }}/js/wow.min.js"></script>
+<script src="{{ storage_cdn('front/') }}/js/wow.min.js"></script>
 <!--owl carousel js-->
-<script src="{{ url('front/') }}/js/owl.carousel.min.js"></script>
+<script src="{{ storage_cdn('front/') }}/js/owl.carousel.min.js"></script>
 <!--countdown js-->
-<script src="{{ url('front/') }}/js/jquery.countdown.min.js"></script>
+<script src="{{ storage_cdn('front/') }}/js/jquery.countdown.min.js"></script>
 <!--jquery easypiechart-->
-<script src="{{ url('front/') }}/js/jquery.easy-pie-chart.js"></script>
+<script src="{{ storage_cdn('front/') }}/js/jquery.easy-pie-chart.js"></script>
 <!--custom js-->
-<script src="{{ url('front/') }}/js/scripts.js"></script>
+<script src="{{ storage_cdn('front/') }}/js/scripts.js"></script>
 <script>
   jQuery(document).ready(function($) {
     var owl = $('.owl-carousel');
@@ -157,38 +157,38 @@
         }, 3000);
       });
 
-  $(document).ready(function(){
-    $('#latest-info').owlCarousel({
-      items:1,
-      loop: true,
-      nav: true,
-      dots: true,
-      autoplay: true,
-      autoplayTimeout: 2000,
-      autoplayHoverPause: true,
-      navText: [
-        '<i class="fa fa-angle-left"></i>',
-        '<i class="fa fa-angle-right"></i>'
-      ],
-      responsive: {
-        0: {
-          items: 1   // mobile
-        },
-        576: {
-          items: 1   // small devices
-        },
-        768: {
-          items: 1  // tablet
-        },
-        992: {
-          items: 1   // laptop
-        },
-        1200: {
-          items: 1   // desktop
+    $(document).ready(function() {
+      $('#latest-info').owlCarousel({
+        items: 1,
+        loop: true,
+        nav: true,
+        dots: true,
+        autoplay: true,
+        autoplayTimeout: 2000,
+        autoplayHoverPause: true,
+        navText: [
+          '<i class="fa fa-angle-left"></i>',
+          '<i class="fa fa-angle-right"></i>'
+        ],
+        responsive: {
+          0: {
+            items: 1 // mobile
+          },
+          576: {
+            items: 1 // small devices
+          },
+          768: {
+            items: 1 // tablet
+          },
+          992: {
+            items: 1 // laptop
+          },
+          1200: {
+            items: 1 // desktop
+          }
         }
-      }
+      });
     });
-  });
 
 
 
@@ -298,25 +298,24 @@
   //     $(this).tab('show');
   //   });
   // });
-let hoverTimer;
-$(document).ready(function(){
-  $('.mainlinks').on('mouseenter', function () {
-    let that = this;
-    clearTimeout(hoverTimer);
-    hoverTimer = setTimeout(function(){
-      $(that).tab('show');
-    }, 200); 
+  let hoverTimer;
+  $(document).ready(function() {
+    $('.mainlinks').on('mouseenter', function() {
+      let that = this;
+      clearTimeout(hoverTimer);
+      hoverTimer = setTimeout(function() {
+        $(that).tab('show');
+      }, 200);
+    });
+
   });
-
-});
-
-</script>    
+</script>
 <!-- header hire rescours js  end -->
 <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script> -->
 
-<link rel="stylesheet" href="{{ url('front/') }}/fancybox/jquery.fancybox.min.css" />
-<script src="{{ url('front/') }}/fancybox/jquery.fancybox.min.js"></script>
+<link rel="stylesheet" href="{{ storage_cdn('front/') }}/fancybox/jquery.fancybox.min.css" />
+<script src="{{ storage_cdn('front/') }}/fancybox/jquery.fancybox.min.js"></script>
 
 </body>
 

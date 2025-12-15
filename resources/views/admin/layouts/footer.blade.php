@@ -167,49 +167,49 @@
 <div class="rightbar-overlay"></div>
 
 <!-- JAVASCRIPT -->
-<script src="{{ url('backend/') }}/assets/libs/jquery/jquery.min.js"></script>
-<script src="{{ url('backend/') }}/assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
-<script src="{{ url('backend/') }}/assets/libs/metismenu/metisMenu.min.js"></script>
-<script src="{{ url('backend/') }}/assets/libs/simplebar/simplebar.min.js"></script>
-<script src="{{ url('backend/') }}/assets/libs/node-waves/waves.min.js"></script>
-<script src="{{ url('backend/') }}/assets/libs/feather-icons/feather.min.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/libs/jquery/jquery.min.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/libs/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/libs/metismenu/metisMenu.min.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/libs/simplebar/simplebar.min.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/libs/node-waves/waves.min.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/libs/feather-icons/feather.min.js"></script>
 <!-- pace js -->
-<script src="{{ url('backend/') }}/assets/libs/pace-js/pace.min.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/libs/pace-js/pace.min.js"></script>
 
 <!-- apexcharts -->
-<script src="{{ url('backend/') }}/assets/libs/apexcharts/apexcharts.min.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/libs/apexcharts/apexcharts.min.js"></script>
 
 <!-- Plugins js-->
-<script src="{{ url('backend/') }}/assets/libs/admin-resources/jquery.vectormap/jquery-jvectormap-1.2.2.min.js">
+<script src="{{ storage_url('backend/') }}/assets/libs/admin-resources/jquery.vectormap/jquery-jvectormap-1.2.2.min.js">
 </script>
 <script
-  src="{{ url('backend/') }}/assets/libs/admin-resources/jquery.vectormap/maps/jquery-jvectormap-world-mill-en.js">
+  src="{{ storage_url('backend/') }}/assets/libs/admin-resources/jquery.vectormap/maps/jquery-jvectormap-world-mill-en.js">
 </script>
 <!-- dashboard init -->
-<script src="{{ url('backend/') }}/assets/js/pages/dashboard.init.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/js/pages/dashboard.init.js"></script>
 <!-- pristine js -->
-<script src="{{ url('backend/') }}/assets/libs/pristinejs/pristine.min.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/libs/pristinejs/pristine.min.js"></script>
 <!-- form validation -->
-<script src="{{ url('backend/') }}/assets/js/pages/form-validation.init.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/js/pages/form-validation.init.js"></script>
 <!-- Required datatable js -->
-<script src="{{ url('backend/') }}/assets/libs/datatables.net/js/jquery.dataTables.min.js"></script>
-<script src="{{ url('backend/') }}/assets/libs/datatables.net-bs4/js/dataTables.bootstrap4.min.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/libs/datatables.net/js/jquery.dataTables.min.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/libs/datatables.net-bs4/js/dataTables.bootstrap4.min.js"></script>
 <!-- Responsive examples -->
-<script src="{{ url('backend/') }}/assets/libs/datatables.net-responsive/js/dataTables.responsive.min.js"></script>
-<script src="{{ url('backend/') }}/assets/libs/datatables.net-responsive-bs4/js/responsive.bootstrap4.min.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/libs/datatables.net-responsive/js/dataTables.responsive.min.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/libs/datatables.net-responsive-bs4/js/responsive.bootstrap4.min.js"></script>
 <!-- Bootstrap Toasts Js -->
-<script src="{{ url('backend/') }}/assets/js/pages/bootstrap-toasts.init.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/js/pages/bootstrap-toasts.init.js"></script>
 <!-- Datatable init js -->
-<script src="{{ url('backend/') }}/assets/js/pages/datatables.init.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/js/pages/datatables.init.js"></script>
 <!-- JOBBLY NOTIFICATION TOASTER -->
 <script src="{{ url('backend/jobbly/') }}/js/pages/toastr.js"></script>
 <script src="{{ url('backend/jobbly/') }}/js/pages/notification.js"></script>
 <script src="{{ url('backend/jobbly/') }}/vendor_components/jquery-toast-plugin-master/src/jquery.toast.js"></script>
 <!-- choices js -->
-<script src="{{ url('backend/') }}/assets/libs/choices.js/public/assets/scripts/choices.min.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/libs/choices.js/public/assets/scripts/choices.min.js"></script>
 <!-- init js -->
-<script src="{{ url('backend/') }}/assets/js/pages/form-advanced.init.js"></script>
-<script src="{{ url('backend/') }}/assets/js/pages/modal.init.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/js/pages/form-advanced.init.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/js/pages/modal.init.js"></script>
 <script>
   var myModal = document.getElementById('myModal')
   var myInput = document.getElementById('myInput')
@@ -218,7 +218,7 @@
     myInput.focus()
   })
 </script>
-<script src="{{ url('backend/') }}/assets/js/app.js"></script>
+<script src="{{ storage_url('backend/') }}/assets/js/app.js"></script>
 <script>
   $(document).ready(function() {
     $("#expandBtn").on('click', function() {

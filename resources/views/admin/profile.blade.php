@@ -49,7 +49,7 @@
                 <div class="d-flex align-items-start mt-3 mt-sm-0">
                   <div class="flex-shrink-0">
                     <div class="avatar-xl me-3">
-                      <img src="{{ url('backend/') }}/assets/images/users/avatar-2.jpg" alt=""
+                      <img src="{{ storage_url('backend/') }}/assets/images/users/avatar-2.jpg" alt=""
                         class="img-fluid rounded-circle d-block" />
                     </div>
                   </div>
@@ -193,30 +193,30 @@
 
 </div>
 <script>
-  function migrate(){
-    return new Promise(function(resolve,reject) {
+  function migrate() {
+    return new Promise(function(resolve, reject) {
       $("#migrateBtn").text('Migrating...');
       setTimeout(() => {
-        $.get("{{ url('/f/migrate') }}",function(data) {
-          $("#migrateBtn").attr('class','btn btn-success');
+        $.get("{{ url('/f/migrate') }}", function(data) {
+          $("#migrateBtn").attr('class', 'btn btn-success');
           $("#migrateBtn").text('Migrated');
         }).fail(err => {
-          $("#migrateBtn").attr('class','btn btn-danger');
+          $("#migrateBtn").attr('class', 'btn btn-danger');
           $("#migrateBtn").text('Migration Failed');
         });
       }, 2000);
     });
   }
 
-  function optimize(){
-    return new Promise(function(resolve,reject) {
+  function optimize() {
+    return new Promise(function(resolve, reject) {
       $("#optimizeBtn").text('Optimizing...');
       setTimeout(() => {
-        $.get("{{ url('/f/optimize') }}",function(data) {
-          $("#optimizeBtn").attr('class','btn btn-success');
+        $.get("{{ url('/f/optimize') }}", function(data) {
+          $("#optimizeBtn").attr('class', 'btn btn-success');
           $("#optimizeBtn").text('Optimized');
         }).fail(err => {
-          $("#optimizeBtn").attr('class','btn btn-danger');
+          $("#optimizeBtn").attr('class', 'btn btn-danger');
           $("#optimizeBtn").text('Optimization Failed');
         });
       }, 2000);
